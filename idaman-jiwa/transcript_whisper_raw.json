@@ -33,11 +33,11 @@
    {
     "w": " luas",
     "s": 1.7,
-    "e": 2.14
+    "e": 2.12
    },
    {
     "w": " di",
-    "s": 2.14,
+    "s": 2.12,
     "e": 2.48
    },
    {
@@ -56,7 +56,7 @@
   "file": "voiceover.m4a",
   "start": 3.68,
   "end": 8.26,
-  "text": " Jom tengok Taman Idaman Jiwa, Seksyen 30 Syah Alam",
+  "text": " Jom tengok Taman Idaman Jiwa, seksyen 30 Syah Alam.",
   "words": [
    {
     "w": " Jom",
@@ -66,11 +66,11 @@
    {
     "w": " tengok",
     "s": 3.88,
-    "e": 4.3
+    "e": 4.28
    },
    {
     "w": " Taman",
-    "s": 4.3,
+    "s": 4.28,
     "e": 4.72
    },
    {
@@ -84,22 +84,22 @@
     "e": 5.74
    },
    {
-    "w": " Seksyen",
-    "s": 5.98,
+    "w": " seksyen",
+    "s": 6.0,
     "e": 6.28
    },
    {
     "w": " 30",
     "s": 6.28,
-    "e": 6.98
+    "e": 6.96
    },
    {
     "w": " Syah",
-    "s": 6.98,
+    "s": 6.96,
     "e": 7.62
    },
    {
-    "w": " Alam",
+    "w": " Alam.",
     "s": 7.62,
     "e": 8.26
    }
@@ -107,33 +107,33 @@
  },
  {
   "file": "voiceover.m4a",
-  "start": 8.26,
-  "end": 15.36,
-  "text": " Tanah rezak Melayu dan hak milik kekal, freehold, cuma 48 unit sahaja",
+  "start": 8.54,
+  "end": 15.32,
+  "text": " Tanah rezak Melayu dan hak milik kekal, freehold, cuma 48 unit sahaja.",
   "words": [
    {
     "w": " Tanah",
-    "s": 8.26,
-    "e": 8.84
+    "s": 8.54,
+    "e": 8.82
    },
    {
     "w": " rezak",
-    "s": 8.84,
+    "s": 8.82,
     "e": 9.16
    },
    {
     "w": " Melayu",
     "s": 9.16,
-    "e": 9.98
+    "e": 9.92
    },
    {
     "w": " dan",
-    "s": 9.98,
-    "e": 10.34
+    "s": 9.92,
+    "e": 10.32
    },
    {
     "w": " hak",
-    "s": 10.34,
+    "s": 10.32,
     "e": 10.58
    },
    {
@@ -144,16 +144,16 @@
    {
     "w": " kekal,",
     "s": 10.92,
-    "e": 11.44
+    "e": 11.42
    },
    {
     "w": " freehold,",
-    "s": 11.8,
-    "e": 12.26
+    "s": 11.78,
+    "e": 12.2
    },
    {
     "w": " cuma",
-    "s": 12.7,
+    "s": 12.64,
     "e": 13.08
    },
    {
@@ -164,29 +164,29 @@
    {
     "w": " unit",
     "s": 13.9,
-    "e": 14.42
+    "e": 14.4
    },
    {
-    "w": " sahaja",
-    "s": 14.42,
-    "e": 15.36
+    "w": " sahaja.",
+    "s": 14.4,
+    "e": 15.32
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 15.36,
-  "end": 20.48,
-  "text": " Keluasan binaan 1,693 kaki persegi",
+  "start": 15.54,
+  "end": 25.94,
+  "text": " Keluasan binaan 1,693 kaki persegi, dengan 4 bilik tidur dan 4 bilik air sesuai untuk keluarga besar.",
   "words": [
    {
     "w": " Keluasan",
-    "s": 15.36,
-    "e": 16.02
+    "s": 15.54,
+    "e": 16.04
    },
    {
     "w": " binaan",
-    "s": 16.02,
+    "s": 16.04,
     "e": 16.7
    },
    {
@@ -197,49 +197,41 @@
    {
     "w": ",693",
     "s": 17.12,
-    "e": 18.9
+    "e": 18.94
    },
    {
     "w": " kaki",
-    "s": 18.9,
-    "e": 19.62
+    "s": 18.94,
+    "e": 19.6
    },
    {
-    "w": " persegi",
-    "s": 19.62,
+    "w": " persegi,",
+    "s": 19.6,
     "e": 20.48
-   }
-  ]
- },
- {
-  "file": "voiceover.m4a",
-  "start": 20.48,
-  "end": 26.16,
-  "text": " Dengan 4 bilik tidur dan 4 bilik air, sesuai untuk keluarga besar",
-  "words": [
+   },
    {
-    "w": " Dengan",
-    "s": 20.48,
-    "e": 20.96
+    "w": " dengan",
+    "s": 20.68,
+    "e": 21.0
    },
    {
     "w": " 4",
-    "s": 20.96,
-    "e": 21.36
+    "s": 21.0,
+    "e": 21.38
    },
    {
     "w": " bilik",
-    "s": 21.36,
+    "s": 21.38,
     "e": 21.7
    },
    {
     "w": " tidur",
     "s": 21.7,
-    "e": 22.28
+    "e": 22.26
    },
    {
     "w": " dan",
-    "s": 22.28,
+    "s": 22.26,
     "e": 22.52
    },
    {
@@ -250,16 +242,16 @@
    {
     "w": " bilik",
     "s": 22.94,
-    "e": 23.28
+    "e": 23.3
    },
    {
-    "w": " air,",
-    "s": 23.28,
-    "e": 23.62
+    "w": " air",
+    "s": 23.3,
+    "e": 23.6
    },
    {
     "w": " sesuai",
-    "s": 24.16,
+    "s": 23.6,
     "e": 24.6
    },
    {
@@ -273,21 +265,21 @@
     "e": 25.42
    },
    {
-    "w": " besar",
+    "w": " besar.",
     "s": 25.42,
-    "e": 26.16
+    "e": 25.94
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 26.16,
-  "end": 30.22,
+  "start": 25.94,
+  "end": 30.2,
   "text": " Saiz tanah 20 x 64 kaki",
   "words": [
    {
     "w": " Saiz",
-    "s": 26.16,
+    "s": 25.94,
     "e": 26.7
    },
    {
@@ -308,24 +300,24 @@
    {
     "w": " 64",
     "s": 28.46,
-    "e": 29.22
+    "e": 29.26
    },
    {
     "w": " kaki",
-    "s": 29.22,
-    "e": 30.22
+    "s": 29.26,
+    "e": 30.2
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 30.22,
-  "end": 35.36,
-  "text": " Lokasi dekat dengan Kisai Mall, Bandar Rimbayu dan Kota Kemuning",
+  "start": 30.2,
+  "end": 38.9,
+  "text": " Lokasi dekat dengan Kisai Mall, Bandar Rimbayu dan Kota Kemuning dengan akses mudah ke leboraya Kesas",
   "words": [
    {
     "w": " Lokasi",
-    "s": 30.22,
+    "s": 30.2,
     "e": 30.9
    },
    {
@@ -336,17 +328,17 @@
    {
     "w": " dengan",
     "s": 31.26,
-    "e": 31.62
+    "e": 31.64
    },
    {
     "w": " Kisai",
-    "s": 31.62,
-    "e": 32.2
+    "s": 31.64,
+    "e": 32.22
    },
    {
     "w": " Mall,",
-    "s": 32.2,
-    "e": 32.58
+    "s": 32.22,
+    "e": 32.6
    },
    {
     "w": " Bandar",
@@ -371,19 +363,11 @@
    {
     "w": " Kemuning",
     "s": 34.82,
-    "e": 35.36
-   }
-  ]
- },
- {
-  "file": "voiceover.m4a",
-  "start": 35.36,
-  "end": 38.6,
-  "text": " dengan akses mudah ke Leboraya ke SAS",
-  "words": [
+    "e": 35.38
+   },
    {
     "w": " dengan",
-    "s": 35.36,
+    "s": 35.38,
     "e": 36.04
    },
    {
@@ -394,90 +378,60 @@
    {
     "w": " mudah",
     "s": 36.58,
-    "e": 37.1
+    "e": 37.12
    },
    {
     "w": " ke",
-    "s": 37.1,
+    "s": 37.12,
     "e": 37.28
    },
    {
-    "w": " Leboraya",
+    "w": " leboraya",
     "s": 37.28,
     "e": 37.94
    },
    {
-    "w": " ke",
+    "w": " Kesas",
     "s": 37.94,
-    "e": 38.2
-   },
-   {
-    "w": " SAS",
-    "s": 38.2,
-    "e": 38.6
+    "e": 38.9
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 38.6,
-  "end": 44.4,
-  "text": " Berminat, komen atau DM untuk info lanjut nanti saya hubungi anda",
+  "start": 38.9,
+  "end": 43.02,
+  "text": " Berminat? Komen idaman untuk info lanjut",
   "words": [
    {
-    "w": " Berminat,",
-    "s": 38.6,
-    "e": 39.86
+    "w": " Berminat?",
+    "s": 38.9,
+    "e": 40.08
    },
    {
-    "w": " komen",
-    "s": 40.24,
-    "e": 40.46
+    "w": " Komen",
+    "s": 40.32,
+    "e": 40.76
    },
    {
-    "w": " atau",
-    "s": 40.46,
-    "e": 40.84
-   },
-   {
-    "w": " DM",
-    "s": 40.84,
-    "e": 41.28
+    "w": " idaman",
+    "s": 40.76,
+    "e": 41.44
    },
    {
     "w": " untuk",
-    "s": 41.28,
-    "e": 41.68
+    "s": 41.44,
+    "e": 42.14
    },
    {
     "w": " info",
-    "s": 41.68,
-    "e": 42.04
+    "s": 42.14,
+    "e": 42.52
    },
    {
     "w": " lanjut",
-    "s": 42.04,
-    "e": 42.72
-   },
-   {
-    "w": " nanti",
-    "s": 42.72,
-    "e": 43.32
-   },
-   {
-    "w": " saya",
-    "s": 43.32,
-    "e": 43.58
-   },
-   {
-    "w": " hubungi",
-    "s": 43.58,
-    "e": 44.1
-   },
-   {
-    "w": " anda",
-    "s": 44.1,
-    "e": 44.4
+    "s": 42.52,
+    "e": 43.02
    }
   ]
  }

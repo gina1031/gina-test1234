@@ -347,7 +347,7 @@ def b_cta(c):
         <div id="cta-list">
 {checks}
         </div>
-        <div id="cta" class="cx"><span class="pill">{E(TXT["cta"])}</span></div>''' + (
+        <div id="cta" class="cx"><span class="pill" style="font-size:{min(50, int(1400 / max(1, len(TXT["cta"]))))}px">{E(TXT["cta"])}</span></div>''' + (
         f'\n        <div id="cta-phone" class="cx">📞 {E(CFG["phone"])}</div>' if CFG.get("phone") else "")
     js = [f'tl.fromTo("#cta-title", {{ scale: 1.8, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }}, {c["start"]});']
     for i in range(len(TXT["cta_checks"])):
