@@ -7,8 +7,8 @@ description: Edit a property / house-tour short video (Reels, TikTok, 1080x1920)
 
 Template: `templates/property-tour/` (read its README.md first). Finished reference project: `rumah-tour/`.
 
-Always (user's standing instruction): put the agent's phone number **0198395315** on every video:
-set `"phone": "0198395315"` in config.json (shows top-right for the whole film and under the CTA).
+Phone number: the user found it hurts TikTok reach — do NOT put 0198395315 on screen (omit "phone" in config.json)
+unless the user asks for it on a specific video.
 
 Voiceover: when the user has no recording, use ElevenLabs (API key is saved on the cloud environment for
 api.elevenlabs.io) with the voice "English Gina" (English) or "Gina slow voice" (Malay); model `eleven_v3`,

@@ -1,0 +1,273 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "TANAH REZAB MELAYU 🌿",
+    "land_sqft": 46,
+    "land_unit": "UNIT SAHAJA",
+    "land_dims": "Teres 2 Tingkat",
+    "bedrooms": "4",
+    "bedrooms_label": "BILIK TIDUR 🛏️",
+    "bathrooms": "3",
+    "bathrooms_label": "BILIK AIR 🚿",
+    "cta_title": "BERMINAT? 👀",
+    "cta_checks": [
+      "4 Bilik • 3 Bilik Air",
+      "Tanah Rezab Melayu",
+      "46 Unit Sahaja"
+    ],
+    "cta": "💬 Komen “RAFFLESIA” untuk info lanjut"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/walk.mp4",
+      "media_start": 0,
+      "kb": [
+        1.12,
+        1.0
+      ]
+    },
+    {
+      "id": "approach",
+      "from": "w:ini-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 2,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "rezab",
+      "from": "w:tanah-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "enter",
+      "from": "w:jom-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 8,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "living",
+      "from": "w:ruang-0.1",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 10,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "kitchen",
+      "from": "w:terus-0.1",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 18,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "stairs",
+      "from": "w:naik-0.1",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 52,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "bedroom",
+      "from": "w:bilik-bilik-0.3",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 84,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:semuanya-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 88,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "bath",
+      "from": "w:3-0.2",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 36,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:saiz-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 0.5,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:lokasi-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 3.5,
+      "kb": [
+        1.15,
+        1.0
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:berminat-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Teres 2 Tingkat | Tanah Rezab Melayu",
+      "tc_big": "SHAH ALAM\nSEKSYEN 29",
+      "tc_size": 190,
+      "tc_pill": "4 Bilik • 3 Bilik Air",
+      "tc_script": "Taman Rafflesia 7",
+      "cues": {
+        "pill": "w:tingkat",
+        "script": "w:alam"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "approach",
+      "line": "TAMAN RAFFLESIA 7",
+      "pill": "Kampung Lombong, Seksyen 29",
+      "cues": {
+        "pill": "w:kampung"
+      }
+    },
+    {
+      "block": "land",
+      "scene": "rezab",
+      "cues": {
+        "count_from": "s:rezab.start+0.2",
+        "number": "w:46",
+        "unit": "w:unit",
+        "dims": "w:sahaja"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "living",
+      "line": "RUANG TAMU",
+      "pill": "Luas & terang",
+      "cues": {
+        "pill": "w:luas"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "kitchen",
+      "line": "DAPUR",
+      "pill": "Di belakang",
+      "cues": {
+        "pill": "w:dapur"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "stairs",
+      "line": "TINGKAT ATAS ⬆️",
+      "pill": "Bilik-bilik tidur",
+      "cues": {
+        "pill": "w:atas"
+      }
+    },
+    {
+      "block": "rooms",
+      "from": "s:rooms.start",
+      "to": "s:bath.end",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:3"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "SAIZ TANAH",
+      "pill": "20' x 62'",
+      "cues": {
+        "pill": "w:20"
+      }
+    },
+    {
+      "block": "nearby",
+      "scene": "loc",
+      "title": "📍 LOKASI",
+      "items": [
+        [
+          "🏙️",
+          "Kota Kemuning",
+          "Dekat"
+        ],
+        [
+          "🏘️",
+          "Bukit Rimau",
+          "Dekat"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:kota",
+          "w:kota+0.6"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:berminat+0.3",
+        "cta": "w:komen"
+      }
+    }
+  ]
+}
