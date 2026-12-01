@@ -2,8 +2,8 @@
  {
   "file": "voiceover.m4a",
   "start": 0.0,
-  "end": 8.2,
-  "text": " Cari rumah 2 tingkat di Syah Alam. Ini Taman Reflesia tujuh, Kampung Lombong, seksyen 29.",
+  "end": 10.2,
+  "text": " Cari rumah 2 tingkat di Syah Alam? Ini Tamar Reflesia tujuh, Kampung Lombong, seksyen 29, Tanah Rezak, Melayu.",
   "words": [
    {
     "w": " Cari",
@@ -36,23 +36,23 @@
     "e": 2.36
    },
    {
-    "w": " Alam.",
+    "w": " Alam?",
     "s": 2.36,
-    "e": 3.18
+    "e": 3.16
    },
    {
     "w": " Ini",
-    "s": 3.6,
+    "s": 3.54,
     "e": 3.88
    },
    {
-    "w": " Taman",
+    "w": " Tamar",
     "s": 3.88,
-    "e": 4.22
+    "e": 4.28
    },
    {
     "w": " Reflesia",
-    "s": 4.22,
+    "s": 4.28,
     "e": 4.94
    },
    {
@@ -62,7 +62,7 @@
    },
    {
     "w": " Kampung",
-    "s": 5.84,
+    "s": 6.0,
     "e": 6.3
    },
    {
@@ -72,56 +72,56 @@
    },
    {
     "w": " seksyen",
-    "s": 7.02,
+    "s": 7.04,
     "e": 7.34
    },
    {
-    "w": " 29.",
+    "w": " 29,",
     "s": 7.34,
-    "e": 8.2
+    "e": 8.22
+   },
+   {
+    "w": " Tanah",
+    "s": 8.8,
+    "e": 9.08
+   },
+   {
+    "w": " Rezak,",
+    "s": 9.08,
+    "e": 9.42
+   },
+   {
+    "w": " Melayu.",
+    "s": 9.42,
+    "e": 10.2
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 8.76,
-  "end": 14.0,
-  "text": " Tanah rezak Melayu, cuma 46 unit sahaja. Jom masuk.",
+  "start": 10.36,
+  "end": 18.36,
+  "text": " Cuma 46 unit sahaja. Jom masuk. Ruang tamu yang luas, terus ke dapur di belakang.",
   "words": [
    {
-    "w": " Tanah",
-    "s": 8.76,
-    "e": 9.08
-   },
-   {
-    "w": " rezak",
-    "s": 9.08,
-    "e": 9.44
-   },
-   {
-    "w": " Melayu,",
-    "s": 9.44,
-    "e": 10.24
-   },
-   {
-    "w": " cuma",
-    "s": 10.48,
+    "w": " Cuma",
+    "s": 10.36,
     "e": 10.82
    },
    {
     "w": " 46",
     "s": 10.82,
-    "e": 11.68
+    "e": 11.7
    },
    {
     "w": " unit",
-    "s": 11.68,
-    "e": 12.2
+    "s": 11.7,
+    "e": 12.18
    },
    {
     "w": " sahaja.",
-    "s": 12.2,
-    "e": 13.08
+    "s": 12.18,
+    "e": 13.02
    },
    {
     "w": " Jom",
@@ -132,15 +132,7 @@
     "w": " masuk.",
     "s": 13.48,
     "e": 14.0
-   }
-  ]
- },
- {
-  "file": "voiceover.m4a",
-  "start": 14.58,
-  "end": 23.28,
-  "text": " Ruang tamu yang luas, terus ke dapur di belakang. Naik tangga ke tingkat atas, bilik-bilik tidur yang selesa.",
-  "words": [
+   },
    {
     "w": " Ruang",
     "s": 14.58,
@@ -149,26 +141,26 @@
    {
     "w": " tamu",
     "s": 14.9,
-    "e": 15.28
+    "e": 15.26
    },
    {
     "w": " yang",
-    "s": 15.28,
+    "s": 15.26,
     "e": 15.56
    },
    {
     "w": " luas,",
     "s": 15.56,
-    "e": 16.12
+    "e": 16.1
    },
    {
     "w": " terus",
     "s": 16.36,
-    "e": 16.62
+    "e": 16.6
    },
    {
     "w": " ke",
-    "s": 16.62,
+    "s": 16.6,
     "e": 16.86
    },
    {
@@ -184,8 +176,16 @@
    {
     "w": " belakang.",
     "s": 17.58,
-    "e": 18.34
-   },
+    "e": 18.36
+   }
+  ]
+ },
+ {
+  "file": "voiceover.m4a",
+  "start": 18.64,
+  "end": 29.06,
+  "text": " Naik tangga ke tingkat atas, bilik-bilik tidur yang selesa. Semuanya 4 bilik tidur dan 3 bilik air, sesuai untuk keluarga.",
+  "words": [
    {
     "w": " Naik",
     "s": 18.64,
@@ -224,26 +224,18 @@
    {
     "w": " tidur",
     "s": 21.54,
-    "e": 22.06
+    "e": 22.08
    },
    {
     "w": " yang",
-    "s": 22.06,
+    "s": 22.08,
     "e": 22.48
    },
    {
     "w": " selesa.",
     "s": 22.48,
     "e": 23.28
-   }
-  ]
- },
- {
-  "file": "voiceover.m4a",
-  "start": 23.68,
-  "end": 29.16,
-  "text": " Semuanya 4 bilik tidur dan 3 bilik air, sesuai untuk keluarga.",
-  "words": [
+   },
    {
     "w": " Semuanya",
     "s": 23.68,
@@ -267,11 +259,11 @@
    {
     "w": " dan",
     "s": 25.54,
-    "e": 25.92
+    "e": 25.9
    },
    {
     "w": " 3",
-    "s": 25.92,
+    "s": 25.9,
     "e": 26.26
    },
    {
@@ -286,7 +278,7 @@
    },
    {
     "w": " sesuai",
-    "s": 27.52,
+    "s": 27.54,
     "e": 27.94
    },
    {
@@ -297,19 +289,19 @@
    {
     "w": " keluarga.",
     "s": 28.34,
-    "e": 29.16
+    "e": 29.06
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 29.16,
-  "end": 33.32,
+  "start": 29.06,
+  "end": 33.48,
   "text": " Size tanah 20 x 62 kaki",
   "words": [
    {
     "w": " Size",
-    "s": 29.16,
+    "s": 29.06,
     "e": 29.74
    },
    {
@@ -325,103 +317,108 @@
    {
     "w": " x",
     "s": 31.04,
-    "e": 31.56
+    "e": 31.54
    },
    {
     "w": " 62",
-    "s": 31.56,
+    "s": 31.54,
     "e": 32.36
    },
    {
     "w": " kaki",
     "s": 32.36,
-    "e": 33.32
+    "e": 33.48
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 33.32,
-  "end": 37.84,
-  "text": " Lokasi dekat dengan Kota Kemuning dan Bukit Rimau",
+  "start": 33.48,
+  "end": 39.12,
+  "text": " Lokasi dekat dengan Kota Kemuning, Bukit Rimau dan Pucung",
   "words": [
    {
     "w": " Lokasi",
-    "s": 33.32,
-    "e": 34.18
+    "s": 33.48,
+    "e": 34.3
    },
    {
     "w": " dekat",
-    "s": 34.18,
-    "e": 34.68
+    "s": 34.3,
+    "e": 34.8
    },
    {
     "w": " dengan",
-    "s": 34.68,
-    "e": 35.1
+    "s": 34.8,
+    "e": 35.2
    },
    {
     "w": " Kota",
-    "s": 35.1,
-    "e": 35.48
+    "s": 35.2,
+    "e": 35.58
    },
    {
-    "w": " Kemuning",
-    "s": 35.48,
-    "e": 36.04
-   },
-   {
-    "w": " dan",
-    "s": 36.04,
-    "e": 36.76
+    "w": " Kemuning,",
+    "s": 35.58,
+    "e": 36.36
    },
    {
     "w": " Bukit",
-    "s": 36.76,
-    "e": 37.14
+    "s": 36.92,
+    "e": 37.16
    },
    {
     "w": " Rimau",
-    "s": 37.14,
-    "e": 37.84
+    "s": 37.16,
+    "e": 37.74
+   },
+   {
+    "w": " dan",
+    "s": 37.74,
+    "e": 38.24
+   },
+   {
+    "w": " Pucung",
+    "s": 38.24,
+    "e": 39.12
    }
   ]
  },
  {
   "file": "voiceover.m4a",
-  "start": 37.84,
-  "end": 41.7,
-  "text": " Berminat? Komen Reflesia untuk info lanjut",
+  "start": 39.12,
+  "end": 43.28,
+  "text": " Berminat komen Rafflesia untuk info lanjut",
   "words": [
    {
-    "w": " Berminat?",
-    "s": 37.84,
-    "e": 38.94
+    "w": " Berminat",
+    "s": 39.12,
+    "e": 40.34
    },
    {
-    "w": " Komen",
-    "s": 39.18,
-    "e": 39.5
+    "w": " komen",
+    "s": 40.34,
+    "e": 40.86
    },
    {
-    "w": " Reflesia",
-    "s": 39.5,
-    "e": 40.28
+    "w": " Rafflesia",
+    "s": 40.86,
+    "e": 41.7
    },
    {
     "w": " untuk",
-    "s": 40.28,
-    "e": 40.78
+    "s": 41.7,
+    "e": 42.22
    },
    {
     "w": " info",
-    "s": 40.78,
-    "e": 41.18
+    "s": 42.22,
+    "e": 42.7
    },
    {
     "w": " lanjut",
-    "s": 41.18,
-    "e": 41.7
+    "s": 42.7,
+    "e": 43.28
    }
   ]
  }

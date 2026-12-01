@@ -73,7 +73,7 @@
       "id": "living",
       "from": "w:ruang-0.1",
       "src": "assets/clips/walk.mp4",
-      "media_start": 10,
+      "media_start": 16,
       "kb": [
         1.0,
         1.08
@@ -83,7 +83,7 @@
       "id": "kitchen",
       "from": "w:terus-0.1",
       "src": "assets/clips/walk.mp4",
-      "media_start": 18,
+      "media_start": 22,
       "kb": [
         1.0,
         1.08
@@ -252,12 +252,18 @@
           "🏘️",
           "Bukit Rimau",
           "Dekat"
+        ],
+        [
+          "🏙️",
+          "Puchong",
+          "Dekat"
         ]
       ],
       "cues": {
         "items": [
           "w:kota",
-          "w:kota+0.6"
+          "w:kota+0.6",
+          "w:kota+1.2"
         ]
       }
     },
