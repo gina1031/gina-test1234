@@ -1,0 +1,263 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 19,
+    "land_unit": "UNITS ONLY",
+    "land_dims": "Single Storey Terrace",
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "2",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "4 Bed • 2 Bath",
+      "35' Car Porch • 4 Cars",
+      "Open Title • Open to All",
+      "Free Appliances (T&C)"
+    ],
+    "cta": "💬 Comment “HORMAT” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/stills/render_corner.jpg",
+      "kind": "img",
+      "kb": [
+        1.12,
+        1.0
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:it's-0.15",
+      "src": "assets/stills/raw/render_front.jpg",
+      "kind": "card",
+      "top": 800,
+      "kb": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:only-0.15",
+      "src": "assets/stills/raw/render_aerial.jpg",
+      "kind": "card",
+      "top": 1060
+    },
+    {
+      "id": "land",
+      "from": "w:the-0.15",
+      "src": "assets/stills/raw/plan_end.jpg",
+      "kind": "pan"
+    },
+    {
+      "id": "rooms",
+      "from": "w:with-0.15",
+      "src": "assets/stills/raw/plan_intermediate.jpg",
+      "kind": "pan",
+      "dir": "up"
+    },
+    {
+      "id": "porch",
+      "from": "w:car-0.15",
+      "src": "assets/stills/raw/render_aerial.jpg",
+      "kind": "card",
+      "top": 1000,
+      "kb": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "id": "backyard",
+      "from": "w:backyard-0.6",
+      "src": "assets/stills/backyard.jpg",
+      "kind": "img",
+      "kb": [
+        1.0,
+        1.12
+      ]
+    },
+    {
+      "id": "nostairs",
+      "from": "w:no-0.15",
+      "src": "assets/clips/walk.mp4",
+      "media_start": 12,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "free",
+      "from": "w:buyers-0.75",
+      "src": "assets/stills/raw/appliances.jpg",
+      "kind": "card",
+      "top": 300,
+      "focus": [
+        {
+          "at": "w:fridge-0.25",
+          "x": 15.6,
+          "y": 47,
+          "s": 2.4
+        },
+        {
+          "at": "w:washing-0.25",
+          "x": 37,
+          "y": 52,
+          "s": 2.4
+        },
+        {
+          "at": "w:55-inch-0.25",
+          "x": 60.6,
+          "y": 50,
+          "s": 2.2
+        },
+        {
+          "at": "w:ceiling-0.25",
+          "x": 70.4,
+          "y": 30,
+          "s": 2.2
+        },
+        {
+          "at": "w:inverter-0.25",
+          "x": 87,
+          "y": 48,
+          "s": 2.4
+        }
+      ],
+      "focus_out": "w:subject-0.1"
+    },
+    {
+      "id": "map",
+      "from": "w:it's#3-0.15",
+      "src": "assets/stills/raw/map.jpg",
+      "kind": "card",
+      "top": 720,
+      "pin": {
+        "x": 14.3,
+        "y": 83.8,
+        "at": "w:close+0.1"
+      }
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/render_aerial.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Open to Everyone",
+      "tc_big": "ONLY 7KM\nTO KSL MALL",
+      "tc_size": 175,
+      "tc_pill": "Single Storey • 19 Units",
+      "tc_script": "Taman Dato Hormat",
+      "cues": {
+        "pill": "w:klang",
+        "script": "w:hormat"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Open to everyone",
+      "cues": {
+        "pill": "w:everyone"
+      }
+    },
+    {
+      "block": "land",
+      "scene": "units",
+      "cues": {
+        "count_from": "s:units.start+0.1",
+        "number": "w:19",
+        "unit": "w:units",
+        "dims": "w:units+0.4"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "20' x 101' ~ 116'",
+      "cues": {
+        "pill": "w:20"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "porch",
+      "line": "CAR PORCH 35' 🚗",
+      "pill": "Fits up to 4 cars",
+      "cues": {
+        "pill": "w:4#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "backyard",
+      "line": "BACKYARD 🌳",
+      "pill": "Up to 30'",
+      "cues": {
+        "pill": "w:30"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "nostairs",
+      "line": "NO STAIRS ✅",
+      "pill": "Easy for the whole family",
+      "cues": {
+        "pill": "w:easy"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "map",
+      "line": "📍 LOCATION",
+      "pill": "7km to KSL Mall • SKVE",
+      "cues": {
+        "pill": "w:skve"
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}

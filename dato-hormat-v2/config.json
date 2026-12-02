@@ -23,6 +23,7 @@
     "cta_title": "INTERESTED? 👀",
     "cta_checks": [
       "4 Bed • 2 Bath",
+      "35' Car Porch • 4 Cars",
       "Open Title • Open to All",
       "Free Appliances (T&C)"
     ],
@@ -69,6 +70,27 @@
       "src": "assets/stills/raw/plan_intermediate.jpg",
       "kind": "pan",
       "dir": "up"
+    },
+    {
+      "id": "porch",
+      "from": "w:car-0.15",
+      "src": "assets/stills/raw/render_aerial.jpg",
+      "kind": "card",
+      "top": 1000,
+      "kb": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "id": "backyard",
+      "from": "w:backyard-0.6",
+      "src": "assets/stills/backyard.jpg",
+      "kind": "img",
+      "kb": [
+        1.0,
+        1.12
+      ]
     },
     {
       "id": "nostairs",
@@ -191,6 +213,24 @@
       "cues": {
         "bed": "w:4",
         "bath": "w:2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "porch",
+      "line": "CAR PORCH 35' 🚗",
+      "pill": "Fits up to 4 cars",
+      "cues": {
+        "pill": "w:4#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "backyard",
+      "line": "BACKYARD 🌳",
+      "pill": "Up to 30'",
+      "cues": {
+        "pill": "w:30"
       }
     },
     {
