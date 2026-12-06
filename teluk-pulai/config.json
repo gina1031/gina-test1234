@@ -1,0 +1,49 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 2,
+    "land_unit": "UNITS ONLY",
+    "land_dims": "Semi-D • Double Storey",
+    "bedrooms": "5",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": ["5 Bed • 4 Bath", "Semi-D • Open Title", "Near MPK Klang"],
+    "cta": "💬 Comment “PULAI” for more info"
+  },
+  "scenes": [
+    {"id": "hook", "from": 0, "src": "assets/clips/clip3.mp4", "media_start": 3, "kb": [1.08, 1.0]},
+    {"id": "open", "from": "w:it's-0.15", "src": "assets/clips/clip1.mp4", "media_start": 1, "kb": [1.0, 1.08]},
+    {"id": "units", "from": "w:only-0.15", "src": "assets/clips/clip1.mp4", "media_start": 5, "kb": [1.08, 1.0]},
+    {"id": "rooms", "from": "w:5-0.2", "src": "assets/clips/clip5.mp4", "media_start": 0, "kb": [1.0, 1.08]},
+    {"id": "land", "from": "w:the-0.15", "src": "assets/clips/clip1.mp4", "media_start": 11, "kb": [1.0, 1.08]},
+    {"id": "builtup", "from": "w:and#2-0.1", "src": "assets/clips/clip3.mp4", "media_start": 11, "kb": [1.08, 1.0]},
+    {"id": "side", "from": "w:plenty-0.15", "src": "assets/clips/clip1.mp4", "media_start": 16, "kb": [1.0, 1.08]},
+    {"id": "location", "from": "w:it's#3-0.15", "src": "assets/clips/clip2.mp4", "media_start": 5, "kb": [1.0, 1.1]},
+    {"id": "cta", "from": "w:interested-0.2", "src": "assets/stills/front.jpg", "kind": "blur", "kb": [1.1, 1.25]}
+  ],
+  "graphics": [
+    {"block": "titlecard", "scene": "hook", "tc_top": "Open Title | Open to Everyone", "tc_big": "NEAR\nMPK KLANG", "tc_size": 170, "tc_pill": "Semi-D • 5 Bedrooms", "tc_script": "Teluk Pulai, Klang", "cues": {"pill": "w:double-storey", "script": "w:pulai"}},
+    {"block": "text", "scene": "open", "line": "OPEN TITLE ✅", "pill": "Open to everyone", "cues": {"pill": "w:everyone"}},
+    {"block": "land", "scene": "units", "cues": {"count_from": "s:units.start+0.1", "number": "w:2", "unit": "w:units", "dims": "w:units+0.3"}},
+    {"block": "rooms", "scene": "rooms", "cues": {"bed": "w:5", "bath": "w:4"}},
+    {"block": "text", "scene": "land", "line": "LAND SIZE", "pill": "From 3,337 sq ft", "cues": {"pill": "w:3,337"}},
+    {"block": "text", "scene": "builtup", "line": "BUILT-UP", "pill": "From 2,370 sq ft", "cues": {"pill": "w:2,370"}},
+    {"block": "text", "scene": "side", "line": "SIDE SPACE 🌳", "pill": "Plenty of room", "cues": {"pill": "w:space"}},
+    {"block": "nearby", "from": "s:location.start", "to": "s:location.end", "title": "📍 LOCATION", "items": [["🏛️", "MPK Klang", "Near"], ["🏙️", "Klang town centre", "Near"], ["🚗", "Easy to go anywhere", "✅"]], "cues": {"items": ["w:mpk#2", "w:town", "w:easy"]}},
+    {"block": "cta", "scene": "cta", "cues": {"checks": "w:interested+0.3", "cta": "w:comment"}}
+  ]
+}

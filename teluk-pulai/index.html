@@ -1,0 +1,450 @@
+<!doctype html>
+<!-- Property-tour template. Edit config.json (and styles here), then run `python3 build.py` to regenerate index.html -->
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Mont"; src: url("assets/fonts/montserrat-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Mont"; src: url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Mont"; src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); font-weight: 900; }
+      @font-face { font-family: "Mont"; src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin-400-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Play"; src: url("assets/fonts/playfair-display-latin-600-italic.woff2") format("woff2"); font-style: italic; font-weight: 600; }
+      @font-face { font-family: "Emoji"; src: url("assets/fonts/noto-color-emoji-emoji-400-normal.woff2") format("woff2"); }
+      :root { --ground: #0d0d0d; --ink: #ffffff; --accent: #ffd400; --green: #0f8a4c; --red: #e0242b; --deep: #10233f; --font-display: "Mont", "Emoji", sans-serif; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: var(--font-display); color: var(--ink); }
+      .clip { position: absolute; inset: 0; }
+      video.clip, img.clip { width: 1080px; height: 1920px; object-fit: cover; }
+      .bg-blur { filter: blur(18px) brightness(0.55); }
+      .shade-top { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 40%); }
+      .shade-bot { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 30%); }
+      .t-stroke { text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 0 24px rgba(0,0,0,.55); -webkit-text-stroke: 3px #000; paint-order: stroke fill; }
+      .cx { position: absolute; left: 40px; right: 40px; text-align: center; }
+      .y { color: var(--accent); }
+      .pill { display: inline-block; background: #000; color: #fff; padding: 18px 34px; border-radius: 22px; font-weight: 900; font-size: 58px; white-space: nowrap; }
+      .pill.y { background: var(--accent); color: #000; }
+      .pill.g { background: var(--green); color: #fff; }
+      .tag { display: inline-block; padding: 14px 30px; border-radius: 999px; font-weight: 900; font-size: 44px; white-space: nowrap; }
+
+      /* captions */
+      #captions { pointer-events: none; }
+      .cap { position: absolute; left: 50px; right: 50px; top: 1560px; text-align: center; font-weight: 900; font-size: 64px; line-height: 1.15; visibility: hidden;
+             text-shadow: 0 5px 0 rgba(0,0,0,.45), 0 0 18px rgba(0,0,0,.6); -webkit-text-stroke: 3px #000; paint-order: stroke fill; }
+      .cw { color: #fff; }
+
+      /* hook */
+      #hook-a { top: 330px; font-weight: 900; font-size: 80px; }
+      #hook-a .tag { background: var(--accent); color: #000; font-size: 76px; padding: 16px 40px; }
+      #hook-b { top: 500px; font-weight: 900; font-size: 116px; line-height: 1.02; }
+
+      /* location */
+      #loc { position: absolute; left: 60px; right: 60px; top: 1120px; }
+      #loc .card { background: rgba(255,255,255,.96); color: #111; border-radius: 34px; padding: 30px 40px; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+      #loc .l1 { font-weight: 900; font-size: 70px; }
+      #loc .l2 { font-weight: 800; font-size: 44px; color: #333; margin-top: 4px; }
+      #loc .l3 { font-weight: 600; font-size: 34px; color: #555; margin-top: 6px; }
+      #loc-chip { margin-top: 20px; }
+      #loc-chip .tag { background: var(--green); color: #fff; }
+
+      /* rooms */
+      #bilik-num { top: 300px; font-weight: 900; font-size: 280px; line-height: 1; }
+      #bilik-word { top: 590px; font-weight: 900; font-size: 92px; }
+      #bilikair { top: 760px; }
+
+      /* land size */
+      #best { top: 300px; }
+      #luas-num { top: 520px; font-weight: 900; font-size: 230px; line-height: 1; letter-spacing: -0.04em; }
+      #luas-unit { top: 770px; font-weight: 900; font-size: 84px; }
+      #luas-dim { top: 920px; }
+
+      /* side */
+      #side-a { top: 300px; font-weight: 900; font-size: 92px; line-height: 1.05; }
+      #side-b { top: 560px; font-weight: 900; font-size: 140px; }
+      #cars-row { position: absolute; top: 760px; left: 0; right: 0; display: flex; justify-content: center; gap: 26px; }
+      #cars-row span { font-size: 130px; display: inline-block; }
+
+      /* game changer list */
+      #gc-title { top: 300px; font-weight: 900; font-size: 84px; line-height: 1.08; }
+      #gc-list { position: absolute; top: 620px; left: 110px; right: 110px; display: flex; flex-direction: column; gap: 36px; }
+      .item { background: rgba(255,255,255,.95); color: #111; border-radius: 28px; padding: 30px 36px; font-weight: 800; font-size: 60px; display: flex; align-items: center; gap: 24px; white-space: nowrap; }
+      .item .e { font-size: 68px; }
+
+      /* ready */
+      #ready-a { top: 330px; }
+      #ready-b { top: 470px; font-weight: 900; font-size: 84px; }
+
+      /* price */
+      #dp { top: 220px; font-weight: 900; font-size: 120px; line-height: 1; }
+      #dp-sub { top: 360px; font-weight: 900; font-size: 64px; }
+      #price-card { position: absolute; top: 560px; left: 70px; right: 70px; background: #fff; color: #111; border-radius: 40px; padding: 46px 50px 40px; text-align: center; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
+      #spa { white-space: nowrap; font-weight: 800; font-size: 54px; color: #666; position: relative; display: inline-block; }
+      #spa-strike { position: absolute; left: -10px; right: -10px; top: 50%; height: 8px; background: var(--red); transform-origin: left center; border-radius: 4px; }
+      #net-label { margin-top: 24px; font-weight: 900; font-size: 46px; letter-spacing: .1em; color: var(--deep); }
+      #net { white-space: nowrap; font-weight: 900; font-size: 132px; line-height: 1; color: var(--red); letter-spacing: -0.04em; }
+      #fine { margin-top: 22px; font-weight: 600; font-size: 30px; color: #555; }
+      #bonus { top: 1060px; }
+      #bonus .tag { background: var(--green); color: #fff; font-size: 42px; }
+      #cta { top: 1250px; }
+      #cta .pill { font-size: 48px; background: #0f8a4c; color: #fff; }
+      /* cta block (no price) */
+      #cta-title { top: 300px; font-weight: 900; font-size: 84px; line-height: 1.08; }
+      #cta-list { position: absolute; top: 560px; left: 70px; right: 70px; }
+      .check { white-space: nowrap; font-weight: 900; font-size: 54px; margin-bottom: 40px; background: rgba(0,0,0,.55); padding: 26px 30px; border-radius: 28px; display: flex; gap: 20px; align-items: center; }
+      .check .bx { background: var(--green); width: 74px; height: 74px; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 50px; flex: none; }
+      #flash { background: #fff; opacity: 0; }
+
+      /* ===== titlecard block (any theme) ===== */
+      #tc-top { top: 660px; font-weight: 700; font-size: 54px; text-shadow: 0 3px 10px rgba(0,0,0,.7); }
+      #tc-big { top: 740px; font-family: "Anton", sans-serif; font-size: 250px; line-height: 0.95; color: #ffd60a; text-transform: uppercase;
+                -webkit-text-stroke: 5px #111; paint-order: stroke fill; text-shadow: 0 10px 0 rgba(0,0,0,.35), 0 0 40px rgba(0,0,0,.35); }
+      #tc-pill { top: 1230px; }
+      #tc-pill span { display: inline-block; background: #fff; color: #111; font-weight: 700; font-size: 52px; padding: 10px 34px; border-radius: 14px; }
+      #tc-script { top: 1335px; font-family: "Play", serif; font-style: italic; font-weight: 600; font-size: 74px; text-shadow: 0 3px 12px rgba(0,0,0,.75); }
+      #tc-corner { position: absolute; top: 380px; right: 70px; font-family: "Play", serif; font-style: italic; font-size: 52px; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+
+      /* ===== phone number (config "phone") ===== */
+      #phone-mark { pointer-events: none; }
+      #phone { position: absolute; top: 205px; right: 60px; font-family: "Play", serif; font-style: italic; font-weight: 600; font-size: 50px;
+               color: #fff; letter-spacing: 0.02em; text-shadow: 0 2px 4px rgba(0,0,0,.95), 0 0 14px rgba(0,0,0,.8);
+               background: rgba(0,0,0,.38); padding: 2px 18px 6px; border-radius: 14px; }
+      #cta-phone { top: 1370px; font-weight: 800; font-size: 56px; text-shadow: 0 3px 10px rgba(0,0,0,.8); }
+
+      /* ===== theme add-on: luxe (use "theme": "clean luxe") — dark, serif italic, gold ===== */
+      .theme-luxe .t-stroke, .theme-luxe #tc-big { font-family: "Play", serif !important; font-style: italic; font-weight: 600; text-transform: none;
+                               letter-spacing: 0; -webkit-text-stroke: 0; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.7); }
+      .theme-luxe #tc-big { color: #f3d27a !important; line-height: 1.02; }
+      .theme-luxe .y { color: #f3d27a; }
+      .theme-luxe .pill, .theme-luxe .pill.y, .theme-luxe .pill.g, .theme-luxe .tag, .theme-luxe #tc-pill span {
+               background: rgba(12,16,28,.72) !important; color: #f3d27a !important; border: 2px solid #d4af37; border-radius: 999px; font-weight: 700; }
+      .theme-luxe #cta .pill { background: #d4af37 !important; color: #0c101c !important; }
+      .theme-luxe .check, .theme-luxe .nb-row, .theme-luxe .item { background: rgba(12,16,28,.8) !important; color: #fff !important; border: 1.5px solid rgba(212,175,55,.6); }
+      .theme-luxe .check .bx { background: #d4af37 !important; color: #0c101c !important; }
+      .theme-luxe .nb-t { background: #d4af37; color: #0c101c; }
+      .theme-luxe .shade-top { background: linear-gradient(180deg, rgba(5,8,16,.65) 0%, rgba(5,8,16,0) 45%); }
+      .theme-luxe #flash { background: #f3d27a; }
+
+      /* ===== theme add-on: promo (use "theme": "clean promo") — red/yellow sale style ===== */
+      .theme-promo .t-stroke { display: inline-block; left: 50%; right: auto; transform-origin: center; translate: -50% 0; background: #e11d2e; color: #fff;
+                               padding: 6px 30px; border-radius: 10px; -webkit-text-stroke: 0; text-shadow: none; box-shadow: 0 8px 0 #8f0f1b; }
+      .theme-promo #bilik-num, .theme-promo #luas-num { background: none; box-shadow: none; color: #ffd60a; -webkit-text-stroke: 6px #e11d2e; }
+      .theme-promo #tc-big { color: #ffd60a; -webkit-text-stroke: 7px #e11d2e; text-shadow: 0 12px 0 #8f0f1b; }
+      .theme-promo .pill, .theme-promo .pill.y, .theme-promo .pill.g, .theme-promo .tag, .theme-promo #tc-pill span {
+               background: #ffd60a !important; color: #111 !important; border: 4px solid #111; border-radius: 12px; font-weight: 900; rotate: -3deg; display: inline-block; }
+      .theme-promo #cta .pill { background: #e11d2e !important; color: #fff !important; border-color: #fff; }
+      .theme-promo .cap-in { background: #ffd60a; color: #111; padding: 2px 14px; border-radius: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+      .theme-promo .cap .cw { color: #111; }
+      .theme-promo .cap { -webkit-text-stroke: 0; text-shadow: none; line-height: 1.35; }
+      .theme-promo #captions { background: none; }
+      .theme-promo .check .bx, .theme-promo .nb-t { background: #e11d2e !important; color: #fff !important; }
+
+      /* ===== theme add-on: card (use "theme": "clean card") — modern boxed labels, green accent ===== */
+      .theme-card .t-stroke { display: inline-block; left: 50%; right: auto; translate: -50% 0; background: rgba(17,17,17,.78); color: #fff;
+                              font-family: "Mont", "Emoji", sans-serif; font-weight: 800; text-transform: none; letter-spacing: -0.01em;
+                              padding: 12px 34px; border-radius: 26px; -webkit-text-stroke: 0; text-shadow: none; }
+      .theme-card #bilik-num, .theme-card #luas-num { color: #22c55e; }
+      .theme-card .y { color: #4ade80; }
+      .theme-card #tc-big { font-family: "Mont", sans-serif; font-weight: 900; color: #fff; -webkit-text-stroke: 0; text-transform: none;
+                            letter-spacing: -0.04em; text-shadow: 0 6px 24px rgba(0,0,0,.6); }
+      .theme-card .pill, .theme-card .pill.y, .theme-card .pill.g, .theme-card .tag, .theme-card #tc-pill span {
+               background: #22c55e !important; color: #fff !important; border-radius: 999px; font-weight: 800; }
+      .theme-card .cap { -webkit-text-stroke: 0; text-shadow: none; }
+      .theme-card .cap-in { background: #fff; color: #111; padding: 4px 16px; border-radius: 10px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+      .theme-card .cap .cw { color: #111; }
+      .theme-card #captions { background: none; }
+      .theme-card .check .bx, .theme-card .nb-t { background: #22c55e !important; color: #fff !important; }
+
+      /* ===== animated scene kinds ===== */
+      .scard, .span { overflow: hidden; }
+      .scard .sc-bg, .span .sc-bg { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+      .sc-wrap { position: absolute; border-radius: 30px; overflow: hidden; border: 6px solid #fff; box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(0,0,0,.2); }
+      .sc-zoom { position: absolute; inset: 0; }
+      .sc-fg { width: 100%; height: 100%; display: block; object-fit: cover; }
+      .sc-pin { position: absolute; width: 0; height: 0; }
+      .pin-dot { position: absolute; left: -45px; top: -88px; font-size: 90px; filter: drop-shadow(0 6px 6px rgba(0,0,0,.5)); }
+      .pin-pulse { position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border-radius: 50%; background: rgba(255,214,10,.55); border: 4px solid #ffd60a; }
+      .span .sc-pan { position: absolute; left: 0; top: 0; width: 1080px; }
+      .tcl { display: block; }
+      #tc-shine { position: absolute; top: 0; bottom: 0; left: 0; width: 100%; pointer-events: none; mix-blend-mode: overlay;
+                  background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.85) 50%, transparent 65%); }
+
+      /* ===== nearby block ===== */
+      #nb-title { top: 300px; font-weight: 900; font-size: 84px; }
+      #nb-list { position: absolute; top: 470px; left: 70px; right: 70px; display: flex; flex-direction: column; gap: 26px; }
+      .nb-row { display: flex; align-items: center; gap: 22px; background: rgba(255,255,255,.95); color: #111; border-radius: 22px; padding: 22px 30px; }
+      .nb-e { font-size: 56px; }
+      .nb-p { flex: 1; font-weight: 800; font-size: 46px; line-height: 1.1; }
+      .nb-t { font-weight: 900; font-size: 40px; background: #111; color: #ffd60a; border-radius: 12px; padding: 8px 16px; white-space: nowrap; }
+
+      /* ===== theme: clean (TikTok-style: plain white captions, Anton headings, white pills) ===== */
+      .theme-clean .cap { top: 1500px; font-weight: 700; font-size: 54px; -webkit-text-stroke: 2px rgba(0,0,0,.55); paint-order: stroke fill;
+                          text-shadow: 0 2px 4px rgba(0,0,0,.9), 0 0 18px rgba(0,0,0,.7); }
+      .theme-clean #captions { background: linear-gradient(0deg, rgba(0,0,0,0) 6%, rgba(0,0,0,.42) 14%, rgba(0,0,0,.42) 20%, rgba(0,0,0,0) 26%); }
+      .theme-clean #luas-num { font-size: 260px; }
+      .theme-clean #luas-unit { top: 830px; }
+      .theme-clean #luas-dim { top: 960px; }
+      .theme-clean #bilik-num { font-size: 260px; }
+      .theme-clean #bilik-word { top: 620px; }
+      .theme-clean #bilikair { top: 770px; }
+      .theme-clean #cta .pill { background: #ffd60a; color: #111; }
+      .theme-clean .t-stroke { font-family: "Anton", "Emoji", sans-serif; font-weight: 400; letter-spacing: 0.01em; text-transform: uppercase;
+                               -webkit-text-stroke: 4px #111; text-shadow: 0 8px 0 rgba(0,0,0,.3), 0 0 30px rgba(0,0,0,.35); }
+      .theme-clean .y { color: #ffd60a; }
+      .theme-clean .pill, .theme-clean .pill.y, .theme-clean .pill.g { background: #fff; color: #111; font-weight: 700; border-radius: 14px; }
+      .theme-clean .tag { background: #fff !important; color: #111 !important; border-radius: 14px; font-weight: 700; }
+      .theme-clean .shade-top { background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 35%); }
+      .theme-clean .check { background: rgba(255,255,255,.95); color: #111; }
+      .theme-clean .check .bx { background: #111; color: #ffd60a; }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="theme-clean" data-composition-id="main" data-start="0" data-duration="35.5" data-width="1080" data-height="1920">
+
+      <!-- ===== SCENES (cut on voiceover words) ===== -->
+      <video id="sc-hook" class="clip" src="assets/clips/clip3.mp4" data-start="0.0" data-duration="7.11" data-media-start="3" muted data-track-index="0"></video>
+      <video id="sc-open" class="clip" src="assets/clips/clip1.mp4" data-start="6.61" data-duration="3.5" data-media-start="1" muted data-track-index="0"></video>
+      <video id="sc-units" class="clip" src="assets/clips/clip1.mp4" data-start="9.61" data-duration="1.67" data-media-start="5" muted data-track-index="0"></video>
+      <video id="sc-rooms" class="clip" src="assets/clips/clip5.mp4" data-start="10.78" data-duration="4.67" data-media-start="0" muted data-track-index="0"></video>
+      <video id="sc-land" class="clip" src="assets/clips/clip1.mp4" data-start="14.95" data-duration="4.19" data-media-start="11" muted data-track-index="0"></video>
+      <video id="sc-builtup" class="clip" src="assets/clips/clip3.mp4" data-start="18.64" data-duration="5.15" data-media-start="11" muted data-track-index="0"></video>
+      <video id="sc-side" class="clip" src="assets/clips/clip1.mp4" data-start="23.29" data-duration="2.58" data-media-start="16" muted data-track-index="0"></video>
+      <video id="sc-location" class="clip" src="assets/clips/clip2.mp4" data-start="25.37" data-duration="5.71" data-media-start="5" muted data-track-index="0"></video>
+      <img id="sc-cta" class="clip bg-blur" src="assets/stills/front.jpg" data-start="30.58" data-duration="4.92" data-track-index="0" />
+
+      <!-- ===== GRAPHICS ===== -->
+      <div id="g0-titlecard" class="clip" data-start="0.0" data-duration="6.61" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="tc-top" class="cx" style="font-size:54px;white-space:nowrap">Open Title | Open to Everyone</div>
+        <div id="tc-big" class="cx" style="font-size:170px"><span class="tcl">NEAR</span><span class="tcl">MPK KLANG</span><div id="tc-shine"></div></div>
+        <div id="tc-pill" class="cx" style="top:1103px"><span>Semi-D • 5 Bedrooms</span></div>
+        <div id="tc-script" class="cx" style="top:1208px;font-size:74px">Teluk Pulai, Klang</div>
+      </div>
+
+      <div id="g1-text" class="clip" data-start="6.61" data-duration="3.0" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="tx1" class="cx t-stroke" style="top:330px;font-weight:900;font-size:92px">OPEN TITLE ✅</div>
+        <div id="tx1-p" class="cx" style="top:490px"><span class="pill y">Open to everyone</span></div>
+      </div>
+
+      <div id="g2-land" class="clip" data-start="9.61" data-duration="1.17" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="best" class="cx"><span class="pill">LIMITED UNITS 🔥</span></div>
+        <div id="luas-num" class="cx t-stroke y">0</div>
+        <div id="luas-unit" class="cx t-stroke">UNITS ONLY</div>
+        <div id="luas-dim" class="cx"><span class="tag" style="background:#fff;color:#111">Semi-D • Double Storey</span></div>
+      </div>
+
+      <div id="g3-rooms" class="clip" data-start="10.78" data-duration="4.17" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="bilik-num" class="cx t-stroke y">5</div>
+        <div id="bilik-word" class="cx t-stroke">BEDROOMS 🛏️</div>
+        <div id="bilikair" class="cx"><span class="pill y">+ 4 BATHROOMS 🚿</span></div>
+      </div>
+
+      <div id="g4-text" class="clip" data-start="14.95" data-duration="3.69" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="tx2" class="cx t-stroke" style="top:330px;font-weight:900;font-size:92px">LAND SIZE</div>
+        <div id="tx2-p" class="cx" style="top:490px"><span class="pill y">From 3,337 sq ft</span></div>
+      </div>
+
+      <div id="g5-text" class="clip" data-start="18.64" data-duration="4.65" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="tx3" class="cx t-stroke" style="top:330px;font-weight:900;font-size:92px">BUILT-UP</div>
+        <div id="tx3-p" class="cx" style="top:490px"><span class="pill y">From 2,370 sq ft</span></div>
+      </div>
+
+      <div id="g6-text" class="clip" data-start="23.29" data-duration="2.08" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="tx4" class="cx t-stroke" style="top:330px;font-weight:900;font-size:92px">SIDE SPACE 🌳</div>
+        <div id="tx4-p" class="cx" style="top:490px"><span class="pill y">Plenty of room</span></div>
+      </div>
+
+      <div id="g7-nearby" class="clip" data-start="25.37" data-duration="5.21" data-track-index="1">
+        <div class="shade-top"></div>
+        <div id="nb-title" class="cx t-stroke">📍 LOCATION</div>
+        <div id="nb-list">
+          <div class="nb-row"><span class="nb-e">🏛️</span><span class="nb-p">MPK Klang</span><span class="nb-t">Near</span></div>
+          <div class="nb-row"><span class="nb-e">🏙️</span><span class="nb-p">Klang town centre</span><span class="nb-t">Near</span></div>
+          <div class="nb-row"><span class="nb-e">🚗</span><span class="nb-p">Easy to go anywhere</span><span class="nb-t">✅</span></div>
+        </div>
+      </div>
+
+      <div id="g8-cta" class="clip" data-start="30.58" data-duration="4.92" data-track-index="1">
+        <div id="cta-title" class="cx t-stroke">INTERESTED? 👀</div>
+        <div id="cta-list">
+          <div class="check"><span class="bx">✓</span>5 Bed • 4 Bath</div>
+          <div class="check"><span class="bx">✓</span>Semi-D • Open Title</div>
+          <div class="check"><span class="bx">✓</span>Near MPK Klang</div>
+        </div>
+        <div id="cta" class="cx"><span class="pill" style="font-size:45px">💬 Comment “PULAI” for more info</span></div>
+      </div>
+
+      <!-- ===== CAPTIONS (word-synced) ===== -->
+      <div id="captions" class="clip" data-start="0" data-duration="35.5" data-track-index="2">
+        <div class="cap" id="cap0"><span class="cap-in"><span class="cw" id="cw0_0">Looking</span> <span class="cw" id="cw0_1">for</span> <span class="cw" id="cw0_2">a</span> <span class="cw" id="cw0_3">big</span></span></div>
+        <div class="cap" id="cap1"><span class="cap-in"><span class="cw" id="cw1_0">semi-D</span> <span class="cw" id="cw1_1">near</span> <span class="cw" id="cw1_2">MPK</span> <span class="cw" id="cw1_3">Klang?</span></span></div>
+        <div class="cap" id="cap2"><span class="cap-in"><span class="cw" id="cw2_0">This</span> <span class="cw" id="cw2_1">is</span> <span class="cw" id="cw2_2">a</span> <span class="cw" id="cw2_3">double-storey</span> <span class="cw" id="cw2_4">semi-D</span></span></div>
+        <div class="cap" id="cap3"><span class="cap-in"><span class="cw" id="cw3_0">in</span> <span class="cw" id="cw3_1">Teluk</span> <span class="cw" id="cw3_2">Pulai,</span> <span class="cw" id="cw3_3">Klang.</span></span></div>
+        <div class="cap" id="cap4"><span class="cap-in"><span class="cw" id="cw4_0">It&#x27;s</span> <span class="cw" id="cw4_1">open</span> <span class="cw" id="cw4_2">title,</span></span></div>
+        <div class="cap" id="cap5"><span class="cap-in"><span class="cw" id="cw5_0">so</span> <span class="cw" id="cw5_1">it&#x27;s</span> <span class="cw" id="cw5_2">open</span> <span class="cw" id="cw5_3">to</span> <span class="cw" id="cw5_4">everyone.</span></span></div>
+        <div class="cap" id="cap6"><span class="cap-in"><span class="cw" id="cw6_0">Only</span> <span class="cw" id="cw6_1">2</span> <span class="cw" id="cw6_2">units.</span></span></div>
+        <div class="cap" id="cap7"><span class="cap-in"><span class="cw" id="cw7_0">5</span> <span class="cw" id="cw7_1">bedrooms</span> <span class="cw" id="cw7_2">and</span> <span class="cw" id="cw7_3">4</span> <span class="cw" id="cw7_4">bathrooms,</span></span></div>
+        <div class="cap" id="cap8"><span class="cap-in"><span class="cw" id="cw8_0">perfect</span> <span class="cw" id="cw8_1">for</span> <span class="cw" id="cw8_2">a</span> <span class="cw" id="cw8_3">big</span> <span class="cw" id="cw8_4">family.</span></span></div>
+        <div class="cap" id="cap9"><span class="cap-in"><span class="cw" id="cw9_0">The</span> <span class="cw" id="cw9_1">land</span> <span class="cw" id="cw9_2">is</span> <span class="cw" id="cw9_3">from</span></span></div>
+        <div class="cap" id="cap10"><span class="cap-in"><span class="cw" id="cw10_0">3,337</span> <span class="cw" id="cw10_1">sq</span> <span class="cw" id="cw10_2">ft,</span></span></div>
+        <div class="cap" id="cap11"><span class="cap-in"><span class="cw" id="cw11_0">and</span> <span class="cw" id="cw11_1">the</span> <span class="cw" id="cw11_2">built-up</span> <span class="cw" id="cw11_3">is</span></span></div>
+        <div class="cap" id="cap12"><span class="cap-in"><span class="cw" id="cw12_0">from</span> <span class="cw" id="cw12_1">2,370</span> <span class="cw" id="cw12_2">sq</span> <span class="cw" id="cw12_3">ft.</span></span></div>
+        <div class="cap" id="cap13"><span class="cap-in"><span class="cw" id="cw13_0">Plenty</span> <span class="cw" id="cw13_1">of</span> <span class="cw" id="cw13_2">side</span> <span class="cw" id="cw13_3">space</span> <span class="cw" id="cw13_4">too.</span></span></div>
+        <div class="cap" id="cap14"><span class="cap-in"><span class="cw" id="cw14_0">It&#x27;s</span> <span class="cw" id="cw14_1">right</span> <span class="cw" id="cw14_2">near</span> <span class="cw" id="cw14_3">MPK</span> <span class="cw" id="cw14_4">Klang</span></span></div>
+        <div class="cap" id="cap15"><span class="cap-in"><span class="cw" id="cw15_0">and</span> <span class="cw" id="cw15_1">the</span> <span class="cw" id="cw15_2">town</span> <span class="cw" id="cw15_3">centre,</span></span></div>
+        <div class="cap" id="cap16"><span class="cap-in"><span class="cw" id="cw16_0">easy</span> <span class="cw" id="cw16_1">to</span> <span class="cw" id="cw16_2">go</span> <span class="cw" id="cw16_3">anywhere.</span></span></div>
+        <div class="cap" id="cap17"><span class="cap-in"><span class="cw" id="cw17_0">Interested?</span> <span class="cw" id="cw17_1">Comment</span> <span class="cw" id="cw17_2">PULAI</span> <span class="cw" id="cw17_3">for</span> <span class="cw" id="cw17_4">more</span> <span class="cw" id="cw17_5">info.</span></span></div>
+      </div>
+
+      <div id="flash" class="clip" data-start="0" data-duration="35.5" data-track-index="2"></div>
+
+      <!-- ===== VOICEOVER (long pauses tightened) ===== -->
+      <audio id="vo-0" src="assets/vo/voiceover.m4a" data-start="0.0" data-duration="10.85" data-media-start="0.0" data-volume="1" data-track-index="9"></audio>
+      <audio id="vo-1" src="assets/vo/voiceover.m4a" data-start="10.85" data-duration="22.45" data-media-start="11.05" data-volume="1" data-track-index="9"></audio>
+
+      <!-- ===== MUSIC BED ===== -->
+      <audio id="bed" src="assets/sfx/bed.m4a" data-start="0" data-duration="35.5" data-media-start="0" data-volume="0.15" data-fade-out="1.2" data-track-index="3"></audio>
+
+      <!-- ===== SFX ===== -->
+      <audio id="sfx00" src="assets/sfx/impact.wav" data-start="0" data-duration="0.9" data-volume="0.85" data-track-index="4"></audio>
+      <audio id="sfx01" src="assets/sfx/impact.wav" data-start="0.05" data-duration="0.9" data-volume="0.7" data-track-index="5"></audio>
+      <audio id="sfx02" src="assets/sfx/pop.wav" data-start="3.84" data-duration="0.12" data-volume="0.5" data-track-index="6"></audio>
+      <audio id="sfx03" src="assets/sfx/whoosh.wav" data-start="6.36" data-duration="0.6" data-volume="0.7" data-track-index="7"></audio>
+      <audio id="sfx04" src="assets/sfx/pop.wav" data-start="6.61" data-duration="0.12" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx05" src="assets/sfx/riser.wav" data-start="8.71" data-duration="1.2" data-volume="0.5" data-track-index="5"></audio>
+      <audio id="sfx06" src="assets/sfx/whoosh.wav" data-start="9.36" data-duration="0.6" data-volume="0.7" data-track-index="6"></audio>
+      <audio id="sfx07" src="assets/sfx/impact.wav" data-start="9.61" data-duration="0.9" data-volume="0.75" data-track-index="7"></audio>
+      <audio id="sfx08" src="assets/sfx/tick.wav" data-start="10.06" data-duration="0.06" data-volume="0.6" data-track-index="4"></audio>
+      <audio id="sfx09" src="assets/sfx/ding.wav" data-start="10.42" data-duration="1.2" data-volume="0.55" data-track-index="5"></audio>
+      <audio id="sfx10" src="assets/sfx/whoosh.wav" data-start="10.53" data-duration="0.6" data-volume="0.7" data-track-index="6"></audio>
+      <audio id="sfx11" src="assets/sfx/impact.wav" data-start="10.98" data-duration="0.9" data-volume="0.5" data-track-index="7"></audio>
+      <audio id="sfx12" src="assets/sfx/pop.wav" data-start="12.0" data-duration="0.12" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx13" src="assets/sfx/whoosh.wav" data-start="14.7" data-duration="0.6" data-volume="0.7" data-track-index="5"></audio>
+      <audio id="sfx14" src="assets/sfx/pop.wav" data-start="14.95" data-duration="0.12" data-volume="0.55" data-track-index="6"></audio>
+      <audio id="sfx15" src="assets/sfx/whoosh.wav" data-start="18.39" data-duration="0.6" data-volume="0.7" data-track-index="7"></audio>
+      <audio id="sfx16" src="assets/sfx/pop.wav" data-start="18.64" data-duration="0.12" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx17" src="assets/sfx/whoosh.wav" data-start="23.04" data-duration="0.6" data-volume="0.7" data-track-index="5"></audio>
+      <audio id="sfx18" src="assets/sfx/pop.wav" data-start="23.29" data-duration="0.12" data-volume="0.55" data-track-index="6"></audio>
+      <audio id="sfx19" src="assets/sfx/whoosh.wav" data-start="25.12" data-duration="0.6" data-volume="0.7" data-track-index="7"></audio>
+      <audio id="sfx20" src="assets/sfx/tick.wav" data-start="26.26" data-duration="0.06" data-volume="0.7" data-track-index="4"></audio>
+      <audio id="sfx21" src="assets/sfx/tick.wav" data-start="27.86" data-duration="0.06" data-volume="0.7" data-track-index="5"></audio>
+      <audio id="sfx22" src="assets/sfx/tick.wav" data-start="28.5" data-duration="0.06" data-volume="0.7" data-track-index="6"></audio>
+      <audio id="sfx23" src="assets/sfx/whoosh.wav" data-start="30.33" data-duration="0.6" data-volume="0.7" data-track-index="7"></audio>
+      <audio id="sfx24" src="assets/sfx/tick.wav" data-start="31.08" data-duration="0.06" data-volume="0.7" data-track-index="4"></audio>
+      <audio id="sfx25" src="assets/sfx/tick.wav" data-start="31.43" data-duration="0.06" data-volume="0.7" data-track-index="5"></audio>
+      <audio id="sfx26" src="assets/sfx/pop.wav" data-start="31.58" data-duration="0.12" data-volume="0.6" data-track-index="6"></audio>
+      <audio id="sfx27" src="assets/sfx/tick.wav" data-start="31.78" data-duration="0.06" data-volume="0.7" data-track-index="7"></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#flash", { opacity: 0 }, 0);
+      [].forEach((t) => {
+        tl.to("#flash", { opacity: 0.5, duration: 0.05, ease: "none" }, t - 0.05).to("#flash", { opacity: 0, duration: 0.18, ease: "power2.out" }, t);
+      });
+
+      // Ken Burns on every shot
+      tl.fromTo("#sc-hook", { scale: 1.08 }, { scale: 1.0, duration: 7.11, ease: "none" }, 0.0);
+      tl.fromTo("#sc-open", { scale: 1.0 }, { scale: 1.08, duration: 3.5, ease: "none" }, 6.61);
+      tl.fromTo("#sc-open", { yPercent: 100 }, { yPercent: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 6.61);
+      tl.fromTo("#sc-units", { scale: 1.08 }, { scale: 1.0, duration: 1.67, ease: "none" }, 9.61);
+      tl.fromTo("#sc-units", { scale: 1.35, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, 9.61);
+      tl.fromTo("#sc-rooms", { scale: 1.0 }, { scale: 1.08, duration: 4.67, ease: "none" }, 10.78);
+      tl.fromTo("#sc-rooms", { xPercent: -100 }, { xPercent: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 10.78);
+      tl.fromTo("#sc-land", { scale: 1.0 }, { scale: 1.08, duration: 4.19, ease: "none" }, 14.95);
+      tl.fromTo("#sc-land", { xPercent: 100 }, { xPercent: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 14.95);
+      tl.fromTo("#sc-builtup", { scale: 1.08 }, { scale: 1.0, duration: 5.15, ease: "none" }, 18.64);
+      tl.fromTo("#sc-builtup", { yPercent: 100 }, { yPercent: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 18.64);
+      tl.fromTo("#sc-side", { scale: 1.0 }, { scale: 1.08, duration: 2.58, ease: "none" }, 23.29);
+      tl.fromTo("#sc-side", { scale: 1.35, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, 23.29);
+      tl.fromTo("#sc-location", { scale: 1.0 }, { scale: 1.1, duration: 5.71, ease: "none" }, 25.37);
+      tl.fromTo("#sc-location", { xPercent: -100 }, { xPercent: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 25.37);
+      tl.fromTo("#sc-cta", { scale: 1.1 }, { scale: 1.25, duration: 4.92, ease: "none" }, 30.58);
+      tl.fromTo("#sc-cta", { xPercent: 100 }, { xPercent: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 30.58);
+
+      // titlecard
+      tl.fromTo("#tc-top", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+      gsap.utils.toArray("#tc-big .tcl").forEach((el, i) => tl.fromTo(el, { y: 120, scale: 1.5, rotation: i % 2 ? 4 : -4, opacity: 0 }, { y: 0, scale: 1, rotation: 0, opacity: 1, duration: 0.45, ease: "back.out(2)" }, 0.1 + i * 0.22));
+      tl.fromTo("#tc-shine", { xPercent: -120 }, { xPercent: 120, duration: 0.9, ease: "power2.inOut" }, 1.0);
+      tl.fromTo("#tc-pill", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 3.84);
+      tl.fromTo("#tc-script", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 5.64);
+      tl.to("#tc-big", { scale: 1.03, duration: 1.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.6);
+
+      // text
+      tl.fromTo("#tx1", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 6.61);
+      tl.fromTo("#tx1-p", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 8.88);
+
+      // land
+      tl.fromTo("#best", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 9.61);
+      tl.fromTo("#luas-num", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 9.71);
+      (() => { const n = { v: 0 }, el = document.querySelector("#luas-num"); tl.fromTo(n, { v: 0 }, { v: 2, duration: 0.35, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(n.v).toLocaleString("en-US"); } }, 9.71); })();
+      tl.to("#luas-num", { scale: 1.12, duration: 0.15, yoyo: true, repeat: 1, ease: "power2.out" }, 10.06);
+      tl.fromTo("#luas-unit", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 10.42);
+      tl.fromTo("#luas-dim", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 10.72);
+
+      // rooms
+      tl.fromTo("#bilik-num", { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "power4.out" }, 10.98);
+      tl.fromTo("#bilik-word", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 11.23);
+      tl.fromTo("#bilikair", { x: 900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power4.out" }, 12.0);
+
+      // text
+      tl.fromTo("#tx2", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 14.95);
+      tl.fromTo("#tx2-p", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 16.06);
+
+      // text
+      tl.fromTo("#tx3", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 18.64);
+      tl.fromTo("#tx3-p", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 20.36);
+
+      // text
+      tl.fromTo("#tx4", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 23.29);
+      tl.fromTo("#tx4-p", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 24.42);
+
+      // nearby
+      tl.fromTo("#nb-title", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2.2)" }, 25.470000000000002);
+      tl.fromTo("#nb-list .nb-row:nth-child(1)", { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 26.16);
+      tl.fromTo("#nb-list .nb-row:nth-child(2)", { x: 900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 27.76);
+      tl.fromTo("#nb-list .nb-row:nth-child(3)", { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 28.4);
+
+      // cta
+      tl.fromTo("#cta-title", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 30.58);
+      tl.fromTo("#cta-list .check:nth-child(1)", { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 31.08);
+      tl.fromTo("#cta-list .check:nth-child(2)", { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 31.43);
+      tl.fromTo("#cta-list .check:nth-child(3)", { x: -900, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 31.78);
+      tl.fromTo("#cta", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2.2)" }, 31.58);
+      tl.to("#cta", { scale: 1.06, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut" }, 31.979999999999997);
+
+      // captions
+      gsap.set(".cap", { autoAlpha: 0 });
+      tl.set("#cap0", { autoAlpha: 1 }, 0.0).set("#cap0", { autoAlpha: 0 }, 0.98); tl.fromTo("#cap0", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 0.0);
+      tl.set("#cap1", { autoAlpha: 1 }, 0.98).set("#cap1", { autoAlpha: 0 }, 3.24); tl.fromTo("#cap1", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 0.98);
+      tl.set("#cap2", { autoAlpha: 1 }, 3.24).set("#cap2", { autoAlpha: 0 }, 5.1); tl.fromTo("#cap2", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 3.24);
+      tl.set("#cap3", { autoAlpha: 1 }, 5.1).set("#cap3", { autoAlpha: 0 }, 6.76); tl.fromTo("#cap3", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 5.1);
+      tl.set("#cap4", { autoAlpha: 1 }, 6.76).set("#cap4", { autoAlpha: 0 }, 7.78); tl.fromTo("#cap4", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 6.76);
+      tl.set("#cap5", { autoAlpha: 1 }, 7.78).set("#cap5", { autoAlpha: 0 }, 9.76); tl.fromTo("#cap5", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 7.78);
+      tl.set("#cap6", { autoAlpha: 1 }, 9.76).set("#cap6", { autoAlpha: 0 }, 10.98); tl.fromTo("#cap6", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 9.76);
+      tl.set("#cap7", { autoAlpha: 1 }, 10.98).set("#cap7", { autoAlpha: 0 }, 13.2); tl.fromTo("#cap7", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 10.98);
+      tl.set("#cap8", { autoAlpha: 1 }, 13.2).set("#cap8", { autoAlpha: 0 }, 15.1); tl.fromTo("#cap8", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 13.2);
+      tl.set("#cap9", { autoAlpha: 1 }, 15.1).set("#cap9", { autoAlpha: 0 }, 16.06); tl.fromTo("#cap9", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 15.1);
+      tl.set("#cap10", { autoAlpha: 1 }, 16.06).set("#cap10", { autoAlpha: 0 }, 18.74); tl.fromTo("#cap10", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 16.06);
+      tl.set("#cap11", { autoAlpha: 1 }, 18.74).set("#cap11", { autoAlpha: 0 }, 19.98); tl.fromTo("#cap11", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 18.74);
+      tl.set("#cap12", { autoAlpha: 1 }, 19.98).set("#cap12", { autoAlpha: 0 }, 23.44); tl.fromTo("#cap12", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 19.98);
+      tl.set("#cap13", { autoAlpha: 1 }, 23.44).set("#cap13", { autoAlpha: 0 }, 25.52); tl.fromTo("#cap13", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 23.44);
+      tl.set("#cap14", { autoAlpha: 1 }, 25.52).set("#cap14", { autoAlpha: 0 }, 27.34); tl.fromTo("#cap14", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 25.52);
+      tl.set("#cap15", { autoAlpha: 1 }, 27.34).set("#cap15", { autoAlpha: 0 }, 28.5); tl.fromTo("#cap15", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 27.34);
+      tl.set("#cap16", { autoAlpha: 1 }, 28.5).set("#cap16", { autoAlpha: 0 }, 30.78); tl.fromTo("#cap16", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 28.5);
+      tl.set("#cap17", { autoAlpha: 1 }, 30.78).set("#cap17", { autoAlpha: 0 }, 35.5); tl.fromTo("#cap17", { scale: 0.85 }, { scale: 1, duration: 0.15, ease: "back.out(3)" }, 30.78);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
