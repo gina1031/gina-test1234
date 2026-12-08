@@ -141,6 +141,16 @@
       ]
     },
     {
+      "id": "field",
+      "from": "w:there's-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 25,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
       "id": "loc1",
       "from": "w:it's#3-0.1",
       "src": "assets/clips/clip4.mp4",
@@ -176,7 +186,7 @@
       "block": "titlecard",
       "scene": "hook",
       "tc_top": "Open Title | Freehold",
-      "tc_big": "NEAR\nMPK KLANG",
+      "tc_big": "HEART\nOF KLANG",
       "tc_size": 170,
       "tc_pill": "2.5 Storey • 5 Bed 5 Bath",
       "tc_script": "Inspire, Taman Teluk Pulai",
@@ -264,6 +274,15 @@
       "pill": "Completed",
       "cues": {
         "pill": "w:completed"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "field",
+      "line": "FIELD & PARK 🌳",
+      "pill": "Right across the road",
+      "cues": {
+        "pill": "w:across"
       }
     },
     {
