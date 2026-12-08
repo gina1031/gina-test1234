@@ -1,0 +1,320 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 3,
+    "land_unit": "UNITS LEFT",
+    "land_dims": "2.5 Storey Terrace",
+    "bedrooms": "5",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "5",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "5 Bed • 5 Bath",
+      "Land from 19' x 70'",
+      "Open Title • Freehold",
+      "Ready to Move In"
+    ],
+    "cta": "💬 Comment “PULAI” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 8,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:open-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:only-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 9,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:5-0.2",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 4,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "guest",
+      "from": "w:with-0.15",
+      "src": "assets/stills/floorplan.jpg",
+      "kind": "card",
+      "top": 560,
+      "focus": [
+        {
+          "at": "s:guest.start+0.3",
+          "x": 25,
+          "y": 22,
+          "s": 2.3
+        }
+      ]
+    },
+    {
+      "id": "master",
+      "from": "w:the-0.15",
+      "src": "assets/stills/floorplan.jpg",
+      "kind": "card",
+      "top": 560,
+      "focus": [
+        {
+          "at": "s:master.start+0.3",
+          "x": 86,
+          "y": 55,
+          "s": 2.1
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:the#2-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 14,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:and#3-0.1",
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 16,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "porch",
+      "from": "w:the#4-0.15",
+      "src": "assets/clips/clip1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "ready",
+      "from": "w:and#4-0.1",
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "loc1",
+      "from": "w:it's#3-0.1",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 14,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "loc2",
+      "from": "w:with#3-0.15",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 30,
+      "kb": [
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Freehold",
+      "tc_big": "NEAR\nMPK KLANG",
+      "tc_size": 170,
+      "tc_pill": "2.5 Storey • 5 Bed 5 Bath",
+      "tc_script": "Inspire, Taman Teluk Pulai",
+      "cues": {
+        "pill": "w:2.5-storey",
+        "script": "w:pulai"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Freehold • Open to everyone",
+      "cues": {
+        "pill": "w:everyone"
+      }
+    },
+    {
+      "block": "land",
+      "scene": "units",
+      "cues": {
+        "count_from": "s:units.start+0.1",
+        "number": "w:3",
+        "unit": "w:units",
+        "dims": "w:left"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:5",
+        "bath": "w:5#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "guest",
+      "line": "GUEST ROOM 👵",
+      "pill": "Downstairs • Perfect for parents",
+      "cues": {
+        "pill": "w:perfect"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "master",
+      "line": "MASTER BEDROOM 👑",
+      "pill": "Own floor • Balcony",
+      "cues": {
+        "pill": "w:balcony"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "From 19' x 70'",
+      "cues": {
+        "pill": "w:19"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "From 2,257 sq ft",
+      "cues": {
+        "pill": "w:2,257"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "porch",
+      "line": "CAR PORCH 🚗",
+      "pill": "Fits 2 cars",
+      "cues": {
+        "pill": "w:fits"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "ready",
+      "line": "READY TO MOVE IN ✅",
+      "pill": "Completed",
+      "cues": {
+        "pill": "w:completed"
+      }
+    },
+    {
+      "block": "nearby",
+      "from": "s:loc1.start",
+      "to": "s:loc2.end",
+      "title": "📍 HEART OF KLANG",
+      "items": [
+        [
+          "🏛️",
+          "MPK Klang",
+          "Near"
+        ],
+        [
+          "🏙️",
+          "Klang town centre",
+          "Near"
+        ],
+        [
+          "🚆",
+          "KTM Teluk Pulai",
+          "Minutes"
+        ],
+        [
+          "🏥",
+          "HTAR Hospital",
+          "Minutes"
+        ],
+        [
+          "🏫",
+          "Schools & shops",
+          "Minutes"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:mpk#2",
+          "w:town",
+          "w:ktm",
+          "w:htar",
+          "w:schools"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
