@@ -1,0 +1,239 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/vo2.m4a",
+  "transcript": "transcript2.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "3",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta": "💬 Comment “BERTEK” for more info",
+    "cta_checks": [
+      "4 Bed • 3 Bath",
+      "Parking for 4 Cars",
+      "51 ft Backyard",
+      "Open Title"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "front",
+      "from": "w:starting-0.15",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 12,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "hall",
+      "from": "w:step-0.15",
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "upstairs",
+      "from": "w:head-0.15",
+      "src": "assets/clips/clip9.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "master",
+      "from": "w:and#3-0.1",
+      "src": "assets/clips/clip10.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:the#4-0.15",
+      "src": "assets/clips/clip8.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:on-0.1",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "backyard",
+      "from": "w:with-0.15",
+      "src": "assets/clips/clip6.mp4",
+      "media_start": 4,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:it's-0.1",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 3,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Double Storey Terrace",
+      "tc_big": "HEART\nOF KLANG",
+      "tc_size": 170,
+      "tc_pill": "4 Bed • 3 Bath",
+      "tc_script": "Teluk Pulai Indah, Klang",
+      "cues": {
+        "pill": "w:terrace",
+        "script": "w:klang"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "front",
+      "line": "PARKING 🚗",
+      "pill": "Fits 4 cars",
+      "cues": {
+        "pill": "w:cars"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "hall",
+      "line": "LIVING HALL",
+      "pill": "Bright & spacious",
+      "cues": {
+        "pill": "w:spacious"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "upstairs",
+      "cues": {
+        "bed": "w:4#2",
+        "bath": "w:3"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "master",
+      "line": "MASTER BEDROOM 👑",
+      "pill": "With its own bathroom",
+      "cues": {
+        "pill": "w:bathroom"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "2,080 sq ft",
+      "cues": {
+        "pill": "w:2,080"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "21' x 132'",
+      "cues": {
+        "pill": "w:132"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "backyard",
+      "line": "51 FT BACKYARD 🌳",
+      "pill": "So much space",
+      "cues": {
+        "pill": "w:backyard"
+      }
+    },
+    {
+      "block": "nearby",
+      "from": "s:loc.start",
+      "to": "s:loc.end",
+      "title": "📍 HEART OF KLANG",
+      "items": [
+        [
+          "🏛️",
+          "MPK Klang",
+          "Near"
+        ],
+        [
+          "🏙️",
+          "Klang town centre",
+          "Near"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:mpk",
+          "w:town"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}

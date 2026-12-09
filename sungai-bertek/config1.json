@@ -1,0 +1,220 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/vo1.m4a",
+  "transcript": "transcript1.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "3",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta": "💬 Comment “BERTEK” for more info",
+    "cta_checks": [
+      "4 Bed • 3 Bath",
+      "Land 21' x 132'",
+      "51 ft Backyard",
+      "Open Title • 4 Car Parks"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/clip6.mp4",
+      "media_start": 2,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:the-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:open-0.15",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 2,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:4-0.2",
+      "src": "assets/clips/clip9.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:with#2-0.15",
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 1,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "parking",
+      "from": "w:parking-0.15",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 12,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "garden",
+      "from": "w:so#2-0.1",
+      "src": "assets/clips/clip6.mp4",
+      "media_start": 12,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:it's#2-0.1",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 3,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Double Storey Terrace",
+      "tc_big": "51 FT\nBACKYARD",
+      "tc_size": 170,
+      "tc_pill": "Land 21' x 132'",
+      "tc_script": "Teluk Pulai Indah, Klang",
+      "cues": {
+        "pill": "w:backyard#2",
+        "script": "w:indah"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "21' x 132' • 2,773 sq ft",
+      "cues": {
+        "pill": "w:132"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Open to everyone",
+      "cues": {
+        "pill": "w:everyone"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:3"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "2,080 sq ft",
+      "cues": {
+        "pill": "w:2,080"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "parking",
+      "line": "PARKING 🚗",
+      "pill": "Fits 4 cars",
+      "cues": {
+        "pill": "w:cars"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "garden",
+      "line": "51 FT BACKYARD 🌳",
+      "pill": "Garden or anything you like",
+      "cues": {
+        "pill": "w:garden"
+      }
+    },
+    {
+      "block": "nearby",
+      "from": "s:loc.start",
+      "to": "s:loc.end",
+      "title": "📍 HEART OF KLANG",
+      "items": [
+        [
+          "🏛️",
+          "MPK Klang",
+          "Near"
+        ],
+        [
+          "🏙️",
+          "Klang town centre",
+          "Near"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:mpk",
+          "w:town"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
