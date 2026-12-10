@@ -23,8 +23,8 @@
     "cta_title": "INTERESTED? 👀",
     "cta_checks": [
       "4 Bed • 3 Bath",
-      "Land 20' x 64'",
-      "Open Title • 30 Units",
+      "Laminate Flooring",
+      "Open Title • Ready Next Year",
       "2–3 mins to LRT 3"
     ],
     "cta": "💬 Comment “JOHAN” for more info"
@@ -82,7 +82,7 @@
     },
     {
       "id": "rooms",
-      "from": "w:you-0.1",
+      "from": "w:with-0.15",
       "src": "assets/clips/clip4.mp4",
       "media_start": 99,
       "kb": [
@@ -118,6 +118,16 @@
       "kb": [
         1.0,
         1.08
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:only#2-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 1,
+      "kb": [
+        1.08,
+        1.0
       ]
     },
     {
@@ -186,9 +196,9 @@
       "block": "text",
       "scene": "stairs",
       "line": "UPSTAIRS ⬆️",
-      "pill": "4 bedrooms",
+      "pill": "Laminate flooring",
       "cues": {
-        "pill": "w:stairs"
+        "pill": "w:laminate"
       }
     },
     {
@@ -221,9 +231,18 @@
       "block": "text",
       "scene": "open",
       "line": "OPEN TITLE ✅",
-      "pill": "Only 30 units 🔥",
+      "pill": "Ready next year",
       "cues": {
-        "pill": "w:30"
+        "pill": "w:ready"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "LAST FEW UNITS 🔥",
+      "pill": "Once they're gone, they're gone",
+      "cues": {
+        "pill": "w:once"
       }
     },
     {

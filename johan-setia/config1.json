@@ -3,7 +3,7 @@
   "caption_highlight": false,
   "transitions": "slide",
   "voiceover": "assets/vo/voiceover.m4a",
-  "transcript": "transcript.json",
+  "transcript": "transcript1.json",
   "fix_words": {},
   "pause_max": 0.45,
   "pause_keep": 0.3,
@@ -24,8 +24,8 @@
     "cta_checks": [
       "4 Bed • 3 Bath",
       "Land 20' x 64'",
-      "Open Title",
-      "Near LRT 3 Johan Setia"
+      "Open Title • Ready Next Year",
+      "Last 2–3 Units"
     ],
     "cta": "💬 Comment “JOHAN” for more info"
   },
@@ -104,7 +104,7 @@
       "id": "kitchen",
       "from": "w:with#2-0.1",
       "src": "assets/clips/clip4.mp4",
-      "media_start": 42,
+      "media_start": 48,
       "kb": [
         1.0,
         1.08
@@ -124,7 +124,7 @@
       "id": "rooms",
       "from": "w:4-0.2",
       "src": "assets/clips/clip4.mp4",
-      "media_start": 114,
+      "media_start": 99,
       "kb": [
         1.0,
         1.08
@@ -188,19 +188,18 @@
       "block": "text",
       "scene": "open",
       "line": "OPEN TITLE ✅",
-      "pill": "Open to everyone",
+      "pill": "Ready next year",
       "cues": {
-        "pill": "w:everyone"
+        "pill": "w:ready"
       }
     },
     {
-      "block": "land",
+      "block": "text",
       "scene": "units",
+      "line": "LAST 2–3 UNITS 🔥",
+      "pill": "Once they're gone, they're gone",
       "cues": {
-        "count_from": "s:units.start+0.1",
-        "number": "w:30",
-        "unit": "w:units",
-        "dims": "w:units+0.3"
+        "pill": "w:once"
       }
     },
     {
@@ -243,9 +242,9 @@
       "block": "text",
       "scene": "upstairs",
       "line": "UPSTAIRS ⬆️",
-      "pill": "4 bedrooms",
+      "pill": "Laminate flooring",
       "cues": {
-        "pill": "w:upstairs"
+        "pill": "w:laminate"
       }
     },
     {
