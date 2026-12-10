@@ -1,0 +1,316 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 30,
+    "land_unit": "UNITS ONLY",
+    "land_dims": "Double Storey Terrace",
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "3",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "4 Bed • 3 Bath",
+      "Land 20' x 64'",
+      "Open Title",
+      "Near LRT 3 Johan Setia"
+    ],
+    "cta": "💬 Comment “JOHAN” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/clip1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "lrt",
+      "from": "w:just-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 10,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:it's-0.1",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:only-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:the#2-0.15",
+      "src": "assets/clips/clip1.mp4",
+      "media_start": 6,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:with-0.1",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 3,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "hall",
+      "from": "w:let's-0.15",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 26,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "kitchen",
+      "from": "w:with#2-0.1",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 42,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "upstairs",
+      "from": "w:head-0.15",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 76,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:4-0.2",
+      "src": "assets/clips/clip4.mp4",
+      "media_start": 114,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "loc1",
+      "from": "w:schools-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 4,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "loc2",
+      "from": "w:gm-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 10,
+      "kb": [
+        1.1,
+        1.0
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Double Storey Terrace",
+      "tc_big": "NEAR\nLRT 3 JOHAN SETIA",
+      "tc_size": 130,
+      "tc_pill": "4 Bed • 3 Bath • 30 Units",
+      "tc_script": "Johan Setia, Klang",
+      "cues": {
+        "pill": "w:terrace",
+        "script": "w:klang"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "lrt",
+      "line": "🚆 LRT 3 JOHAN SETIA",
+      "pill": "Just 2–3 mins away",
+      "cues": {
+        "pill": "w:station"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Open to everyone",
+      "cues": {
+        "pill": "w:everyone"
+      }
+    },
+    {
+      "block": "land",
+      "scene": "units",
+      "cues": {
+        "count_from": "s:units.start+0.1",
+        "number": "w:30",
+        "unit": "w:units",
+        "dims": "w:units+0.3"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "20' x 64'",
+      "cues": {
+        "pill": "w:20"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "1,600 sq ft",
+      "cues": {
+        "pill": "w:1,600"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "hall",
+      "line": "LIVING HALL",
+      "pill": "Bright & spacious",
+      "cues": {
+        "pill": "w:spacious"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "kitchen",
+      "line": "KITCHEN 🍳",
+      "pill": "At the back",
+      "cues": {
+        "pill": "w:back"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "upstairs",
+      "line": "UPSTAIRS ⬆️",
+      "pill": "4 bedrooms",
+      "cues": {
+        "pill": "w:upstairs"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:3"
+      }
+    },
+    {
+      "block": "nearby",
+      "from": "s:loc1.start",
+      "to": "s:loc2.end",
+      "title": "📍 LOCATION",
+      "items": [
+        [
+          "🚆",
+          "LRT 3 Johan Setia",
+          "2–3 mins"
+        ],
+        [
+          "🏫",
+          "Schools",
+          "2 mins"
+        ],
+        [
+          "🕌",
+          "Surau & Masjid",
+          "2 mins"
+        ],
+        [
+          "🛍️",
+          "GM Klang",
+          "10 mins"
+        ],
+        [
+          "🛍️",
+          "AEON Bukit Tinggi",
+          "13 mins"
+        ],
+        [
+          "🛣️",
+          "WCE / KESAS",
+          "9 mins"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "s:loc1.start+0.3",
+          "w:schools",
+          "w:masjid",
+          "w:gm",
+          "w:aeon",
+          "w:highway"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
