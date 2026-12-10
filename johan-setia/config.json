@@ -2,8 +2,8 @@
   "theme": "clean",
   "caption_highlight": false,
   "transitions": "slide",
-  "voiceover": "assets/vo/voiceover.m4a",
-  "transcript": "transcript1.json",
+  "voiceover": "assets/vo/vo2.m4a",
+  "transcript": "transcript2.json",
   "fix_words": {},
   "pause_max": 0.45,
   "pause_keep": 0.3,
@@ -23,9 +23,9 @@
     "cta_title": "INTERESTED? 👀",
     "cta_checks": [
       "4 Bed • 3 Bath",
-      "Land 20' x 64'",
+      "Laminate Flooring",
       "Open Title • Ready Next Year",
-      "Last 2–3 Units"
+      "2–3 mins to LRT 3"
     ],
     "cta": "💬 Comment “JOHAN” for more info"
   },
@@ -33,36 +33,6 @@
     {
       "id": "hook",
       "from": 0,
-      "src": "assets/clips/clip1.mp4",
-      "media_start": 0,
-      "kb": [
-        1.08,
-        1.0
-      ]
-    },
-    {
-      "id": "lrt",
-      "from": "w:just-0.15",
-      "src": "assets/clips/clip3.mp4",
-      "media_start": 10,
-      "kb": [
-        1.0,
-        1.1
-      ]
-    },
-    {
-      "id": "open",
-      "from": "w:it's-0.1",
-      "src": "assets/clips/clip2.mp4",
-      "media_start": 0,
-      "kb": [
-        1.0,
-        1.08
-      ]
-    },
-    {
-      "id": "units",
-      "from": "w:only-0.15",
       "src": "assets/clips/clip3.mp4",
       "media_start": 0,
       "kb": [
@@ -71,30 +41,20 @@
       ]
     },
     {
-      "id": "land",
-      "from": "w:the#2-0.15",
-      "src": "assets/clips/clip1.mp4",
-      "media_start": 6,
+      "id": "intro",
+      "from": "w:come-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 0,
       "kb": [
         1.0,
         1.08
-      ]
-    },
-    {
-      "id": "builtup",
-      "from": "w:with-0.1",
-      "src": "assets/clips/clip2.mp4",
-      "media_start": 3,
-      "kb": [
-        1.08,
-        1.0
       ]
     },
     {
       "id": "hall",
-      "from": "w:let's-0.15",
+      "from": "w:step-0.15",
       "src": "assets/clips/clip4.mp4",
-      "media_start": 26,
+      "media_start": 67,
       "kb": [
         1.0,
         1.08
@@ -102,7 +62,7 @@
     },
     {
       "id": "kitchen",
-      "from": "w:with#2-0.1",
+      "from": "w:and#2-0.1",
       "src": "assets/clips/clip4.mp4",
       "media_start": 48,
       "kb": [
@@ -111,10 +71,10 @@
       ]
     },
     {
-      "id": "upstairs",
-      "from": "w:head-0.15",
+      "id": "stairs",
+      "from": "w:up-0.15",
       "src": "assets/clips/clip4.mp4",
-      "media_start": 76,
+      "media_start": 77,
       "kb": [
         1.0,
         1.08
@@ -122,7 +82,7 @@
     },
     {
       "id": "rooms",
-      "from": "w:4-0.2",
+      "from": "w:with-0.15",
       "src": "assets/clips/clip4.mp4",
       "media_start": 99,
       "kb": [
@@ -131,29 +91,59 @@
       ]
     },
     {
-      "id": "loc1",
+      "id": "land",
+      "from": "w:the#5-0.15",
+      "src": "assets/clips/clip1.mp4",
+      "media_start": 3,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:and#4-0.1",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 8,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:open-0.15",
+      "src": "assets/clips/clip1.mp4",
+      "media_start": 8,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:only#2-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 1,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "loc",
       "from": "w:schools-0.15",
       "src": "assets/clips/clip3.mp4",
-      "media_start": 4,
+      "media_start": 13,
       "kb": [
         1.0,
         1.1
       ]
     },
     {
-      "id": "loc2",
-      "from": "w:gm-0.15",
-      "src": "assets/clips/clip3.mp4",
-      "media_start": 10,
-      "kb": [
-        1.1,
-        1.0
-      ]
-    },
-    {
       "id": "cta",
       "from": "w:interested-0.2",
-      "src": "assets/stills/front.jpg",
+      "src": "assets/stills/front2.jpg",
       "kind": "blur",
       "kb": [
         1.1,
@@ -165,41 +155,58 @@
     {
       "block": "titlecard",
       "scene": "hook",
-      "tc_top": "Open Title | Double Storey Terrace",
-      "tc_big": "NEAR\nLRT 3 JOHAN SETIA",
-      "tc_size": 130,
-      "tc_pill": "4 Bed • 3 Bath • 30 Units",
+      "tc_top": "Open Title | 4 Bed • 3 Bath",
+      "tc_big": "2–3 MINS\nTO LRT 3",
+      "tc_size": 170,
+      "tc_pill": "Double Storey Terrace",
       "tc_script": "Johan Setia, Klang",
       "cues": {
-        "pill": "w:terrace",
-        "script": "w:klang"
+        "pill": "w:lrt",
+        "script": "w:setia"
       }
     },
     {
       "block": "text",
-      "scene": "lrt",
-      "line": "🚆 LRT 3 JOHAN SETIA",
-      "pill": "Just 2–3 mins away",
+      "scene": "intro",
+      "line": "JOHAN SETIA, KLANG",
+      "pill": "Double storey terrace",
       "cues": {
-        "pill": "w:station"
+        "pill": "w:terrace"
       }
     },
     {
       "block": "text",
-      "scene": "open",
-      "line": "OPEN TITLE ✅",
-      "pill": "Ready next year",
+      "scene": "hall",
+      "line": "LIVING HALL",
+      "pill": "Bright & spacious",
       "cues": {
-        "pill": "w:ready"
+        "pill": "w:spacious"
       }
     },
     {
       "block": "text",
-      "scene": "units",
-      "line": "LAST 2–3 UNITS 🔥",
-      "pill": "Once they're gone, they're gone",
+      "scene": "kitchen",
+      "line": "KITCHEN 🍳",
+      "pill": "Right at the back",
       "cues": {
-        "pill": "w:once"
+        "pill": "w:back"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "stairs",
+      "line": "UPSTAIRS ⬆️",
+      "pill": "Laminate flooring",
+      "cues": {
+        "pill": "w:laminate"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:3#3"
       }
     },
     {
@@ -222,43 +229,26 @@
     },
     {
       "block": "text",
-      "scene": "hall",
-      "line": "LIVING HALL",
-      "pill": "Bright & spacious",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Ready next year",
       "cues": {
-        "pill": "w:spacious"
+        "pill": "w:ready"
       }
     },
     {
       "block": "text",
-      "scene": "kitchen",
-      "line": "KITCHEN 🍳",
-      "pill": "At the back",
+      "scene": "units",
+      "line": "LAST FEW UNITS 🔥",
+      "pill": "Once they're gone, they're gone",
       "cues": {
-        "pill": "w:back"
-      }
-    },
-    {
-      "block": "text",
-      "scene": "upstairs",
-      "line": "UPSTAIRS ⬆️",
-      "pill": "Laminate flooring",
-      "cues": {
-        "pill": "w:laminate"
-      }
-    },
-    {
-      "block": "rooms",
-      "scene": "rooms",
-      "cues": {
-        "bed": "w:4",
-        "bath": "w:3"
+        "pill": "w:once"
       }
     },
     {
       "block": "nearby",
-      "from": "s:loc1.start",
-      "to": "s:loc2.end",
+      "from": "s:loc.start",
+      "to": "s:loc.end",
       "title": "📍 LOCATION",
       "items": [
         [
@@ -268,38 +258,20 @@
         ],
         [
           "🏫",
-          "Schools",
-          "2 mins"
-        ],
-        [
-          "🕌",
-          "Surau & Masjid",
+          "Schools & Surau",
           "2 mins"
         ],
         [
           "🛍️",
           "GM Klang",
           "10 mins"
-        ],
-        [
-          "🛍️",
-          "AEON Bukit Tinggi",
-          "13 mins"
-        ],
-        [
-          "🛣️",
-          "WCE / KESAS",
-          "9 mins"
         ]
       ],
       "cues": {
         "items": [
-          "s:loc1.start+0.3",
-          "w:schools",
-          "w:masjid",
-          "w:gm",
-          "w:aeon",
-          "w:highway"
+          "s:loc.start+0.3",
+          "w:surau",
+          "w:gm"
         ]
       }
     },
