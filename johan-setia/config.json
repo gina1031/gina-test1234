@@ -63,8 +63,8 @@
     {
       "id": "kitchen",
       "from": "w:and#2-0.1",
-      "src": "assets/clips/clip4.mp4",
-      "media_start": 48,
+      "src": "assets/clips/kitchen_slow.mp4",
+      "media_start": 0,
       "kb": [
         1.0,
         1.08
