@@ -103,8 +103,8 @@
     {
       "id": "yard",
       "from": "w:this#2-0.15",
-      "src": "assets/clips/tour_slow.mp4",
-      "media_start": 84.4,
+      "src": "assets/clips/yard_slow.mp4",
+      "media_start": 0,
       "kb": [
         1.0,
         1.15
@@ -132,7 +132,7 @@
     },
     {
       "id": "loc",
-      "from": "w:and#6-0.1",
+      "from": "w:and#7-0.1",
       "src": "assets/clips/tour_slow.mp4",
       "media_start": 2,
       "kb": [
@@ -212,9 +212,9 @@
       "block": "text",
       "scene": "yard",
       "line": "BIG BACKYARD 🌿",
-      "pill": "Land 20' x 65' – 20' x 87'",
+      "pill": "Land 18'/20' x 65'/87'",
       "cues": {
-        "pill": "w:20"
+        "pill": "w:18"
       }
     },
     {
