@@ -1,0 +1,276 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 30,
+    "land_unit": "UNITS ONLY",
+    "land_dims": "Double Storey Terrace",
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "4 Bed • 4 Bath",
+      "Open Title • Freehold",
+      "Big Backyard 🌿",
+      "Only 86 Units"
+    ],
+    "cta": "💬 Comment “RIMBAYU” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/tour.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:it's-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 7,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:there-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 11,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "inside",
+      "from": "w:let's-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 19,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "hall",
+      "from": "w:the-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 23,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "dining",
+      "from": "w:dining-0.4",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 28,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "backdoor",
+      "from": "w:now-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 36,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "yard",
+      "from": "w:this#2-0.15",
+      "src": "assets/clips/tour_slow.mp4",
+      "media_start": 84.4,
+      "kb": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:the#6-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 56,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:with#2-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 50,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:and#6-0.1",
+      "src": "assets/clips/tour_slow.mp4",
+      "media_start": 2,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Freehold",
+      "tc_big": "RM1.8K/MONTH\nNEAR BANDAR\nRIMBAYU",
+      "tc_size": 150,
+      "tc_pill": "Double Storey Terrace",
+      "tc_script": "Taman Pahlawan, Telok Panglima Garang",
+      "tc_script_size": 44,
+      "tc_corner": "*Est. 90% loan, 3.8%, 35 years",
+      "cues": {
+        "pill": "w:rimbayu",
+        "script": "w:month"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Open to all Malaysians",
+      "cues": {
+        "pill": "w:malaysians"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "ONLY 86 UNITS 🔥",
+      "pill": "Freehold",
+      "cues": {
+        "pill": "w:86"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "hall",
+      "line": "LIVING HALL",
+      "pill": "Show unit",
+      "cues": {
+        "pill": "w:spacious"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "dining",
+      "line": "DINING AREA"
+    },
+    {
+      "block": "text",
+      "scene": "backdoor",
+      "line": "KITCHEN 🍳",
+      "pill": "Back door to the yard",
+      "cues": {
+        "pill": "w:door"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "yard",
+      "line": "BIG BACKYARD 🌿",
+      "pill": "Land 20' x 65' – 20' x 87'",
+      "cues": {
+        "pill": "w:20"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "1,260 – 1,400 sq ft",
+      "cues": {
+        "pill": "w:1,260"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:4#2"
+      }
+    },
+    {
+      "block": "nearby",
+      "from": "s:loc.start",
+      "to": "s:loc.end",
+      "title": "📍 LOCATION",
+      "items": [
+        [
+          "🏙️",
+          "Bandar Rimbayu",
+          "Next door"
+        ],
+        [
+          "🛍️",
+          "KSL Esplanade Mall",
+          "Mins away"
+        ],
+        [
+          "🛣️",
+          "SKVE",
+          "Mins away"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "s:loc.start+0.3",
+          "w:ksl",
+          "w:skve"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
