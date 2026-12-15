@@ -124,7 +124,7 @@
       "id": "balcony",
       "from": "w:and#2-0.15",
       "src": "assets/clips/jtour.mp4",
-      "media_start": 103.4,
+      "media_start": 103.3,
       "kb": [
         1.0,
         1.08
@@ -164,7 +164,7 @@
       "id": "skve",
       "from": "w:and#4-0.1",
       "src": "assets/clips/jtour.mp4",
-      "media_start": 104.4,
+      "media_start": 104.2,
       "kb": [
         1.0,
         1.15
@@ -189,7 +189,7 @@
       "tc_big": "RM1.9K/MONTH\nNEAR SKVE",
       "tc_size": 170,
       "tc_pill": "Double Storey + Balcony",
-      "tc_script": "New Township, Jenjarom",
+      "tc_script": "New Township near Jenjarom",
       "tc_script_size": 56,
       "tc_corner": "*Est. RM480k, 90% loan, 3.8%, 35 years",
       "cues": {
@@ -201,7 +201,7 @@
       "block": "text",
       "scene": "intro",
       "line": "JENJAROM 🏘️",
-      "pill": "Chinese new village",
+      "pill": "Near Jenjarom Chinese village",
       "cues": {
         "pill": "w:village"
       }

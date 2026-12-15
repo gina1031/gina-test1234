@@ -1,0 +1,217 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 30,
+    "land_unit": "UNITS ONLY",
+    "land_dims": "Double Storey Terrace",
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "4 Bed • 4 Bath",
+      "Open Title • Freehold",
+      "Big Backyard 🌿",
+      "Near Bandar Rimbayu"
+    ],
+    "cta": "💬 Comment “RIMBAYU” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/tour.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "come",
+      "from": "w:come-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 4.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:and-0.1",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 11,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "walk",
+      "from": "w:walk-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 19.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "dining",
+      "from": "w:the#3-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 28,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "yard",
+      "from": "w:and#3-0.1",
+      "src": "assets/clips/yard_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "id": "upstairs",
+      "from": "w:upstairs-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 56,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "freehold",
+      "from": "w:it's#2-0.15",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 50,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:and#5-0.1",
+      "src": "assets/clips/tour.mp4",
+      "media_start": 7,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Freehold",
+      "tc_big": "CONDO → LANDED\nNEAR RIMBAYU",
+      "tc_size": 118,
+      "tc_pill": "Double Storey Terrace",
+      "tc_script": "Taman Pahlawan, Telok Panglima Garang",
+      "tc_script_size": 44,
+      "cues": {
+        "pill": "w:landed",
+        "script": "w:family"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "come",
+      "line": "NEAR BANDAR RIMBAYU 📍"
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Every Malaysian can own one",
+      "cues": {
+        "pill": "w:malaysian"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "walk",
+      "line": "LIVING HALL",
+      "pill": "Show unit",
+      "cues": {
+        "pill": "w:wide"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "dining",
+      "line": "DINING & KITCHEN 🍳"
+    },
+    {
+      "block": "text",
+      "scene": "yard",
+      "line": "BIG BACKYARD 🌿",
+      "pill": "Garden or BBQ 🍖",
+      "cues": {
+        "pill": "w:barbecue"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "upstairs",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:4#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "freehold",
+      "line": "FREEHOLD ✅",
+      "pill": "1,260 – 1,400 sq ft",
+      "cues": {
+        "pill": "w:1,260"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "ONLY 86 UNITS 🔥"
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
