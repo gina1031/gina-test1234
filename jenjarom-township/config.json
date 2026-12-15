@@ -1,0 +1,309 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "land_label": "LIMITED UNITS 🔥",
+    "land_sqft": 30,
+    "land_unit": "UNITS ONLY",
+    "land_dims": "Double Storey Terrace",
+    "bedrooms": "4",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "3",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "4 Bed • 3 Bath",
+      "Freehold • Open Title",
+      "Balcony ☕",
+      "1,660 sq ft"
+    ],
+    "cta": "💬 Comment “JENJAROM” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/hook_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "intro",
+      "from": "w:come-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:it's-0.15",
+      "src": "assets/clips/living_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "hall",
+      "from": "w:step-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 19,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "kitchen",
+      "from": "w:modern-0.2",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 43.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "bedroom",
+      "from": "w:there's-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 26.8,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "upstairs",
+      "from": "w:upstairs-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 62.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "master",
+      "from": "w:here's-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 87,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "mbath",
+      "from": "w:own#2-0.25",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 93.6,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "balcony",
+      "from": "w:and#2-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 103.4,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:you-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 76,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:built-up-0.3",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 69,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:on-0.15",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 49.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "skve",
+      "from": "w:and#4-0.1",
+      "src": "assets/clips/jtour.mp4",
+      "media_start": 104.4,
+      "kb": [
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Freehold | Open Title",
+      "tc_big": "RM1.9K/MONTH\nNEAR SKVE",
+      "tc_size": 170,
+      "tc_pill": "Double Storey + Balcony",
+      "tc_script": "New Township, Jenjarom",
+      "tc_script_size": 56,
+      "tc_corner": "*Est. RM480k, 90% loan, 3.8%, 35 years",
+      "cues": {
+        "pill": "w:balcony",
+        "script": "w:month"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "intro",
+      "line": "JENJAROM 🏘️",
+      "pill": "Chinese new village",
+      "cues": {
+        "pill": "w:village"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Bumi price even lower",
+      "cues": {
+        "pill": "w:bumi"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "hall",
+      "line": "LIVING HALL",
+      "pill": "Show house",
+      "cues": {
+        "pill": "w:bright"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "kitchen",
+      "line": "KITCHEN 🍳"
+    },
+    {
+      "block": "text",
+      "scene": "bedroom",
+      "line": "BEDROOM DOWNSTAIRS 🛏️",
+      "pill": "Great for parents",
+      "cues": {
+        "pill": "w:great"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "upstairs",
+      "line": "UPSTAIRS ⬆️"
+    },
+    {
+      "block": "text",
+      "scene": "master",
+      "line": "MASTER BEDROOM 👑"
+    },
+    {
+      "block": "text",
+      "scene": "mbath",
+      "line": "OWN BATHROOM 🚿"
+    },
+    {
+      "block": "text",
+      "scene": "balcony",
+      "line": "BALCONY ☕",
+      "pill": "Perfect for morning coffee",
+      "cues": {
+        "pill": "w:coffee"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:3"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "1,660 sq ft",
+      "cues": {
+        "pill": "w:1,660"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "18' x 65'",
+      "cues": {
+        "pill": "w:18"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "skve",
+      "line": "📍 NEAR SKVE",
+      "pill": "Just minutes away",
+      "cues": {
+        "pill": "w:minutes"
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
