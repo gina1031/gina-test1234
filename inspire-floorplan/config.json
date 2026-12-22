@@ -1,0 +1,264 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "5",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "5",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "5 Bed • 5 Bath",
+      "Open Title • Freehold",
+      "Facing the Field 🌳",
+      "Completed • 3 Units Left"
+    ],
+    "cta": "💬 Comment “PULAI” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 8,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "open",
+      "from": "w:it's-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "plan_g",
+      "from": "w:let-0.15",
+      "src": "assets/stills/floorplan.jpg",
+      "kind": "card",
+      "top": 560,
+      "focus": [
+        {
+          "at": "w:ground",
+          "x": 17,
+          "y": 50,
+          "s": 1.9
+        },
+        {
+          "at": "w:guest",
+          "x": 25,
+          "y": 22,
+          "s": 2.6
+        }
+      ]
+    },
+    {
+      "id": "plan_1",
+      "from": "w:first-0.35",
+      "src": "assets/stills/floorplan.jpg",
+      "kind": "card",
+      "top": 560,
+      "focus": [
+        {
+          "at": "s:plan_1.start+0.4",
+          "x": 51,
+          "y": 42,
+          "s": 2.0
+        }
+      ]
+    },
+    {
+      "id": "plan_2",
+      "from": "w:whole#2-0.6",
+      "src": "assets/stills/floorplan.jpg",
+      "kind": "card",
+      "top": 560,
+      "focus": [
+        {
+          "at": "s:plan_2.start+0.4",
+          "x": 85,
+          "y": 50,
+          "s": 2.0
+        }
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:that's-0.15",
+      "src": "assets/clips/clip3.mp4",
+      "media_start": 4,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "builtup",
+      "from": "w:with#3-0.1",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 9,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:on#2-0.1",
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 16,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "field",
+      "from": "w:some-0.15",
+      "src": "assets/clips/clip2.mp4",
+      "media_start": 25,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "ready",
+      "from": "w:it's#2-0.15",
+      "src": "assets/clips/clip5.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Freehold",
+      "tc_big": "2.5 STOREY\nIN KLANG TOWN",
+      "tc_size": 130,
+      "tc_pill": "5 Bed • 5 Bath",
+      "tc_script": "Inspire, Taman Teluk Pulai",
+      "cues": {
+        "pill": "w:inspire",
+        "script": "w:pulai"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "open",
+      "line": "OPEN TITLE ✅",
+      "pill": "Every Malaysian can own one",
+      "cues": {
+        "pill": "w:malaysian"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "plan_g",
+      "line": "GROUND FLOOR",
+      "pill": "Guest room + bathroom 👵",
+      "cues": {
+        "pill": "w:guest"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "plan_1",
+      "line": "FIRST FLOOR",
+      "pill": "3 Bedrooms • 2 Bathrooms",
+      "cues": {
+        "pill": "w:3"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "plan_2",
+      "line": "TOP FLOOR 👑",
+      "pill": "Master bedroom + balcony",
+      "cues": {
+        "pill": "w:balcony"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:5",
+        "bath": "w:5#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "builtup",
+      "line": "BUILT-UP",
+      "pill": "2,257 – 2,365 sq ft",
+      "cues": {
+        "pill": "w:2,257"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND SIZE",
+      "pill": "From 19' x 70'",
+      "cues": {
+        "pill": "w:19"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "field",
+      "line": "FACING THE FIELD 🌳",
+      "pill": "Selected units",
+      "cues": {
+        "pill": "w:field"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "ready",
+      "line": "COMPLETED ✅",
+      "pill": "Only 3 units left 🔥",
+      "cues": {
+        "pill": "w:only"
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
