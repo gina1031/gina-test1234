@@ -1,0 +1,565 @@
+[
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Masih",
+    "s": 0.0,
+    "e": 0.62
+   },
+   {
+    "w": " duduk",
+    "s": 0.62,
+    "e": 0.96
+   },
+   {
+    "w": " rumah",
+    "s": 0.96,
+    "e": 1.34
+   },
+   {
+    "w": " teres,",
+    "s": 1.34,
+    "e": 2.12
+   },
+   {
+    "w": " tapi",
+    "s": 2.48,
+    "e": 2.74
+   },
+   {
+    "w": " teringin",
+    "s": 2.74,
+    "e": 3.28
+   },
+   {
+    "w": " rumah",
+    "s": 3.28,
+    "e": 3.72
+   },
+   {
+    "w": " semi-D?",
+    "s": 3.72,
+    "e": 4.7
+   }
+  ],
+  "start": 0.0,
+  "end": 4.7,
+  "text": " Masih duduk rumah teres, tapi teringin rumah semi-D?"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Di",
+    "s": 5.08,
+    "e": 5.38
+   },
+   {
+    "w": " Shah",
+    "s": 5.38,
+    "e": 5.68
+   },
+   {
+    "w": " Alam,",
+    "s": 5.68,
+    "e": 6.04
+   },
+   {
+    "w": " semi-D",
+    "s": 6.46,
+    "e": 7.02
+   },
+   {
+    "w": " setingkat",
+    "s": 7.02,
+    "e": 7.56
+   },
+   {
+    "w": " ni",
+    "s": 7.56,
+    "e": 7.92
+   },
+   {
+    "w": " harganya",
+    "s": 7.92,
+    "e": 8.56
+   },
+   {
+    "w": " hampir",
+    "s": 8.56,
+    "e": 9.02
+   },
+   {
+    "w": " sama",
+    "s": 9.02,
+    "e": 9.56
+   },
+   {
+    "w": " dengan",
+    "s": 9.56,
+    "e": 9.92
+   },
+   {
+    "w": " rumah",
+    "s": 9.92,
+    "e": 10.34
+   },
+   {
+    "w": " teres",
+    "s": 10.34,
+    "e": 10.86
+   },
+   {
+    "w": " dua",
+    "s": 10.86,
+    "e": 11.2
+   },
+   {
+    "w": " tingkat.",
+    "s": 11.2,
+    "e": 12.04
+   }
+  ],
+  "start": 5.08,
+  "end": 12.04,
+  "text": " Di Shah Alam, semi-D setingkat ni harganya hampir sama dengan rumah teres dua tingkat."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Ini",
+    "s": 12.1,
+    "e": 12.62
+   },
+   {
+    "w": " Taman",
+    "s": 12.62,
+    "e": 13.04
+   },
+   {
+    "w": " Mawar",
+    "s": 13.04,
+    "e": 13.42
+   },
+   {
+    "w": " 5,",
+    "s": 13.42,
+    "e": 13.84
+   },
+   {
+    "w": " Seksyen",
+    "s": 13.98,
+    "e": 14.3
+   },
+   {
+    "w": " 29,",
+    "s": 14.3,
+    "e": 15.22
+   },
+   {
+    "w": " Tanah",
+    "s": 15.76,
+    "e": 16.02
+   },
+   {
+    "w": " Rezab",
+    "s": 16.02,
+    "e": 16.4
+   },
+   {
+    "w": " Melayu,",
+    "s": 16.4,
+    "e": 17.14
+   }
+  ],
+  "start": 12.1,
+  "end": 17.14,
+  "text": " Ini Taman Mawar 5, Seksyen 29, Tanah Rezab Melayu,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " cuma",
+    "s": 17.28,
+    "e": 17.78
+   },
+   {
+    "w": " 16",
+    "s": 17.78,
+    "e": 18.4
+   },
+   {
+    "w": " unit",
+    "s": 18.4,
+    "e": 18.84
+   },
+   {
+    "w": " sahaja.",
+    "s": 18.84,
+    "e": 19.72
+   }
+  ],
+  "start": 17.28,
+  "end": 19.72,
+  "text": " cuma 16 unit sahaja."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Tanahnya",
+    "s": 19.96,
+    "e": 20.62
+   },
+   {
+    "w": " 35",
+    "s": 20.62,
+    "e": 21.333
+   },
+   {
+    "w": " x",
+    "s": 21.333,
+    "e": 22.047
+   },
+   {
+    "w": " 74",
+    "s": 22.047,
+    "e": 22.76
+   },
+   {
+    "w": " kaki,",
+    "s": 22.76,
+    "e": 23.66
+   },
+   {
+    "w": " hampir",
+    "s": 23.66,
+    "e": 24.38
+   },
+   {
+    "w": " dua",
+    "s": 24.38,
+    "e": 24.74
+   },
+   {
+    "w": " kali",
+    "s": 24.74,
+    "e": 25.1
+   },
+   {
+    "w": " lebar",
+    "s": 25.1,
+    "e": 25.54
+   },
+   {
+    "w": " rumah",
+    "s": 25.54,
+    "e": 25.92
+   },
+   {
+    "w": " teres,",
+    "s": 25.92,
+    "e": 26.54
+   }
+  ],
+  "start": 19.96,
+  "end": 26.54,
+  "text": " Tanahnya 35 x 74 kaki, hampir dua kali lebar rumah teres,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " dengan",
+    "s": 26.54,
+    "e": 27.06
+   },
+   {
+    "w": " laman",
+    "s": 27.06,
+    "e": 27.46
+   },
+   {
+    "w": " tepi",
+    "s": 27.46,
+    "e": 27.84
+   },
+   {
+    "w": " sendiri,",
+    "s": 27.84,
+    "e": 28.64
+   },
+   {
+    "w": " untuk",
+    "s": 28.64,
+    "e": 29.34
+   },
+   {
+    "w": " parking",
+    "s": 29.34,
+    "e": 29.74
+   },
+   {
+    "w": " lebih,",
+    "s": 29.74,
+    "e": 30.28
+   },
+   {
+    "w": " berkebun,",
+    "s": 30.74,
+    "e": 31.42
+   },
+   {
+    "w": " atau",
+    "s": 31.42,
+    "e": 31.94
+   },
+   {
+    "w": " buat",
+    "s": 31.94,
+    "e": 32.3
+   },
+   {
+    "w": " extension",
+    "s": 32.3,
+    "e": 33.0
+   },
+   {
+    "w": " nanti.",
+    "s": 33.0,
+    "e": 33.9
+   }
+  ],
+  "start": 26.54,
+  "end": 33.9,
+  "text": " dengan laman tepi sendiri, untuk parking lebih, berkebun, atau buat extension nanti."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Rumah",
+    "s": 34.08,
+    "e": 34.54
+   },
+   {
+    "w": " setingkat,",
+    "s": 34.54,
+    "e": 35.32
+   },
+   {
+    "w": " mudah",
+    "s": 35.46,
+    "e": 35.98
+   },
+   {
+    "w": " untuk",
+    "s": 35.98,
+    "e": 36.34
+   },
+   {
+    "w": " ibu",
+    "s": 36.34,
+    "e": 36.6
+   },
+   {
+    "w": " bapa,",
+    "s": 36.6,
+    "e": 37.24
+   },
+   {
+    "w": " tak",
+    "s": 37.4,
+    "e": 37.6
+   },
+   {
+    "w": " perlu",
+    "s": 37.6,
+    "e": 37.98
+   },
+   {
+    "w": " naik",
+    "s": 37.98,
+    "e": 38.28
+   },
+   {
+    "w": " tangga.",
+    "s": 38.28,
+    "e": 38.98
+   }
+  ],
+  "start": 34.08,
+  "end": 38.98,
+  "text": " Rumah setingkat, mudah untuk ibu bapa, tak perlu naik tangga."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " 4",
+    "s": 39.2,
+    "e": 39.62
+   },
+   {
+    "w": " bilik",
+    "s": 39.62,
+    "e": 39.96
+   },
+   {
+    "w": " tidur",
+    "s": 39.96,
+    "e": 40.46
+   },
+   {
+    "w": " dan",
+    "s": 40.46,
+    "e": 40.72
+   },
+   {
+    "w": " 2",
+    "s": 40.72,
+    "e": 41.04
+   },
+   {
+    "w": " bilik",
+    "s": 41.04,
+    "e": 41.44
+   },
+   {
+    "w": " air,",
+    "s": 41.44,
+    "e": 41.76
+   }
+  ],
+  "start": 39.2,
+  "end": 41.76,
+  "text": " 4 bilik tidur dan 2 bilik air,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " keluasan",
+    "s": 42.1,
+    "e": 42.6
+   },
+   {
+    "w": " binaan",
+    "s": 42.6,
+    "e": 43.22
+   },
+   {
+    "w": " 1,235",
+    "s": 43.22,
+    "e": 45.6
+   },
+   {
+    "w": " kaki",
+    "s": 45.6,
+    "e": 46.2
+   },
+   {
+    "w": " persegi.",
+    "s": 46.2,
+    "e": 46.660000000000004
+   }
+  ],
+  "start": 42.1,
+  "end": 46.660000000000004,
+  "text": " keluasan binaan 1,235 kaki persegi."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lokasi",
+    "s": 47.42,
+    "e": 47.94
+   },
+   {
+    "w": " dekat",
+    "s": 47.94,
+    "e": 48.44
+   },
+   {
+    "w": " dengan",
+    "s": 48.44,
+    "e": 48.8
+   },
+   {
+    "w": " Kota",
+    "s": 48.8,
+    "e": 49.22
+   },
+   {
+    "w": " Kemuning,",
+    "s": 49.22,
+    "e": 50.04
+   },
+   {
+    "w": " Bukit",
+    "s": 50.32,
+    "e": 50.6
+   },
+   {
+    "w": " Rimau",
+    "s": 50.6,
+    "e": 51.12
+   },
+   {
+    "w": " dan",
+    "s": 51.12,
+    "e": 51.46
+   },
+   {
+    "w": " Puchong.",
+    "s": 51.46,
+    "e": 51.92
+   }
+  ],
+  "start": 47.42,
+  "end": 51.92,
+  "text": " Lokasi dekat dengan Kota Kemuning, Bukit Rimau dan Puchong."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Berminat?",
+    "s": 52.52,
+    "e": 53.34
+   },
+   {
+    "w": " Komen",
+    "s": 53.74,
+    "e": 54.02
+   },
+   {
+    "w": " MAWAR",
+    "s": 54.02,
+    "e": 54.6
+   },
+   {
+    "w": " untuk",
+    "s": 54.6,
+    "e": 55.08
+   },
+   {
+    "w": " info",
+    "s": 55.08,
+    "e": 55.54
+   },
+   {
+    "w": " lanjut.",
+    "s": 55.54,
+    "e": 56.1
+   }
+  ],
+  "start": 52.52,
+  "end": 56.1,
+  "text": " Berminat? Komen MAWAR untuk info lanjut."
+ }
+]

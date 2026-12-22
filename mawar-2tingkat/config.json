@@ -1,0 +1,238 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BILIK TIDUR 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BILIK AIR 🚿",
+    "cta_title": "BERMINAT? 👀",
+    "cta_checks": [
+      "4 Bilik • 4 Bilik Air",
+      "1,909 kps • 2 Balkoni",
+      "Tanah Rezab Melayu",
+      "14 Unit Sahaja"
+    ],
+    "cta": "💬 Komen “MAWAR” untuk info lanjut"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/side.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "upgrade",
+      "from": "w:masa-0.15",
+      "src": "assets/clips/front.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "intro",
+      "from": "w:ini-0.15",
+      "src": "assets/clips/fronts_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:cuma-0.15",
+      "src": "assets/clips/street.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "privacy",
+      "from": "w:kongsi-0.15",
+      "src": "assets/clips/side_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:tanah#2-0.15",
+      "src": "assets/clips/aerial_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:4-0.2",
+      "src": "assets/clips/street2.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "upstairs",
+      "from": "w:ada-0.15",
+      "src": "assets/clips/fronts_slow.mp4",
+      "media_start": 6,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:lokasi-0.15",
+      "src": "assets/clips/play_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:berminat-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Tanah Rezab Melayu | Seksyen 29",
+      "tc_big": "UPGRADE KE\nSEMI-D",
+      "tc_size": 190,
+      "tc_pill": "2 Tingkat • 4 Bilik 4 Bilik Air",
+      "tc_script": "Taman Mawar 5, Shah Alam",
+      "tc_script_size": 44,
+      "tc_corner": "*Gambar ilustrasi sahaja",
+      "cues": {
+        "pill": "w:teres",
+        "script": "w:sempit"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "upgrade",
+      "line": "SEMI-D 2 TINGKAT 🏡"
+    },
+    {
+      "block": "text",
+      "scene": "intro",
+      "line": "TAMAN MAWAR 5 📍",
+      "pill": "Seksyen 29, Shah Alam",
+      "cues": {
+        "pill": "w:seksyen"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "14 UNIT SAHAJA 🔥"
+    },
+    {
+      "block": "text",
+      "scene": "privacy",
+      "line": "LEBIH PRIVASI 🤫",
+      "pill": "Laman tepi sendiri 🌿",
+      "cues": {
+        "pill": "w:laman"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "TANAH 35' x 73'",
+      "pill": "Binaan 1,909 kaki persegi",
+      "cues": {
+        "pill": "w:1,909"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:4#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "upstairs",
+      "line": "RUANG TAMU ATAS 🛋️",
+      "pill": "+ 2 Balkoni ☕",
+      "cues": {
+        "pill": "w:balkoni"
+      }
+    },
+    {
+      "block": "nearby",
+      "scene": "loc",
+      "title": "📍 LOKASI",
+      "items": [
+        [
+          "🏙️",
+          "Kota Kemuning",
+          "Dekat"
+        ],
+        [
+          "🏘️",
+          "Bukit Rimau",
+          "Dekat"
+        ],
+        [
+          "🏙️",
+          "Puchong",
+          "Dekat"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:kota",
+          "w:bukit",
+          "w:puchong"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:berminat+0.3",
+        "cta": "w:komen"
+      }
+    }
+  ]
+}
