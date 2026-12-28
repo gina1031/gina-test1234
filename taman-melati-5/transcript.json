@@ -1,0 +1,703 @@
+[
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Rumah",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": " teres",
+    "s": 0.56,
+    "e": 0.96
+   },
+   {
+    "w": " biasa,",
+    "s": 0.96,
+    "e": 1.72
+   },
+   {
+    "w": " lebar",
+    "s": 2.0,
+    "e": 2.38
+   },
+   {
+    "w": " 20",
+    "s": 2.38,
+    "e": 2.92
+   },
+   {
+    "w": " kaki",
+    "s": 2.92,
+    "e": 3.36
+   },
+   {
+    "w": " sahaja.",
+    "s": 3.36,
+    "e": 4.1
+   },
+   {
+    "w": " Yang",
+    "s": 4.4,
+    "e": 4.54
+   },
+   {
+    "w": " ni,",
+    "s": 4.54,
+    "e": 4.86
+   },
+   {
+    "w": " 40",
+    "s": 4.86,
+    "e": 5.5
+   },
+   {
+    "w": " kaki!",
+    "s": 5.5,
+    "e": 6.42
+   }
+  ],
+  "start": 0.0,
+  "end": 6.42,
+  "text": " Rumah teres biasa, lebar 20 kaki sahaja. Yang ni, 40 kaki!"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Jom",
+    "s": 6.64,
+    "e": 6.82
+   },
+   {
+    "w": " tengok",
+    "s": 6.82,
+    "e": 7.2
+   },
+   {
+    "w": " semi-D",
+    "s": 7.2,
+    "e": 7.68
+   },
+   {
+    "w": " dua",
+    "s": 7.68,
+    "e": 8.16
+   },
+   {
+    "w": " tingkat",
+    "s": 8.16,
+    "e": 8.66
+   },
+   {
+    "w": " di",
+    "s": 8.66,
+    "e": 8.9
+   },
+   {
+    "w": " Taman",
+    "s": 8.9,
+    "e": 9.14
+   },
+   {
+    "w": " Melati",
+    "s": 9.14,
+    "e": 9.56
+   },
+   {
+    "w": " 5,",
+    "s": 9.56,
+    "e": 10.24
+   },
+   {
+    "w": " Kampung",
+    "s": 10.46,
+    "e": 10.82
+   },
+   {
+    "w": " Lombong,",
+    "s": 10.82,
+    "e": 11.5
+   },
+   {
+    "w": " Seksyen",
+    "s": 11.76,
+    "e": 12.04
+   },
+   {
+    "w": " 29",
+    "s": 12.04,
+    "e": 12.84
+   },
+   {
+    "w": " Shah",
+    "s": 12.84,
+    "e": 13.32
+   },
+   {
+    "w": " Alam.",
+    "s": 13.32,
+    "e": 13.86
+   }
+  ],
+  "start": 6.64,
+  "end": 13.86,
+  "text": " Jom tengok semi-D dua tingkat di Taman Melati 5, Kampung Lombong, Seksyen 29 Shah Alam."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Tanah",
+    "s": 14.16,
+    "e": 14.52
+   },
+   {
+    "w": " Rezab",
+    "s": 14.52,
+    "e": 14.9
+   },
+   {
+    "w": " Melayu,",
+    "s": 14.9,
+    "e": 15.58
+   },
+   {
+    "w": " 32",
+    "s": 15.94,
+    "e": 16.52
+   },
+   {
+    "w": " unit",
+    "s": 16.52,
+    "e": 17.16
+   },
+   {
+    "w": " sahaja.",
+    "s": 17.16,
+    "e": 17.84
+   }
+  ],
+  "start": 14.16,
+  "end": 17.84,
+  "text": " Tanah Rezab Melayu, 32 unit sahaja."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Masuk",
+    "s": 18.38,
+    "e": 18.88
+   },
+   {
+    "w": " je,",
+    "s": 18.88,
+    "e": 19.32
+   },
+   {
+    "w": " ruang",
+    "s": 19.6,
+    "e": 19.82
+   },
+   {
+    "w": " tamu",
+    "s": 19.82,
+    "e": 20.18
+   },
+   {
+    "w": " yang",
+    "s": 20.18,
+    "e": 20.46
+   },
+   {
+    "w": " luas",
+    "s": 20.46,
+    "e": 20.92
+   },
+   {
+    "w": " dan",
+    "s": 20.92,
+    "e": 21.18
+   },
+   {
+    "w": " terang,",
+    "s": 21.18,
+    "e": 21.7
+   },
+   {
+    "w": " terus",
+    "s": 21.7,
+    "e": 22.18
+   },
+   {
+    "w": " ke",
+    "s": 22.18,
+    "e": 22.44
+   },
+   {
+    "w": " ruang",
+    "s": 22.44,
+    "e": 22.62
+   },
+   {
+    "w": " makan.",
+    "s": 22.62,
+    "e": 23.1
+   }
+  ],
+  "start": 18.38,
+  "end": 23.1,
+  "text": " Masuk je, ruang tamu yang luas dan terang, terus ke ruang makan."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Ada",
+    "s": 23.52,
+    "e": 23.7
+   },
+   {
+    "w": " dapur",
+    "s": 23.7,
+    "e": 24.0
+   },
+   {
+    "w": " kering",
+    "s": 24.0,
+    "e": 24.5
+   },
+   {
+    "w": " dengan",
+    "s": 24.5,
+    "e": 24.9
+   },
+   {
+    "w": " island,",
+    "s": 24.9,
+    "e": 25.4
+   },
+   {
+    "w": " dan",
+    "s": 25.4,
+    "e": 25.94
+   },
+   {
+    "w": " dapur",
+    "s": 25.94,
+    "e": 26.34
+   },
+   {
+    "w": " basah",
+    "s": 26.34,
+    "e": 26.72
+   },
+   {
+    "w": " di",
+    "s": 26.72,
+    "e": 26.96
+   },
+   {
+    "w": " belakang.",
+    "s": 26.96,
+    "e": 27.66
+   }
+  ],
+  "start": 23.52,
+  "end": 27.66,
+  "text": " Ada dapur kering dengan island, dan dapur basah di belakang."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Ada",
+    "s": 27.66,
+    "e": 28.06
+   },
+   {
+    "w": " bilik",
+    "s": 28.06,
+    "e": 28.36
+   },
+   {
+    "w": " tidur",
+    "s": 28.36,
+    "e": 28.72
+   },
+   {
+    "w": " di",
+    "s": 28.72,
+    "e": 28.92
+   },
+   {
+    "w": " bawah,",
+    "s": 28.92,
+    "e": 29.56
+   },
+   {
+    "w": " sesuai",
+    "s": 29.76,
+    "e": 30.16
+   },
+   {
+    "w": " untuk",
+    "s": 30.16,
+    "e": 30.46
+   },
+   {
+    "w": " ibu",
+    "s": 30.46,
+    "e": 30.7
+   },
+   {
+    "w": " bapa,",
+    "s": 30.7,
+    "e": 31.26
+   },
+   {
+    "w": " tak",
+    "s": 31.46,
+    "e": 31.64
+   },
+   {
+    "w": " perlu",
+    "s": 31.64,
+    "e": 31.96
+   },
+   {
+    "w": " naik",
+    "s": 31.96,
+    "e": 32.26
+   },
+   {
+    "w": " tangga.",
+    "s": 32.26,
+    "e": 32.96
+   }
+  ],
+  "start": 27.66,
+  "end": 32.96,
+  "text": " Ada bilik tidur di bawah, sesuai untuk ibu bapa, tak perlu naik tangga."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Laman",
+    "s": 33.22,
+    "e": 33.48
+   },
+   {
+    "w": " belakang",
+    "s": 33.48,
+    "e": 34.02
+   },
+   {
+    "w": " pun",
+    "s": 34.02,
+    "e": 34.26
+   },
+   {
+    "w": " luas,",
+    "s": 34.26,
+    "e": 34.74
+   },
+   {
+    "w": " boleh",
+    "s": 35.04,
+    "e": 35.22
+   },
+   {
+    "w": " berkebun",
+    "s": 35.22,
+    "e": 35.98
+   },
+   {
+    "w": " atau",
+    "s": 35.98,
+    "e": 36.32
+   },
+   {
+    "w": " buat",
+    "s": 36.32,
+    "e": 36.56
+   },
+   {
+    "w": " BBQ",
+    "s": 36.56,
+    "e": 37.2
+   },
+   {
+    "w": " dengan",
+    "s": 37.2,
+    "e": 37.56
+   },
+   {
+    "w": " keluarga.",
+    "s": 37.56,
+    "e": 38.44
+   }
+  ],
+  "start": 33.22,
+  "end": 38.44,
+  "text": " Laman belakang pun luas, boleh berkebun atau buat BBQ dengan keluarga."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Naik",
+    "s": 38.7,
+    "e": 39.0
+   },
+   {
+    "w": " atas,",
+    "s": 39.0,
+    "e": 39.58
+   },
+   {
+    "w": " ada",
+    "s": 39.78,
+    "e": 40.04
+   },
+   {
+    "w": " sudut",
+    "s": 40.04,
+    "e": 40.4
+   },
+   {
+    "w": " study,",
+    "s": 40.4,
+    "e": 40.9
+   },
+   {
+    "w": " dan",
+    "s": 40.9,
+    "e": 41.46
+   },
+   {
+    "w": " bilik",
+    "s": 41.46,
+    "e": 41.84
+   },
+   {
+    "w": " tidur",
+    "s": 41.84,
+    "e": 42.26
+   },
+   {
+    "w": " yang",
+    "s": 42.26,
+    "e": 42.54
+   },
+   {
+    "w": " selesa",
+    "s": 42.54,
+    "e": 43.04
+   },
+   {
+    "w": " untuk",
+    "s": 43.04,
+    "e": 43.36
+   },
+   {
+    "w": " anak-anak.",
+    "s": 43.36,
+    "e": 44.16
+   }
+  ],
+  "start": 38.7,
+  "end": 44.16,
+  "text": " Naik atas, ada sudut study, dan bilik tidur yang selesa untuk anak-anak."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Bilik",
+    "s": 44.32,
+    "e": 44.64
+   },
+   {
+    "w": " utama",
+    "s": 44.64,
+    "e": 45.18
+   },
+   {
+    "w": " pun",
+    "s": 45.18,
+    "e": 45.36
+   },
+   {
+    "w": " besar,",
+    "s": 45.36,
+    "e": 45.86
+   },
+   {
+    "w": " dengan",
+    "s": 46.2,
+    "e": 46.62
+   },
+   {
+    "w": " bilik",
+    "s": 46.62,
+    "e": 46.98
+   },
+   {
+    "w": " air",
+    "s": 46.98,
+    "e": 47.24
+   },
+   {
+    "w": " sendiri.",
+    "s": 47.24,
+    "e": 47.84
+   }
+  ],
+  "start": 44.32,
+  "end": 47.84,
+  "text": " Bilik utama pun besar, dengan bilik air sendiri."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Semuanya",
+    "s": 48.36,
+    "e": 48.9
+   },
+   {
+    "w": " 4",
+    "s": 48.9,
+    "e": 49.36
+   },
+   {
+    "w": " bilik",
+    "s": 49.36,
+    "e": 49.72
+   },
+   {
+    "w": " tidur",
+    "s": 49.72,
+    "e": 50.26
+   },
+   {
+    "w": " dan",
+    "s": 50.26,
+    "e": 50.5
+   },
+   {
+    "w": " 4",
+    "s": 50.5,
+    "e": 50.96
+   },
+   {
+    "w": " bilik",
+    "s": 50.96,
+    "e": 51.32
+   },
+   {
+    "w": " air.",
+    "s": 51.32,
+    "e": 51.62
+   }
+  ],
+  "start": 48.36,
+  "end": 51.62,
+  "text": " Semuanya 4 bilik tidur dan 4 bilik air."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lokasi",
+    "s": 52.08,
+    "e": 52.62
+   },
+   {
+    "w": " dekat",
+    "s": 52.62,
+    "e": 53.04
+   },
+   {
+    "w": " dengan",
+    "s": 53.04,
+    "e": 53.36
+   },
+   {
+    "w": " Kota",
+    "s": 53.36,
+    "e": 53.68
+   },
+   {
+    "w": " Kemuning,",
+    "s": 53.68,
+    "e": 54.22
+   },
+   {
+    "w": " Bukit",
+    "s": 54.64,
+    "e": 54.9
+   },
+   {
+    "w": " Rimau",
+    "s": 54.9,
+    "e": 55.4
+   },
+   {
+    "w": " dan",
+    "s": 55.4,
+    "e": 55.72
+   },
+   {
+    "w": " Puchong.",
+    "s": 55.72,
+    "e": 56.48
+   }
+  ],
+  "start": 52.08,
+  "end": 56.48,
+  "text": " Lokasi dekat dengan Kota Kemuning, Bukit Rimau dan Puchong."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Berminat?",
+    "s": 56.48,
+    "e": 57.5
+   },
+   {
+    "w": " Komen",
+    "s": 57.74,
+    "e": 58.0
+   },
+   {
+    "w": " MELATI",
+    "s": 58.0,
+    "e": 58.58
+   },
+   {
+    "w": " untuk",
+    "s": 58.58,
+    "e": 59.02
+   },
+   {
+    "w": " info",
+    "s": 59.02,
+    "e": 59.4
+   },
+   {
+    "w": " lanjut.",
+    "s": 59.4,
+    "e": 59.88
+   }
+  ],
+  "start": 56.48,
+  "end": 59.88,
+  "text": " Berminat? Komen MELATI untuk info lanjut."
+ }
+]

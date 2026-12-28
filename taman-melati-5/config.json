@@ -1,0 +1,320 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BILIK TIDUR 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BILIK AIR 🚿",
+    "cta_title": "BERMINAT? 👀",
+    "cta_checks": [
+      "Lebar 40' • Semi-D 2 Tingkat",
+      "4 Bilik • 4 Bilik Air",
+      "Dapur Kering + Basah",
+      "Tanah Rezab Melayu"
+    ],
+    "cta": "💬 Komen “MELATI” untuk info lanjut"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/front.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "intro",
+      "from": "w:jom-0.15",
+      "src": "assets/clips/front.mp4",
+      "media_start": 6.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:tanah-0.15",
+      "src": "assets/clips/units.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "living",
+      "from": "w:masuk-0.15",
+      "src": "assets/clips/living.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "dry",
+      "from": "w:ada-0.15",
+      "src": "assets/clips/dry.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "wet",
+      "from": "w:dan#2-0.1",
+      "src": "assets/clips/wet.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "bed",
+      "from": "w:ada#2-0.15",
+      "src": "assets/clips/bed.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "yard",
+      "from": "w:laman-0.15",
+      "src": "assets/clips/yard.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "stairs",
+      "from": "w:naik#2-0.15",
+      "src": "assets/clips/stairs.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "kids",
+      "from": "w:dan#3-0.1",
+      "src": "assets/clips/kids.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "master",
+      "from": "w:bilik#3-0.15",
+      "src": "assets/clips/master.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "mbath",
+      "from": "w:dengan#3-0.1",
+      "src": "assets/clips/mbath.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:semuanya-0.15",
+      "src": "assets/clips/wide.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:lokasi-0.15",
+      "src": "assets/clips/dining.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:berminat-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Tanah Rezab Melayu | Seksyen 29",
+      "tc_big": "SEMI-D\nLEBAR 40 KAKI",
+      "tc_size": 170,
+      "tc_pill": "2 Tingkat • 4 Bilik 4 Bilik Air",
+      "tc_script": "Taman Melati 5, Shah Alam",
+      "tc_script_size": 44,
+      "cues": {
+        "pill": "w:20",
+        "script": "w:40"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "intro",
+      "line": "TAMAN MELATI 5 📍",
+      "pill": "Kampung Lombong, Seksyen 29",
+      "cues": {
+        "pill": "w:kampung"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "32 UNIT SAHAJA 🔥",
+      "pill": "Tanah Rezab Melayu",
+      "cues": {
+        "pill": "w:rezab"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "living",
+      "line": "RUANG TAMU LUAS ✨",
+      "pill": "Terus ke ruang makan",
+      "cues": {
+        "pill": "w:makan"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "dry",
+      "line": "DAPUR KERING 🍳",
+      "pill": "Dengan island",
+      "cues": {
+        "pill": "w:island"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "wet",
+      "line": "DAPUR BASAH 🔥"
+    },
+    {
+      "block": "text",
+      "scene": "bed",
+      "line": "BILIK BAWAH 👵",
+      "pill": "Untuk ibu bapa",
+      "cues": {
+        "pill": "w:ibu"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "yard",
+      "line": "LAMAN BELAKANG LUAS 🌿",
+      "pill": "Berkebun • BBQ",
+      "cues": {
+        "pill": "w:berkebun"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "stairs",
+      "line": "TINGKAT ATAS ⬆️"
+    },
+    {
+      "block": "text",
+      "scene": "kids",
+      "line": "BILIK ANAK-ANAK 🧒"
+    },
+    {
+      "block": "text",
+      "scene": "master",
+      "line": "BILIK UTAMA 👑"
+    },
+    {
+      "block": "text",
+      "scene": "mbath",
+      "line": "BILIK AIR SENDIRI 🚿"
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:4#2"
+      }
+    },
+    {
+      "block": "nearby",
+      "scene": "loc",
+      "title": "📍 LOKASI",
+      "items": [
+        [
+          "🏙️",
+          "Kota Kemuning",
+          "Dekat"
+        ],
+        [
+          "🏘️",
+          "Bukit Rimau",
+          "Dekat"
+        ],
+        [
+          "🏙️",
+          "Puchong",
+          "Dekat"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:kota",
+          "w:bukit",
+          "w:puchong"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:berminat+0.3",
+        "cta": "w:komen"
+      }
+    }
+  ]
+}
