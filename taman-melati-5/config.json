@@ -18,7 +18,7 @@
     "bathrooms_label": "BILIK AIR 🚿",
     "cta_title": "BERMINAT? 👀",
     "cta_checks": [
-      "Lebar 40' • Semi-D 2 Tingkat",
+      "Kawasan Rimbayu • Lebar 40'",
       "4 Bilik • 4 Bilik Air",
       "Dapur Kering + Basah",
       "Tanah Rezab Melayu"
@@ -29,7 +29,7 @@
     {
       "id": "hook",
       "from": 0,
-      "src": "assets/clips/front.mp4",
+      "src": "assets/clips/front_slow.mp4",
       "media_start": 0,
       "kb": [
         1.08,
@@ -37,10 +37,40 @@
       ]
     },
     {
+      "id": "cheap1",
+      "from": "w:yang-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 7.1,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cheap2",
+      "from": "w:sebelah-0.15",
+      "src": "assets/clips/hero.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "wide40",
+      "from": "w:lebar-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 14,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
       "id": "intro",
       "from": "w:jom-0.15",
-      "src": "assets/clips/front.mp4",
-      "media_start": 6.5,
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 17,
       "kb": [
         1.0,
         1.08
@@ -49,7 +79,7 @@
     {
       "id": "units",
       "from": "w:tanah-0.15",
-      "src": "assets/clips/units.mp4",
+      "src": "assets/clips/wide.mp4",
       "media_start": 0,
       "kb": [
         1.0,
@@ -149,7 +179,7 @@
     {
       "id": "rooms",
       "from": "w:semuanya-0.15",
-      "src": "assets/clips/wide.mp4",
+      "src": "assets/clips/island.mp4",
       "media_start": 0,
       "kb": [
         1.0,
@@ -159,7 +189,7 @@
     {
       "id": "loc",
       "from": "w:lokasi-0.15",
-      "src": "assets/clips/dining.mp4",
+      "src": "assets/clips/dining_slow.mp4",
       "media_start": 0,
       "kb": [
         1.0,
@@ -181,16 +211,48 @@
     {
       "block": "titlecard",
       "scene": "hook",
+      "to": "w:rm1.2-0.2",
       "tc_top": "Tanah Rezab Melayu | Seksyen 29",
-      "tc_big": "SEMI-D\nLEBAR 40 KAKI",
-      "tc_size": 170,
+      "tc_big": "SEMI-D\nKAWASAN\nRIMBAYU",
+      "tc_size": 140,
       "tc_pill": "2 Tingkat • 4 Bilik 4 Bilik Air",
       "tc_script": "Taman Melati 5, Shah Alam",
       "tc_script_size": 44,
+      "tc_corner": "*Harga tertakluk kepada perubahan",
       "cues": {
-        "pill": "w:20",
-        "script": "w:40"
+        "pill": "w:di",
+        "script": "w:rimbayu"
       }
+    },
+    {
+      "block": "text",
+      "scene": "hook",
+      "line": "SEMI-D RIMBAYU:",
+      "pill": "RM1.2 JUTA",
+      "cues": {
+        "pill": "w:rm1.2+0.3"
+      },
+      "from": "w:rm1.2-0.2"
+    },
+    {
+      "block": "text",
+      "scene": "cheap1",
+      "line": "BETUL-BETUL RIMBAYU 📍",
+      "pill": "3–4 minit ke Quayside Mall",
+      "cues": {
+        "pill": "w:quayside"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "cheap2",
+      "line": "YANG NI: RM700K+ SAHAJA 🔥",
+      "size": 84
+    },
+    {
+      "block": "text",
+      "scene": "wide40",
+      "line": "LEBAR 40 KAKI ↔️"
     },
     {
       "block": "text",
@@ -275,8 +337,8 @@
       "block": "rooms",
       "scene": "rooms",
       "cues": {
-        "bed": "w:4",
-        "bath": "w:4#2"
+        "bed": "w:4#2",
+        "bath": "w:4#3"
       }
     },
     {
@@ -284,6 +346,11 @@
       "scene": "loc",
       "title": "📍 LOKASI",
       "items": [
+        [
+          "🛍️",
+          "Quayside Mall",
+          "3–4 minit"
+        ],
         [
           "🏙️",
           "Kota Kemuning",
@@ -302,6 +369,7 @@
       ],
       "cues": {
         "items": [
+          "w:quayside#2",
           "w:kota",
           "w:bukit",
           "w:puchong"
