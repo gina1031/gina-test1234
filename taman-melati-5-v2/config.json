@@ -1,0 +1,361 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BILIK TIDUR 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BILIK AIR 🚿",
+    "cta_title": "BERMINAT? 👀",
+    "cta_checks": [
+      "Kawasan Rimbayu • Lebar 40'",
+      "Ada Tanah Lebih di Tepi",
+      "4 Bilik • 4 Bilik Air",
+      "Tanah Rizab Melayu"
+    ],
+    "cta": "💬 Komen “RIMBAYU” untuk info lanjut"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/hero.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "rimbayu",
+      "from": "w:taman-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "lebar",
+      "from": "w:tanah-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 9,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:tanah#3-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 15,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "living",
+      "from": "w:bayangkan-0.15",
+      "src": "assets/clips/living.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "dry",
+      "from": "w:hujung-0.15",
+      "src": "assets/clips/island.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "wet",
+      "from": "w:dapur#2-0.1",
+      "src": "assets/clips/wet.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "bed",
+      "from": "w:mak-0.15",
+      "src": "assets/clips/bed.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "yard",
+      "from": "w:tepi#2-0.15",
+      "src": "assets/clips/yard.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "stairs",
+      "from": "w:naik-0.15",
+      "src": "assets/clips/stairs.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "study",
+      "from": "w:sudut-0.15",
+      "src": "assets/clips/study.mp4",
+      "media_start": 0,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "kids",
+      "from": "w:bilik#2-0.1",
+      "src": "assets/clips/kids.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "master",
+      "from": "w:bilik#3-0.1",
+      "src": "assets/clips/master.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "mbath",
+      "from": "w:air-0.2",
+      "src": "assets/clips/mbath.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:4#2-0.15",
+      "src": "assets/clips/dining_slow.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "loc",
+      "from": "w:nak-0.15",
+      "src": "assets/clips/hero.mp4",
+      "media_start": 2,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "rare",
+      "from": "w:rumah#2-0.15",
+      "src": "assets/clips/front_slow.mp4",
+      "media_start": 20,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:berminat-0.2",
+      "src": "assets/stills/front.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Tanah Rizab Melayu | Seksyen 29",
+      "tc_big": "RIMBAYU\nSEMI-D 40 KAKI",
+      "tc_size": 140,
+      "tc_pill": "2 Tingkat • 4 Bilik 4 Bilik Air",
+      "tc_script": "Taman Melati 5, Shah Alam",
+      "tc_script_size": 44,
+      "cues": {
+        "pill": "w:kawasan",
+        "script": "w:rimbayu"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "rimbayu",
+      "line": "KAWASAN RIMBAYU 📍",
+      "pill": "3–4 minit ke Quayside Mall",
+      "cues": {
+        "pill": "w:quayside"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "lebar",
+      "line": "LEBAR 40 KAKI ↔️",
+      "pill": "Setiap unit ada tanah lebih",
+      "cues": {
+        "pill": "w:setiap"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "32 UNIT SAHAJA 🔥",
+      "pill": "Tanah Rizab Melayu",
+      "cues": {
+        "pill": "w:rizab"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "living",
+      "line": "SILING TINGGI ✨"
+    },
+    {
+      "block": "text",
+      "scene": "dry",
+      "line": "MASAK RAMAI-RAMAI 🍳",
+      "pill": "Dapur kering + basah",
+      "cues": {
+        "pill": "w:kering"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "bed",
+      "line": "BILIK MAK AYAH 👵",
+      "pill": "Tak payah panjat tangga",
+      "cues": {
+        "pill": "w:tak"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "yard",
+      "line": "TANAH LEBIH DI TEPI 🌿",
+      "pill": "Berkebun • Bakar-bakar",
+      "cues": {
+        "pill": "w:berkebun"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "stairs",
+      "line": "TINGKAT ATAS ⬆️"
+    },
+    {
+      "block": "text",
+      "scene": "study",
+      "line": "SUDUT BELAJAR 📚"
+    },
+    {
+      "block": "text",
+      "scene": "kids",
+      "line": "BILIK ANAK-ANAK 🧒"
+    },
+    {
+      "block": "text",
+      "scene": "master",
+      "line": "BILIK UTAMA 👑"
+    },
+    {
+      "block": "text",
+      "scene": "mbath",
+      "line": "BILIK AIR SENDIRI 🚿"
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4#2",
+        "bath": "w:4#3"
+      }
+    },
+    {
+      "block": "nearby",
+      "scene": "loc",
+      "title": "📍 LOKASI",
+      "items": [
+        [
+          "🛍️",
+          "Quayside Mall",
+          "3–4 minit"
+        ],
+        [
+          "🏙️",
+          "Kota Kemuning",
+          "Dekat"
+        ],
+        [
+          "🏘️",
+          "Bukit Rimau",
+          "Dekat"
+        ],
+        [
+          "🏙️",
+          "Puchong",
+          "Dekat"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:nak+0.2",
+          "w:kota",
+          "w:bukit",
+          "w:puchong"
+        ]
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:berminat+0.3",
+        "cta": "w:komen"
+      }
+    }
+  ]
+}

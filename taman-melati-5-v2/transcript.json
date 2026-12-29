@@ -1,0 +1,760 @@
+[
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Cari",
+    "s": 0.0,
+    "e": 0.5
+   },
+   {
+    "w": " semi-D",
+    "s": 0.5,
+    "e": 1.12
+   },
+   {
+    "w": " di",
+    "s": 1.12,
+    "e": 1.42
+   },
+   {
+    "w": " kawasan",
+    "s": 1.42,
+    "e": 1.88
+   },
+   {
+    "w": " Rimbayu?",
+    "s": 1.88,
+    "e": 3.22
+   },
+   {
+    "w": " Taman",
+    "s": 3.32,
+    "e": 3.7
+   },
+   {
+    "w": " Melati",
+    "s": 3.7,
+    "e": 4.14
+   },
+   {
+    "w": " 5,",
+    "s": 4.14,
+    "e": 4.74
+   },
+   {
+    "w": " 3",
+    "s": 5.1,
+    "e": 5.44
+   },
+   {
+    "w": " ke",
+    "s": 5.44,
+    "e": 5.64
+   },
+   {
+    "w": " 4",
+    "s": 5.64,
+    "e": 5.96
+   },
+   {
+    "w": " minit",
+    "s": 5.96,
+    "e": 6.34
+   },
+   {
+    "w": " je",
+    "s": 6.34,
+    "e": 6.58
+   },
+   {
+    "w": " ke",
+    "s": 6.58,
+    "e": 6.82
+   },
+   {
+    "w": " Quayside",
+    "s": 6.82,
+    "e": 7.2
+   },
+   {
+    "w": " Mall.",
+    "s": 7.2,
+    "e": 7.78
+   }
+  ],
+  "start": 0.0,
+  "end": 7.78,
+  "text": " Cari semi-D di kawasan Rimbayu? Taman Melati 5, 3 ke 4 minit je ke Quayside Mall."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Tanah",
+    "s": 8.12,
+    "e": 8.4
+   },
+   {
+    "w": " lebar",
+    "s": 8.4,
+    "e": 8.82
+   },
+   {
+    "w": " 40",
+    "s": 8.82,
+    "e": 9.3
+   },
+   {
+    "w": " kaki,",
+    "s": 9.3,
+    "e": 10.14
+   },
+   {
+    "w": " setiap",
+    "s": 10.32,
+    "e": 10.78
+   },
+   {
+    "w": " unit",
+    "s": 10.78,
+    "e": 11.16
+   },
+   {
+    "w": " ada",
+    "s": 11.16,
+    "e": 11.5
+   },
+   {
+    "w": " tanah",
+    "s": 11.5,
+    "e": 11.9
+   },
+   {
+    "w": " lebih",
+    "s": 11.9,
+    "e": 12.26
+   },
+   {
+    "w": " di",
+    "s": 12.26,
+    "e": 12.46
+   },
+   {
+    "w": " tepi.",
+    "s": 12.46,
+    "e": 13.24
+   },
+   {
+    "w": " Tanah",
+    "s": 13.44,
+    "e": 13.82
+   },
+   {
+    "w": " Rizab",
+    "s": 13.82,
+    "e": 14.18
+   },
+   {
+    "w": " Melayu,",
+    "s": 14.18,
+    "e": 15.06
+   },
+   {
+    "w": " 32",
+    "s": 15.06,
+    "e": 15.94
+   },
+   {
+    "w": " unit",
+    "s": 15.94,
+    "e": 16.7
+   },
+   {
+    "w": " sahaja.",
+    "s": 16.7,
+    "e": 17.56
+   }
+  ],
+  "start": 8.12,
+  "end": 17.56,
+  "text": " Tanah lebar 40 kaki, setiap unit ada tanah lebih di tepi. Tanah Rizab Melayu, 32 unit sahaja."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Bayangkan",
+    "s": 18.12,
+    "e": 18.58
+   },
+   {
+    "w": " balik",
+    "s": 18.58,
+    "e": 18.92
+   },
+   {
+    "w": " kerja,",
+    "s": 18.92,
+    "e": 19.56
+   },
+   {
+    "w": " masuk",
+    "s": 20.08,
+    "e": 20.3
+   },
+   {
+    "w": " terus",
+    "s": 20.3,
+    "e": 20.7
+   },
+   {
+    "w": " ruang",
+    "s": 20.7,
+    "e": 21.06
+   },
+   {
+    "w": " tamu",
+    "s": 21.06,
+    "e": 21.46
+   },
+   {
+    "w": " siling",
+    "s": 21.46,
+    "e": 21.76
+   },
+   {
+    "w": " tinggi",
+    "s": 21.76,
+    "e": 22.46
+   },
+   {
+    "w": " yang",
+    "s": 22.46,
+    "e": 22.68
+   },
+   {
+    "w": " lapang.",
+    "s": 22.68,
+    "e": 23.38
+   }
+  ],
+  "start": 18.12,
+  "end": 23.38,
+  "text": " Bayangkan balik kerja, masuk terus ruang tamu siling tinggi yang lapang."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Hujung",
+    "s": 23.38,
+    "e": 23.92
+   },
+   {
+    "w": " minggu,",
+    "s": 23.92,
+    "e": 24.62
+   },
+   {
+    "w": " masak",
+    "s": 24.96,
+    "e": 25.14
+   },
+   {
+    "w": " ramai-ramai",
+    "s": 25.14,
+    "e": 25.84
+   },
+   {
+    "w": " di",
+    "s": 25.84,
+    "e": 25.98
+   },
+   {
+    "w": " dapur",
+    "s": 25.98,
+    "e": 26.28
+   },
+   {
+    "w": " kering",
+    "s": 26.28,
+    "e": 26.68
+   },
+   {
+    "w": " dan",
+    "s": 26.68,
+    "e": 26.9
+   },
+   {
+    "w": " dapur",
+    "s": 26.9,
+    "e": 27.24
+   },
+   {
+    "w": " basah.",
+    "s": 27.24,
+    "e": 28.1
+   }
+  ],
+  "start": 23.38,
+  "end": 28.1,
+  "text": " Hujung minggu, masak ramai-ramai di dapur kering dan dapur basah."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Mak",
+    "s": 28.34,
+    "e": 28.48
+   },
+   {
+    "w": " ayah",
+    "s": 28.48,
+    "e": 28.62
+   },
+   {
+    "w": " datang?",
+    "s": 28.62,
+    "e": 29.54
+   },
+   {
+    "w": " Ada",
+    "s": 29.84,
+    "e": 30.02
+   },
+   {
+    "w": " bilik",
+    "s": 30.02,
+    "e": 30.36
+   },
+   {
+    "w": " tidur",
+    "s": 30.36,
+    "e": 30.72
+   },
+   {
+    "w": " di",
+    "s": 30.72,
+    "e": 30.94
+   },
+   {
+    "w": " bawah,",
+    "s": 30.94,
+    "e": 31.48
+   },
+   {
+    "w": " tak",
+    "s": 31.66,
+    "e": 31.8
+   },
+   {
+    "w": " payah",
+    "s": 31.8,
+    "e": 32.18
+   },
+   {
+    "w": " panjat",
+    "s": 32.18,
+    "e": 32.54
+   },
+   {
+    "w": " tangga.",
+    "s": 32.54,
+    "e": 33.54
+   }
+  ],
+  "start": 28.34,
+  "end": 33.54,
+  "text": " Mak ayah datang? Ada bilik tidur di bawah, tak payah panjat tangga."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Tepi",
+    "s": 33.66,
+    "e": 34.18
+   },
+   {
+    "w": " dan",
+    "s": 34.18,
+    "e": 34.4
+   },
+   {
+    "w": " belakang",
+    "s": 34.4,
+    "e": 34.8
+   },
+   {
+    "w": " rumah,",
+    "s": 34.8,
+    "e": 35.24
+   },
+   {
+    "w": " tanah",
+    "s": 35.58,
+    "e": 35.94
+   },
+   {
+    "w": " lebih",
+    "s": 35.94,
+    "e": 36.32
+   },
+   {
+    "w": " untuk",
+    "s": 36.32,
+    "e": 36.68
+   },
+   {
+    "w": " anak-anak",
+    "s": 36.68,
+    "e": 37.16
+   },
+   {
+    "w": " bermain,",
+    "s": 37.16,
+    "e": 38.04
+   }
+  ],
+  "start": 33.66,
+  "end": 38.04,
+  "text": " Tepi dan belakang rumah, tanah lebih untuk anak-anak bermain,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " boleh",
+    "s": 38.36,
+    "e": 38.52
+   },
+   {
+    "w": " berkebun",
+    "s": 38.52,
+    "e": 39.28
+   },
+   {
+    "w": " atau",
+    "s": 39.28,
+    "e": 39.58
+   },
+   {
+    "w": " bakar-bakar",
+    "s": 39.58,
+    "e": 40.34
+   },
+   {
+    "w": " dengan",
+    "s": 40.34,
+    "e": 40.64
+   },
+   {
+    "w": " keluarga.",
+    "s": 40.64,
+    "e": 41.64
+   }
+  ],
+  "start": 38.36,
+  "end": 41.64,
+  "text": " boleh berkebun atau bakar-bakar dengan keluarga."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Naik",
+    "s": 41.96,
+    "e": 42.24
+   },
+   {
+    "w": " atas,",
+    "s": 42.24,
+    "e": 42.84
+   },
+   {
+    "w": " ada",
+    "s": 43.06,
+    "e": 43.28
+   },
+   {
+    "w": " sudut",
+    "s": 43.28,
+    "e": 43.58
+   },
+   {
+    "w": " belajar,",
+    "s": 43.58,
+    "e": 44.38
+   },
+   {
+    "w": " bilik",
+    "s": 44.86,
+    "e": 45.06
+   },
+   {
+    "w": " anak-anak,",
+    "s": 45.06,
+    "e": 45.86
+   },
+   {
+    "w": " dan",
+    "s": 45.86,
+    "e": 46.34
+   },
+   {
+    "w": " bilik",
+    "s": 46.34,
+    "e": 46.66
+   },
+   {
+    "w": " utama",
+    "s": 46.66,
+    "e": 47.26
+   },
+   {
+    "w": " dengan",
+    "s": 47.26,
+    "e": 47.58
+   },
+   {
+    "w": " bilik",
+    "s": 47.58,
+    "e": 48.0
+   },
+   {
+    "w": " air",
+    "s": 48.0,
+    "e": 48.3
+   },
+   {
+    "w": " sendiri.",
+    "s": 48.3,
+    "e": 48.98
+   }
+  ],
+  "start": 41.96,
+  "end": 48.98,
+  "text": " Naik atas, ada sudut belajar, bilik anak-anak, dan bilik utama dengan bilik air sendiri."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " 4",
+    "s": 49.7,
+    "e": 50.18
+   },
+   {
+    "w": " bilik",
+    "s": 50.18,
+    "e": 50.52
+   },
+   {
+    "w": " tidur,",
+    "s": 50.52,
+    "e": 51.26
+   },
+   {
+    "w": " 4",
+    "s": 51.52,
+    "e": 51.88
+   },
+   {
+    "w": " bilik",
+    "s": 51.88,
+    "e": 52.22
+   },
+   {
+    "w": " air,",
+    "s": 52.22,
+    "e": 52.54
+   }
+  ],
+  "start": 49.7,
+  "end": 52.54,
+  "text": " 4 bilik tidur, 4 bilik air,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " cukup",
+    "s": 52.54,
+    "e": 53.54
+   },
+   {
+    "w": " untuk",
+    "s": 53.54,
+    "e": 53.86
+   },
+   {
+    "w": " keluarga",
+    "s": 53.86,
+    "e": 54.32
+   },
+   {
+    "w": " besar.",
+    "s": 54.32,
+    "e": 54.98
+   }
+  ],
+  "start": 52.54,
+  "end": 54.98,
+  "text": " cukup untuk keluarga besar."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Nak",
+    "s": 55.52,
+    "e": 55.66
+   },
+   {
+    "w": " ke",
+    "s": 55.66,
+    "e": 55.88
+   },
+   {
+    "w": " Kota",
+    "s": 55.88,
+    "e": 56.2
+   },
+   {
+    "w": " Kemuning,",
+    "s": 56.2,
+    "e": 56.78
+   }
+  ],
+  "start": 55.52,
+  "end": 56.78,
+  "text": " Nak ke Kota Kemuning,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Bukit",
+    "s": 57.32,
+    "e": 57.54
+   },
+   {
+    "w": " Rimau",
+    "s": 57.54,
+    "e": 58.06
+   },
+   {
+    "w": " atau",
+    "s": 58.06,
+    "e": 58.44
+   },
+   {
+    "w": " Puchong,",
+    "s": 58.44,
+    "e": 58.86
+   }
+  ],
+  "start": 57.32,
+  "end": 58.86,
+  "text": " Bukit Rimau atau Puchong,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " semua",
+    "s": 59.52,
+    "e": 59.84
+   },
+   {
+    "w": " dekat.",
+    "s": 59.84,
+    "e": 60.54
+   }
+  ],
+  "start": 59.52,
+  "end": 60.54,
+  "text": " semua dekat."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Rumah",
+    "s": 60.82,
+    "e": 61.14
+   },
+   {
+    "w": " macam",
+    "s": 61.14,
+    "e": 61.46
+   },
+   {
+    "w": " ni",
+    "s": 61.46,
+    "e": 61.8
+   },
+   {
+    "w": " tak",
+    "s": 61.8,
+    "e": 62.0
+   },
+   {
+    "w": " banyak.",
+    "s": 62.0,
+    "e": 62.46
+   }
+  ],
+  "start": 60.82,
+  "end": 62.46,
+  "text": " Rumah macam ni tak banyak."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Berminat?",
+    "s": 62.94,
+    "e": 63.78
+   }
+  ],
+  "start": 62.94,
+  "end": 63.78,
+  "text": " Berminat?"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Komen",
+    "s": 64.2,
+    "e": 64.52
+   },
+   {
+    "w": " RIMBAYU",
+    "s": 64.52,
+    "e": 65.24
+   },
+   {
+    "w": " untuk",
+    "s": 65.24,
+    "e": 65.64
+   },
+   {
+    "w": " info",
+    "s": 65.64,
+    "e": 66.06
+   },
+   {
+    "w": " lanjut.",
+    "s": 66.06,
+    "e": 66.58
+   }
+  ],
+  "start": 64.2,
+  "end": 66.58,
+  "text": " Komen RIMBAYU untuk info lanjut."
+ }
+]
