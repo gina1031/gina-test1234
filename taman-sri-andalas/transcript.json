@@ -1,0 +1,631 @@
+[
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Rumah",
+    "s": 0.0,
+    "e": 0.52
+   },
+   {
+    "w": " 2",
+    "s": 0.52,
+    "e": 0.68
+   },
+   {
+    "w": " tingkat,",
+    "s": 0.68,
+    "e": 1.12
+   },
+   {
+    "w": " dekat",
+    "s": 1.64,
+    "e": 1.86
+   },
+   {
+    "w": " Taman",
+    "s": 1.86,
+    "e": 2.28
+   },
+   {
+    "w": " Rakyat,",
+    "s": 2.28,
+    "e": 2.64
+   },
+   {
+    "w": " Andalas",
+    "s": 2.64,
+    "e": 3.14
+   },
+   {
+    "w": " Klang.",
+    "s": 3.14,
+    "e": 3.58
+   }
+  ],
+  "start": 0.0,
+  "end": 3.58,
+  "text": " Rumah 2 tingkat, dekat Taman Rakyat, Andalas Klang."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lepas",
+    "s": 3.58,
+    "e": 4.18
+   },
+   {
+    "w": " tu,",
+    "s": 4.18,
+    "e": 4.52
+   },
+   {
+    "w": " 5",
+    "s": 4.52,
+    "e": 4.92
+   },
+   {
+    "w": " minit",
+    "s": 4.92,
+    "e": 5.2
+   },
+   {
+    "w": " sahaja",
+    "s": 5.2,
+    "e": 5.42
+   },
+   {
+    "w": " boleh",
+    "s": 5.42,
+    "e": 5.64
+   },
+   {
+    "w": " sampai",
+    "s": 5.64,
+    "e": 5.94
+   },
+   {
+    "w": " LRT.",
+    "s": 5.94,
+    "e": 6.56
+   }
+  ],
+  "start": 3.58,
+  "end": 6.56,
+  "text": " Lepas tu, 5 minit sahaja boleh sampai LRT."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Jom",
+    "s": 6.56,
+    "e": 6.84
+   },
+   {
+    "w": " ikut",
+    "s": 6.84,
+    "e": 7.06
+   },
+   {
+    "w": " Gina",
+    "s": 7.06,
+    "e": 7.3
+   },
+   {
+    "w": " tengok",
+    "s": 7.3,
+    "e": 7.62
+   },
+   {
+    "w": " rumah.",
+    "s": 7.62,
+    "e": 8.74
+   }
+  ],
+  "start": 6.56,
+  "end": 8.74,
+  "text": " Jom ikut Gina tengok rumah."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Freehold,",
+    "s": 8.74,
+    "e": 9.76
+   },
+   {
+    "w": " Tanah",
+    "s": 9.8,
+    "e": 10.44
+   },
+   {
+    "w": " Rizab",
+    "s": 10.44,
+    "e": 10.88
+   },
+   {
+    "w": " Melayu.",
+    "s": 10.88,
+    "e": 11.86
+   }
+  ],
+  "start": 8.74,
+  "end": 11.86,
+  "text": " Freehold, Tanah Rizab Melayu."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Setiap",
+    "s": 11.86,
+    "e": 12.36
+   },
+   {
+    "w": " rumah",
+    "s": 12.36,
+    "e": 12.82
+   },
+   {
+    "w": " siap",
+    "s": 12.82,
+    "e": 13.2
+   },
+   {
+    "w": " dipasang",
+    "s": 13.2,
+    "e": 13.74
+   },
+   {
+    "w": " sistem",
+    "s": 13.74,
+    "e": 14.3
+   },
+   {
+    "w": " panel",
+    "s": 14.3,
+    "e": 14.72
+   },
+   {
+    "w": " solar.",
+    "s": 14.72,
+    "e": 15.16
+   }
+  ],
+  "start": 11.86,
+  "end": 15.16,
+  "text": " Setiap rumah siap dipasang sistem panel solar."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Projek",
+    "s": 15.16,
+    "e": 15.58
+   },
+   {
+    "w": " ini,",
+    "s": 15.58,
+    "e": 15.96
+   },
+   {
+    "w": " saiz",
+    "s": 15.96,
+    "e": 16.22
+   },
+   {
+    "w": " 22",
+    "s": 16.22,
+    "e": 16.9
+   },
+   {
+    "w": " x",
+    "s": 16.9,
+    "e": 17.26
+   },
+   {
+    "w": " 73",
+    "s": 17.26,
+    "e": 17.92
+   },
+   {
+    "w": " –",
+    "s": 17.92,
+    "e": 18.22
+   },
+   {
+    "w": " 80,",
+    "s": 18.22,
+    "e": 18.78
+   }
+  ],
+  "start": 15.16,
+  "end": 18.78,
+  "text": " Projek ini, saiz 22 x 73 – 80,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " lepas",
+    "s": 18.78,
+    "e": 19.2
+   },
+   {
+    "w": " tu",
+    "s": 19.2,
+    "e": 19.38
+   },
+   {
+    "w": " 4",
+    "s": 19.38,
+    "e": 19.7
+   },
+   {
+    "w": " bilik,",
+    "s": 19.7,
+    "e": 20.2
+   },
+   {
+    "w": " 3",
+    "s": 20.36,
+    "e": 20.52
+   },
+   {
+    "w": " tandas.",
+    "s": 20.52,
+    "e": 21.34
+   }
+  ],
+  "start": 18.78,
+  "end": 21.34,
+  "text": " lepas tu 4 bilik, 3 tandas."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Ada",
+    "s": 21.34,
+    "e": 21.92
+   },
+   {
+    "w": " percuma",
+    "s": 21.92,
+    "e": 22.46
+   },
+   {
+    "w": " lagi!",
+    "s": 22.46,
+    "e": 23.56
+   }
+  ],
+  "start": 21.34,
+  "end": 23.56,
+  "text": " Ada percuma lagi!"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Yuran",
+    "s": 23.56,
+    "e": 24.06
+   },
+   {
+    "w": " guaman",
+    "s": 24.06,
+    "e": 24.44
+   },
+   {
+    "w": " SPA,",
+    "s": 24.44,
+    "e": 25.04
+   },
+   {
+    "w": " percuma.",
+    "s": 25.36,
+    "e": 26.28
+   }
+  ],
+  "start": 23.56,
+  "end": 26.28,
+  "text": " Yuran guaman SPA, percuma."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " MOT",
+    "s": 26.28,
+    "e": 26.96
+   },
+   {
+    "w": " duti",
+    "s": 26.96,
+    "e": 27.22
+   },
+   {
+    "w": " setem,",
+    "s": 27.22,
+    "e": 27.8
+   },
+   {
+    "w": " percuma.",
+    "s": 28.1,
+    "e": 29.08
+   }
+  ],
+  "start": 26.28,
+  "end": 29.08,
+  "text": " MOT duti setem, percuma."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Kabel",
+    "s": 29.08,
+    "e": 29.76
+   },
+   {
+    "w": " dan",
+    "s": 29.76,
+    "e": 30.06
+   },
+   {
+    "w": " isolator",
+    "s": 30.06,
+    "e": 30.7
+   },
+   {
+    "w": " untuk",
+    "s": 30.7,
+    "e": 31.04
+   },
+   {
+    "w": " pengecas",
+    "s": 31.04,
+    "e": 31.54
+   },
+   {
+    "w": " EV",
+    "s": 31.54,
+    "e": 31.94
+   },
+   {
+    "w": " pun",
+    "s": 31.94,
+    "e": 32.5
+   },
+   {
+    "w": " percuma.",
+    "s": 32.5,
+    "e": 33.32
+   }
+  ],
+  "start": 29.08,
+  "end": 33.32,
+  "text": " Kabel dan isolator untuk pengecas EV pun percuma."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lokasi",
+    "s": 33.32,
+    "e": 34.06
+   },
+   {
+    "w": " pun",
+    "s": 34.06,
+    "e": 34.28
+   },
+   {
+    "w": " senang.",
+    "s": 34.28,
+    "e": 35.1
+   }
+  ],
+  "start": 33.32,
+  "end": 35.1,
+  "text": " Lokasi pun senang."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Surau",
+    "s": 35.1,
+    "e": 35.6
+   },
+   {
+    "w": " 400",
+    "s": 35.6,
+    "e": 36.1
+   },
+   {
+    "w": " meter,",
+    "s": 36.1,
+    "e": 36.9
+   }
+  ],
+  "start": 35.1,
+  "end": 36.9,
+  "text": " Surau 400 meter,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " sekolah",
+    "s": 36.9,
+    "e": 37.74
+   },
+   {
+    "w": " 1",
+    "s": 37.74,
+    "e": 38.1
+   },
+   {
+    "w": " kilometer,",
+    "s": 38.1,
+    "e": 38.88
+   }
+  ],
+  "start": 36.9,
+  "end": 38.88,
+  "text": " sekolah 1 kilometer,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " hospital",
+    "s": 38.88,
+    "e": 39.76
+   },
+   {
+    "w": " HTAR",
+    "s": 39.76,
+    "e": 40.56
+   },
+   {
+    "w": " 3",
+    "s": 40.56,
+    "e": 40.98
+   },
+   {
+    "w": " kilometer,",
+    "s": 40.98,
+    "e": 41.88
+   }
+  ],
+  "start": 38.88,
+  "end": 41.88,
+  "text": " hospital HTAR 3 kilometer,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lotus",
+    "s": 41.88,
+    "e": 42.42
+   },
+   {
+    "w": " Bukit",
+    "s": 42.42,
+    "e": 42.72
+   },
+   {
+    "w": " Tinggi",
+    "s": 42.72,
+    "e": 43.24
+   },
+   {
+    "w": " 4.3",
+    "s": 43.24,
+    "e": 44.5
+   },
+   {
+    "w": " kilometer,",
+    "s": 44.5,
+    "e": 45.32
+   }
+  ],
+  "start": 41.88,
+  "end": 45.32,
+  "text": " Lotus Bukit Tinggi 4.3 kilometer,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " dan",
+    "s": 45.32,
+    "e": 45.94
+   },
+   {
+    "w": " Lebuhraya",
+    "s": 45.94,
+    "e": 46.42
+   },
+   {
+    "w": " KESAS",
+    "s": 46.42,
+    "e": 46.92
+   },
+   {
+    "w": " 15",
+    "s": 46.92,
+    "e": 47.64
+   },
+   {
+    "w": " minit.",
+    "s": 47.64,
+    "e": 48.36
+   }
+  ],
+  "start": 45.32,
+  "end": 48.36,
+  "text": " dan Lebuhraya KESAS 15 minit."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Untuk",
+    "s": 48.36,
+    "e": 48.66
+   },
+   {
+    "w": " projek",
+    "s": 48.66,
+    "e": 48.94
+   },
+   {
+    "w": " ni,",
+    "s": 48.94,
+    "e": 49.22
+   },
+   {
+    "w": " memang",
+    "s": 49.22,
+    "e": 49.56
+   },
+   {
+    "w": " terhad,",
+    "s": 49.56,
+    "e": 49.88
+   },
+   {
+    "w": " hanya",
+    "s": 49.88,
+    "e": 50.18
+   },
+   {
+    "w": " 29",
+    "s": 50.18,
+    "e": 50.76
+   },
+   {
+    "w": " unit",
+    "s": 50.76,
+    "e": 51.04
+   },
+   {
+    "w": " sahaja.",
+    "s": 51.04,
+    "e": 51.52
+   }
+  ],
+  "start": 48.36,
+  "end": 51.52,
+  "text": " Untuk projek ni, memang terhad, hanya 29 unit sahaja."
+ }
+]

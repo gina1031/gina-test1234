@@ -1,0 +1,250 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 99,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BILIK TIDUR 🛏️",
+    "bathrooms": "4",
+    "bathrooms_label": "BILIK AIR 🚿",
+    "cta_title": "BERMINAT? 👀",
+    "cta_checks": [
+      "Harga daripada RM652,500",
+      "Freehold • Rizab Melayu",
+      "4 Bilik • 3 Bilik Air",
+      "Siap Panel Solar ☀️"
+    ],
+    "cta": "📲 Hubungi kami sekarang"
+  },
+  "scenes": [
+    {
+      "id": "gina1",
+      "from": 0,
+      "src": "assets/clips/gina1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.03
+      ]
+    },
+    {
+      "id": "rows",
+      "from": 8.6,
+      "src": "assets/clips/rows.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "gina2",
+      "from": 15.33,
+      "src": "assets/clips/gina2.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.03
+      ]
+    },
+    {
+      "id": "p1",
+      "from": 21.45,
+      "src": "assets/clips/dance1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "p2",
+      "from": 26.15,
+      "src": "assets/clips/dance1.mp4",
+      "media_start": 4.7,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "p3",
+      "from": "w:kabel-0.15",
+      "src": "assets/clips/dance2.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "hood",
+      "from": 33.25,
+      "src": "assets/clips/hood.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "gina3",
+      "from": 48.202,
+      "src": "assets/clips/gina3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.03
+      ]
+    },
+    {
+      "id": "cta",
+      "from": 51.54,
+      "src": "assets/stills/end.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "text",
+      "scene": "gina1",
+      "line": "TAMAN SRI ANDALAS, KLANG 📍",
+      "top": 110,
+      "size": 96
+    },
+    {
+      "block": "text",
+      "from": "w:tingkat",
+      "to": 8.6,
+      "line": "HARGA DARIPADA RM652,500",
+      "top": 405,
+      "size": 72
+    },
+    {
+      "block": "text",
+      "scene": "rows",
+      "line": "FREEHOLD • RIZAB MELAYU",
+      "pill": "☀️ Siap Panel Solar",
+      "cues": {
+        "pill": "w:panel"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "gina2",
+      "line": "TANAH 22' x 73'–80'",
+      "pill": "4 Bilik • 3 Bilik Air",
+      "cues": {
+        "pill": "w:bilik"
+      },
+      "top": 150
+    },
+    {
+      "block": "text",
+      "scene": "p1",
+      "line": "PERCUMA ✅",
+      "pill": "Yuran Guaman SPA",
+      "cues": {
+        "pill": "w:yuran"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "p2",
+      "line": "PERCUMA ✅",
+      "pill": "MOT Duti Setem",
+      "cues": {
+        "pill": "w:mot"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "p3",
+      "line": "PERCUMA ✅",
+      "pill": "Kabel & Isolator Pengecas EV",
+      "cues": {
+        "pill": "w:kabel"
+      }
+    },
+    {
+      "block": "text",
+      "from": 21.45,
+      "to": 33.25,
+      "line": "*Tertakluk kepada terma & syarat",
+      "top": 1760,
+      "size": 34
+    },
+    {
+      "block": "nearby",
+      "scene": "hood",
+      "title": "📍 LOKASI",
+      "items": [
+        [
+          "🕌",
+          "Surau At-Taqarrub",
+          "400m"
+        ],
+        [
+          "🏫",
+          "SMK Sri Andalas",
+          "1KM"
+        ],
+        [
+          "🏥",
+          "Hospital HTAR",
+          "3KM"
+        ],
+        [
+          "🛒",
+          "Lotus Bukit Tinggi",
+          "4.3KM"
+        ],
+        [
+          "🛣️",
+          "Lebuhraya KESAS",
+          "15 min"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:surau",
+          "w:sekolah",
+          "w:hospital",
+          "w:lotus",
+          "w:lebuhraya"
+        ]
+      }
+    },
+    {
+      "block": "text",
+      "scene": "gina3",
+      "line": "29 UNIT SAHAJA 🔥",
+      "pill": "Unit terhad",
+      "cues": {
+        "pill": "w:29"
+      },
+      "top": 150
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": 51.7,
+        "cta": 52.4
+      }
+    }
+  ]
+}
