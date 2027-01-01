@@ -1,0 +1,326 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "4",
+    "bedrooms_label": "BILIK TIDUR 🛏️",
+    "bathrooms": "3",
+    "bathrooms_label": "BILIK AIR 🚿",
+    "cta_title": "BERMINAT? 👀",
+    "cta_checks": [
+      "Harga daripada RM652,500",
+      "Freehold • Rizab Melayu",
+      "4 Bilik • 3 Bilik Air",
+      "Siap Panel Solar ☀️"
+    ],
+    "cta": "💬 Komen “ANDALAS” untuk info lanjut"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/rows1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.08,
+        1.0
+      ]
+    },
+    {
+      "id": "price",
+      "from": "w:harga-0.15",
+      "src": "assets/clips/rowsz.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "lrt",
+      "from": "w:5-0.15",
+      "src": "assets/clips/road.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "free",
+      "from": "w:freehold-0.15",
+      "src": "assets/clips/drain.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "solar",
+      "from": "w:setiap-0.15",
+      "src": "assets/clips/drain.mp4",
+      "media_start": 4,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:tanah#2-0.15",
+      "src": "assets/clips/door.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:4-0.15",
+      "src": "assets/clips/stairs.mp4",
+      "media_start": 0,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "p1",
+      "from": "w:ada-0.15",
+      "src": "assets/clips/rows1.mp4",
+      "media_start": 3.5,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "p2",
+      "from": "w:mot-0.15",
+      "src": "assets/clips/drain.mp4",
+      "media_start": 3.5,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "p3",
+      "from": "w:kabel-0.15",
+      "src": "assets/clips/rowsz.mp4",
+      "media_start": 3,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "loc1",
+      "from": "w:lokasi-0.15",
+      "src": "assets/clips/hood1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "loc2",
+      "from": "w:hospital-0.15",
+      "src": "assets/clips/hood2.mp4",
+      "media_start": 0,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "loc3",
+      "from": "w:lotus-0.15",
+      "src": "assets/clips/hood3.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:29-0.15",
+      "src": "assets/clips/rows1.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:berminat-0.2",
+      "src": "assets/stills/end.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Rumah Teres 2 Tingkat | Rizab Melayu",
+      "tc_big": "TAMAN SRI\nANDALAS, KLANG",
+      "tc_size": 130,
+      "tc_pill": "Harga daripada RM652,500",
+      "tc_script": "Freehold • 29 unit sahaja",
+      "tc_script_size": 44,
+      "cues": {
+        "pill": "w:harga",
+        "script": "w:rm652,500+0.3"
+      },
+      "to": "w:5-0.15"
+    },
+    {
+      "block": "text",
+      "scene": "lrt",
+      "line": "5 MINIT KE LRT 🚆",
+      "pill": "LRT Seri Andalas",
+      "cues": {
+        "pill": "w:lrt"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "free",
+      "line": "FREEHOLD • RIZAB MELAYU"
+    },
+    {
+      "block": "text",
+      "scene": "solar",
+      "line": "☀️ SIAP PANEL SOLAR",
+      "pill": "Setiap rumah",
+      "cues": {
+        "pill": "w:dipasang"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "TANAH 22' x 73'–80' 📐"
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:4",
+        "bath": "w:3#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "p1",
+      "line": "PERCUMA ✅",
+      "pill": "Yuran Guaman SPA",
+      "cues": {
+        "pill": "w:yuran"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "p2",
+      "line": "PERCUMA ✅",
+      "pill": "MOT Duti Setem",
+      "cues": {
+        "pill": "w:mot"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "p3",
+      "line": "PERCUMA ✅",
+      "pill": "Kabel & Isolator Pengecas EV",
+      "cues": {
+        "pill": "w:kabel"
+      }
+    },
+    {
+      "block": "text",
+      "from": "w:ada-0.15",
+      "to": "w:lokasi-0.15",
+      "line": "*Tertakluk kepada terma & syarat",
+      "top": 1760,
+      "size": 34
+    },
+    {
+      "block": "nearby",
+      "from": "w:lokasi-0.15",
+      "to": "w:29-0.15",
+      "title": "📍 LOKASI",
+      "items": [
+        [
+          "🕌",
+          "Surau At-Taqarrub",
+          "400m"
+        ],
+        [
+          "🏫",
+          "SMK Sri Andalas",
+          "1KM"
+        ],
+        [
+          "🏥",
+          "Hospital HTAR",
+          "3KM"
+        ],
+        [
+          "🛒",
+          "Lotus Bukit Tinggi",
+          "4.3KM"
+        ],
+        [
+          "🛣️",
+          "Lebuhraya KESAS",
+          "15 min"
+        ]
+      ],
+      "cues": {
+        "items": [
+          "w:surau",
+          "w:sekolah",
+          "w:hospital",
+          "w:lotus",
+          "w:lebuhraya"
+        ]
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "29 UNIT SAHAJA 🔥",
+      "pill": "Unit terhad",
+      "cues": {
+        "pill": "w:unit"
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:berminat+0.3",
+        "cta": "w:komen"
+      }
+    }
+  ]
+}

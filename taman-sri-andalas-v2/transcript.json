@@ -1,0 +1,592 @@
+[
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Rumah",
+    "s": 0.0,
+    "e": 0.74
+   },
+   {
+    "w": " teres",
+    "s": 0.74,
+    "e": 1.22
+   },
+   {
+    "w": " 2",
+    "s": 1.22,
+    "e": 1.5
+   },
+   {
+    "w": " tingkat",
+    "s": 1.5,
+    "e": 2.06
+   },
+   {
+    "w": " di",
+    "s": 2.06,
+    "e": 2.34
+   },
+   {
+    "w": " Taman",
+    "s": 2.34,
+    "e": 2.74
+   },
+   {
+    "w": " Sri",
+    "s": 2.74,
+    "e": 3.24
+   },
+   {
+    "w": " Andalas,",
+    "s": 3.24,
+    "e": 3.84
+   },
+   {
+    "w": " Klang.",
+    "s": 4.12,
+    "e": 4.68
+   },
+   {
+    "w": " Harga",
+    "s": 4.92,
+    "e": 5.42
+   },
+   {
+    "w": " daripada",
+    "s": 5.42,
+    "e": 6.06
+   },
+   {
+    "w": " RM652,500.",
+    "s": 6.06,
+    "e": 9.36
+   }
+  ],
+  "start": 0.0,
+  "end": 9.36,
+  "text": " Rumah teres 2 tingkat di Taman Sri Andalas, Klang. Harga daripada RM652,500."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " 5",
+    "s": 10.4,
+    "e": 10.66
+   },
+   {
+    "w": " minit",
+    "s": 10.66,
+    "e": 11.18
+   },
+   {
+    "w": " je",
+    "s": 11.18,
+    "e": 11.44
+   },
+   {
+    "w": " ke",
+    "s": 11.44,
+    "e": 11.72
+   },
+   {
+    "w": " LRT",
+    "s": 11.72,
+    "e": 12.36
+   },
+   {
+    "w": " Seri",
+    "s": 12.36,
+    "e": 12.88
+   },
+   {
+    "w": " Andalas.",
+    "s": 12.88,
+    "e": 13.86
+   }
+  ],
+  "start": 10.4,
+  "end": 13.86,
+  "text": " 5 minit je ke LRT Seri Andalas."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Freehold,",
+    "s": 14.14,
+    "e": 14.86
+   },
+   {
+    "w": " Tanah",
+    "s": 15.12,
+    "e": 15.52
+   },
+   {
+    "w": " Rizab",
+    "s": 15.52,
+    "e": 15.96
+   },
+   {
+    "w": " Melayu.",
+    "s": 15.96,
+    "e": 16.82
+   },
+   {
+    "w": " Setiap",
+    "s": 17.04,
+    "e": 17.42
+   },
+   {
+    "w": " rumah",
+    "s": 17.42,
+    "e": 17.86
+   },
+   {
+    "w": " siap",
+    "s": 17.86,
+    "e": 18.3
+   },
+   {
+    "w": " dipasang",
+    "s": 18.3,
+    "e": 18.94
+   },
+   {
+    "w": " sistem",
+    "s": 18.94,
+    "e": 19.52
+   },
+   {
+    "w": " panel",
+    "s": 19.52,
+    "e": 20.02
+   },
+   {
+    "w": " solar.",
+    "s": 20.02,
+    "e": 20.38
+   }
+  ],
+  "start": 14.14,
+  "end": 20.38,
+  "text": " Freehold, Tanah Rizab Melayu. Setiap rumah siap dipasang sistem panel solar."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Tanah",
+    "s": 20.96,
+    "e": 21.52
+   },
+   {
+    "w": " 22",
+    "s": 21.52,
+    "e": 22.173
+   },
+   {
+    "w": " kali",
+    "s": 22.173,
+    "e": 22.827
+   },
+   {
+    "w": " 73",
+    "s": 22.827,
+    "e": 23.48
+   },
+   {
+    "w": " hingga",
+    "s": 23.48,
+    "e": 24.24
+   },
+   {
+    "w": " 80",
+    "s": 24.24,
+    "e": 24.88
+   },
+   {
+    "w": " kaki,",
+    "s": 24.88,
+    "e": 25.8
+   },
+   {
+    "w": " 4",
+    "s": 26.1,
+    "e": 26.38
+   },
+   {
+    "w": " bilik",
+    "s": 26.38,
+    "e": 26.72
+   },
+   {
+    "w": " tidur,",
+    "s": 26.72,
+    "e": 27.24
+   },
+   {
+    "w": " 3",
+    "s": 27.44,
+    "e": 27.92
+   },
+   {
+    "w": " bilik",
+    "s": 27.92,
+    "e": 28.34
+   },
+   {
+    "w": " air.",
+    "s": 28.34,
+    "e": 28.68
+   }
+  ],
+  "start": 20.96,
+  "end": 28.68,
+  "text": " Tanah 22 kali 73 hingga 80 kaki, 4 bilik tidur, 3 bilik air."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Ada",
+    "s": 28.68,
+    "e": 29.46
+   },
+   {
+    "w": " percuma",
+    "s": 29.46,
+    "e": 30.14
+   },
+   {
+    "w": " lagi!",
+    "s": 30.14,
+    "e": 30.9
+   }
+  ],
+  "start": 28.68,
+  "end": 30.9,
+  "text": " Ada percuma lagi!"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Yuran",
+    "s": 31.04,
+    "e": 31.42
+   },
+   {
+    "w": " guaman",
+    "s": 31.42,
+    "e": 31.98
+   },
+   {
+    "w": " SPA,",
+    "s": 31.98,
+    "e": 32.7
+   },
+   {
+    "w": " percuma.",
+    "s": 33.08,
+    "e": 33.84
+   }
+  ],
+  "start": 31.04,
+  "end": 33.84,
+  "text": " Yuran guaman SPA, percuma."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " MOT",
+    "s": 34.2,
+    "e": 34.78
+   },
+   {
+    "w": " duti",
+    "s": 34.78,
+    "e": 35.14
+   },
+   {
+    "w": " setem,",
+    "s": 35.14,
+    "e": 35.64
+   },
+   {
+    "w": " percuma.",
+    "s": 35.8,
+    "e": 36.82
+   }
+  ],
+  "start": 34.2,
+  "end": 36.82,
+  "text": " MOT duti setem, percuma."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Kabel",
+    "s": 37.16,
+    "e": 37.56
+   },
+   {
+    "w": " dan",
+    "s": 37.56,
+    "e": 37.9
+   },
+   {
+    "w": " isolator",
+    "s": 37.9,
+    "e": 38.7
+   },
+   {
+    "w": " untuk",
+    "s": 38.7,
+    "e": 39.12
+   },
+   {
+    "w": " pengecas",
+    "s": 39.12,
+    "e": 39.7
+   },
+   {
+    "w": " EV",
+    "s": 39.7,
+    "e": 40.2
+   },
+   {
+    "w": " pun",
+    "s": 40.2,
+    "e": 40.64
+   },
+   {
+    "w": " percuma.",
+    "s": 40.64,
+    "e": 41.8
+   }
+  ],
+  "start": 37.16,
+  "end": 41.8,
+  "text": " Kabel dan isolator untuk pengecas EV pun percuma."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lokasi",
+    "s": 42.06,
+    "e": 42.72
+   },
+   {
+    "w": " pun",
+    "s": 42.72,
+    "e": 43.06
+   },
+   {
+    "w": " senang.",
+    "s": 43.06,
+    "e": 43.7
+   }
+  ],
+  "start": 42.06,
+  "end": 43.7,
+  "text": " Lokasi pun senang."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Surau",
+    "s": 43.98,
+    "e": 44.38
+   },
+   {
+    "w": " 400",
+    "s": 44.38,
+    "e": 45.18
+   },
+   {
+    "w": " meter,",
+    "s": 45.18,
+    "e": 45.9
+   }
+  ],
+  "start": 43.98,
+  "end": 45.9,
+  "text": " Surau 400 meter,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " sekolah",
+    "s": 46.26,
+    "e": 46.82
+   },
+   {
+    "w": " 1",
+    "s": 46.82,
+    "e": 47.32
+   },
+   {
+    "w": " kilometer,",
+    "s": 47.32,
+    "e": 47.96
+   }
+  ],
+  "start": 46.26,
+  "end": 47.96,
+  "text": " sekolah 1 kilometer,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " hospital",
+    "s": 48.48,
+    "e": 49.08
+   },
+   {
+    "w": " HTAR",
+    "s": 49.08,
+    "e": 49.98
+   },
+   {
+    "w": " 3",
+    "s": 49.98,
+    "e": 50.72
+   },
+   {
+    "w": " kilometer,",
+    "s": 50.72,
+    "e": 51.56
+   }
+  ],
+  "start": 48.48,
+  "end": 51.56,
+  "text": " hospital HTAR 3 kilometer,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Lotus",
+    "s": 52.06,
+    "e": 52.48
+   },
+   {
+    "w": " Bukit",
+    "s": 52.48,
+    "e": 52.82
+   },
+   {
+    "w": " Tinggi",
+    "s": 52.82,
+    "e": 53.36
+   },
+   {
+    "w": " 4.3",
+    "s": 53.36,
+    "e": 55.06
+   },
+   {
+    "w": " kilometer,",
+    "s": 55.06,
+    "e": 55.82
+   }
+  ],
+  "start": 52.06,
+  "end": 55.82,
+  "text": " Lotus Bukit Tinggi 4.3 kilometer,"
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " dan",
+    "s": 55.82,
+    "e": 56.76
+   },
+   {
+    "w": " Lebuhraya",
+    "s": 56.76,
+    "e": 57.38
+   },
+   {
+    "w": " KESAS",
+    "s": 57.38,
+    "e": 57.98
+   },
+   {
+    "w": " 15",
+    "s": 57.98,
+    "e": 58.56
+   },
+   {
+    "w": " minit.",
+    "s": 58.56,
+    "e": 59.7
+   },
+   {
+    "w": " 29",
+    "s": 59.86,
+    "e": 60.5
+   },
+   {
+    "w": " unit",
+    "s": 60.5,
+    "e": 61.24
+   },
+   {
+    "w": " sahaja.",
+    "s": 61.24,
+    "e": 61.94
+   }
+  ],
+  "start": 55.82,
+  "end": 61.94,
+  "text": " dan Lebuhraya KESAS 15 minit. 29 unit sahaja."
+ },
+ {
+  "file": "voiceover.m4a",
+  "words": [
+   {
+    "w": " Berminat?",
+    "s": 62.36,
+    "e": 63.18
+   },
+   {
+    "w": " Komen",
+    "s": 63.58,
+    "e": 63.74
+   },
+   {
+    "w": " ANDALAS",
+    "s": 63.74,
+    "e": 64.52
+   },
+   {
+    "w": " untuk",
+    "s": 64.52,
+    "e": 65.0
+   },
+   {
+    "w": " info",
+    "s": 65.0,
+    "e": 65.42
+   },
+   {
+    "w": " lanjut.",
+    "s": 65.42,
+    "e": 66.02
+   }
+  ],
+  "start": 62.36,
+  "end": 66.02,
+  "text": " Berminat? Komen ANDALAS untuk info lanjut."
+ }
+]
