@@ -1,0 +1,149 @@
+{
+  "theme": "clean",
+  "caption_highlight": false,
+  "transitions": "slide",
+  "voiceover": "assets/vo/voiceover.m4a",
+  "transcript": "transcript.json",
+  "fix_words": {},
+  "pause_max": 0.45,
+  "pause_keep": 0.3,
+  "end_hold": 2.2,
+  "music_volume": 0.15,
+  "captions": true,
+  "whoosh_on_cuts": true,
+  "text": {
+    "bedrooms": "5",
+    "bedrooms_label": "BEDROOMS 🛏️",
+    "bathrooms": "5",
+    "bathrooms_label": "BATHROOMS 🚿",
+    "cta_title": "INTERESTED? 👀",
+    "cta_checks": [
+      "2.5-Storey Terrace",
+      "5 Bed • 5 Bath",
+      "Open Title • Freehold",
+      "Completed ✅"
+    ],
+    "cta": "💬 Comment “INSPIRE” for more info"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "from": 0,
+      "src": "assets/clips/front.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.05
+      ]
+    },
+    {
+      "id": "units",
+      "from": "w:only-0.15",
+      "src": "assets/clips/field.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "land",
+      "from": "w:land-0.15",
+      "src": "assets/clips/facade.mp4",
+      "media_start": 0,
+      "kb": [
+        1.06,
+        1.0
+      ]
+    },
+    {
+      "id": "rooms",
+      "from": "w:5-0.15",
+      "src": "assets/clips/roofs.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.06
+      ]
+    },
+    {
+      "id": "title",
+      "from": "w:open-0.15",
+      "src": "assets/clips/area.mp4",
+      "media_start": 0,
+      "kb": [
+        1.0,
+        1.08
+      ]
+    },
+    {
+      "id": "cta",
+      "from": "w:interested-0.2",
+      "src": "assets/stills/end.jpg",
+      "kind": "blur",
+      "kb": [
+        1.1,
+        1.25
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "block": "titlecard",
+      "scene": "hook",
+      "tc_top": "Open Title | Freehold",
+      "tc_big": "2.5-STOREY\nFACING THE FIELD",
+      "tc_size": 130,
+      "tc_pill": "5 Bedrooms • 5 Bathrooms",
+      "tc_script": "Inspire, Teluk Pulai Klang",
+      "tc_script_size": 44,
+      "cues": {
+        "pill": "w:inspire",
+        "script": "w:teluk"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "units",
+      "line": "ONLY 8 UNITS 🔥",
+      "pill": "Some Face the Field 🌳",
+      "cues": {
+        "pill": "w:face"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "land",
+      "line": "LAND FROM 19' x 70' 📐",
+      "pill": "Built-up from 2,257 sf",
+      "cues": {
+        "pill": "w:built-up"
+      }
+    },
+    {
+      "block": "rooms",
+      "scene": "rooms",
+      "cues": {
+        "bed": "w:5",
+        "bath": "w:5#2"
+      }
+    },
+    {
+      "block": "text",
+      "scene": "title",
+      "line": "OPEN TITLE • FREEHOLD",
+      "pill": "Completed ✅",
+      "cues": {
+        "pill": "w:completed"
+      }
+    },
+    {
+      "block": "cta",
+      "scene": "cta",
+      "cues": {
+        "checks": "w:interested+0.3",
+        "cta": "w:comment"
+      }
+    }
+  ]
+}
